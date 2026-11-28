@@ -1,0 +1,33 @@
+---
+type: module-implementation
+id: "{{CONTENT_ID}}"
+title: "{{TITLE}}"
+applicable_module: "{{TARGET_MODULE_NAME}}"
+evidence_refs: []
+related_refs: [] # 对应类型 .rule 中定义的页面对象关系，目标使用页面 id
+---
+# {{TITLE}}
+
+## 模块职责与范围
+目标模块路径：{{TARGET_MODULE_PATH}}。
+职责、版本、已知入口和输入/输出：{{RESPONSIBILITY_VERSION_AND_INTERFACES}}。
+对应分析规则及代码输出的问题标签：{{ANALYSIS_REFERENCES}}。
+
+## 关键实现与公共依赖
+| 调用方/处理环节 | 实现所属模块与符号 | 参数/配置/对象上下文 | 返回值、状态或副作用 | 解析状态与证据 |
+|---|---|---|---|---|
+| {{CALLER_OR_STAGE}} | {{IMPLEMENTATION_MODULE_AND_SYMBOL}} | {{USAGE_CONTEXT}} | {{RESULT_STATE_AND_EFFECTS}} | {{RESOLUTION_AND_EVIDENCE}} |
+
+回调、继承、共享状态或异步依赖的必要说明：{{SPECIAL_DEPENDENCIES}}。
+共享实现语义与当前调用者条件的区别：{{SHARED_VS_CALLER_SPECIFIC_BEHAVIOR}}。
+数据访问及对应数据映射引用：{{DATA_MAPPING_REFERENCES}}。
+
+## 参数与输出落地
+分析参数到配置来源、默认/覆盖、加载时机的绑定：{{PARAMETER_BINDINGS}}。
+计算/状态更新→实参→接收处理→最终输出的对应：{{COMPUTATION_TO_OUTPUT}}。
+已知行为差异或矛盾（无则说明）：{{BEHAVIOR_DIFFERENCES_OR_NONE}}。
+
+## 依据与验证
+实现依据、版本与可定位引用：{{IMPLEMENTATION_EVIDENCE}}。
+静态核对、运行验证和领域确认分别为：{{VERIFICATION_SUMMARY}}。
+未闭合依赖及受影响分析结论：{{UNRESOLVED_DEPENDENCIES_AND_IMPACT}}。

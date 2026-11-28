@@ -1,0 +1,834 @@
+WARN `--no-project` was provided, but no project was found
+🚀 UModel 配置文件验证器启动
+==================================================
+🚀 开始批量验证目录: examples
+============================================================
+
+📄 [1/153] 验证文件: examples\extensible-storage\clickhouse.storage.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [2/153] 验证文件: examples\extensible-storage\victoriametrics.storage.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [3/153] 验证文件: examples\incident-investigation\business\entity_set\business.order_flow.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [4/153] 验证文件: examples\incident-investigation\business\entity_set\business.promotion.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [5/153] 验证文件: examples\incident-investigation\cross-domain\link\entity_set_link\business.order_flow_depends_on_platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [6/153] 验证文件: examples\incident-investigation\cross-domain\link\entity_set_link\business.promotion_triggers_platform.config_change.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [7/153] 验证文件: examples\incident-investigation\cross-domain\link\entity_set_link\platform.service_runs_as_runtime.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [8/153] 验证文件: examples\incident-investigation\platform\entity_set\platform.config_change.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [9/153] 验证文件: examples\incident-investigation\platform\entity_set\platform.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [10/153] 验证文件: examples\incident-investigation\platform\entity_set\platform.incident.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [11/153] 验证文件: examples\incident-investigation\platform\entity_set\platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [12/153] 验证文件: examples\incident-investigation\platform\entity_set\platform.team.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [13/153] 验证文件: examples\incident-investigation\platform\link\data_link\platform.service_related_to_platform.service.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [14/153] 验证文件: examples\incident-investigation\platform\link\data_link\platform.service_related_to_platform.service.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [15/153] 验证文件: examples\incident-investigation\platform\link\entity_set_link\platform.config_change_affects_platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [16/153] 验证文件: examples\incident-investigation\platform\link\entity_set_link\platform.deployment_targets_platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [17/153] 验证文件: examples\incident-investigation\platform\link\entity_set_link\platform.incident_impacts_platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [18/153] 验证文件: examples\incident-investigation\platform\link\entity_set_link\platform.service_calls_platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [19/153] 验证文件: examples\incident-investigation\platform\link\entity_set_link\platform.team_owns_platform.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [20/153] 验证文件: examples\incident-investigation\platform\link\runbook_link\platform.service_to_platform.service.ops.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [21/153] 验证文件: examples\incident-investigation\platform\link\storage_link\platform.service.logs_to_elasticsearch.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [22/153] 验证文件: examples\incident-investigation\platform\link\storage_link\platform.service.metrics_to_prometheus.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [23/153] 验证文件: examples\incident-investigation\platform\log_set\platform.service.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [24/153] 验证文件: examples\incident-investigation\platform\metric_set\platform.service.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [25/153] 验证文件: examples\incident-investigation\platform\runbook_set\platform.service.ops.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [26/153] 验证文件: examples\incident-investigation\platform\storage\platform.elasticsearch.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [27/153] 验证文件: examples\incident-investigation\platform\storage\platform.prometheus.core.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [28/153] 验证文件: examples\incident-investigation\runtime\entity_set\runtime.cluster.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [29/153] 验证文件: examples\incident-investigation\runtime\entity_set\runtime.namespace.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [30/153] 验证文件: examples\incident-investigation\runtime\entity_set\runtime.pod.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [31/153] 验证文件: examples\incident-investigation\runtime\entity_set\runtime.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [32/153] 验证文件: examples\incident-investigation\runtime\link\entity_set_link\runtime.cluster_contains_runtime.namespace.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [33/153] 验证文件: examples\incident-investigation\runtime\link\entity_set_link\runtime.namespace_contains_runtime.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [34/153] 验证文件: examples\incident-investigation\runtime\link\entity_set_link\runtime.workload_schedules_runtime.pod.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [35/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.dealer.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [36/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.factory.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [37/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.production_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [38/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.shipment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [39/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.vehicle.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [40/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.warehouse.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [41/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.dealer_serves_automaker.vehicle.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [42/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.factory_executes_automaker.production_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [43/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.production_order_produces_automaker.vehicle.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [44/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.shipment_contains_automaker.vehicle.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [45/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.shipment_delivers_to_automaker.dealer.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [46/153] 验证文件: examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.warehouse_ships_automaker.shipment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [47/153] 验证文件: examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\automaker.vehicle_supported_by_devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [48/153] 验证文件: examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\devops.deployment_targets_k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [49/153] 验证文件: examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\devops.environment_maps_k8s.namespace.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [50/153] 验证文件: examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\devops.service_runs_k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [51/153] 验证文件: examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\game.server_runs_k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [52/153] 验证文件: examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\supplier.production_batch_supported_by_devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [53/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.change_request.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [54/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [55/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.environment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [56/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.incident.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [57/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.pipeline.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [58/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.release.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [59/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.repository.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [60/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [61/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.slo.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [62/153] 验证文件: examples\quickstart-multidomain\umodel\devops\entity_set\devops.team.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [63/153] 验证文件: examples\quickstart-multidomain\umodel\devops\event_set\devops.event.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [64/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\data_link\devops.service_related_to_devops.event.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [65/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\data_link\devops.service_related_to_devops.log.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [66/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\data_link\devops.service_related_to_devops.metric.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [67/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.change_request_approves_devops.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [68/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.deployment_deploys_devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [69/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.incident_impacts_devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [70/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.pipeline_exec_devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [71/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.pipeline_produces_devops.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [72/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.release_contains_devops.deployment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [73/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.repository_exec_devops.pipeline.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [74/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.service_contains_devops.repository.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [75/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.service_measured_by_devops.slo.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [76/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.service_runs_in_devops.environment.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [77/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.team_contains_devops.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [78/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\storage_link\devops.event.deployment_to_mysql.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [79/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\storage_link\devops.log.service_to_elasticsearch.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [80/153] 验证文件: examples\quickstart-multidomain\umodel\devops\link\storage_link\devops.metric.service_to_prometheus.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [81/153] 验证文件: examples\quickstart-multidomain\umodel\devops\log_set\devops.log.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [82/153] 验证文件: examples\quickstart-multidomain\umodel\devops\metric_set\devops.metric.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [83/153] 验证文件: examples\quickstart-multidomain\umodel\devops\storage\devops.elasticsearch.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [84/153] 验证文件: examples\quickstart-multidomain\umodel\devops\storage\devops.mysql.events.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [85/153] 验证文件: examples\quickstart-multidomain\umodel\devops\storage\devops.prometheus.core.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [86/153] 验证文件: examples\quickstart-multidomain\umodel\game\entity_set\game.account.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [87/153] 验证文件: examples\quickstart-multidomain\umodel\game\entity_set\game.character.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [88/153] 验证文件: examples\quickstart-multidomain\umodel\game\entity_set\game.dungeon_run.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [89/153] 验证文件: examples\quickstart-multidomain\umodel\game\entity_set\game.guild.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [90/153] 验证文件: examples\quickstart-multidomain\umodel\game\entity_set\game.market_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [91/153] 验证文件: examples\quickstart-multidomain\umodel\game\entity_set\game.server.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [92/153] 验证文件: examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.account_owns_game.character.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [93/153] 验证文件: examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.character_lists_game.market_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [94/153] 验证文件: examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.character_runs_game.dungeon_run.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [95/153] 验证文件: examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.guild_contains_game.character.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [96/153] 验证文件: examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.server_hosts_game.account.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [97/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.cluster.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [98/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.ingress.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [99/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.namespace.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [100/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [101/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.pod.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [102/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [103/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [104/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.cluster_contains_k8s.namespace.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [105/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.cluster_contains_k8s.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [106/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.cluster_contains_k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [107/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.ingress_exposes_k8s.service.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [108/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.namespace_contains_k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [109/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.pod_runs_k8s.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [110/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.service_routes_to_k8s.workload.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [111/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.workload_owns_k8s.pod.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [112/153] 验证文件: examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.workload_runs_k8s.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [113/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.component_lot.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [114/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.delivery_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [115/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.material_lot.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [116/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.production_batch.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [117/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.purchase_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [118/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.vendor.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [119/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.component_lot_fulfills_supplier.delivery_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [120/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.material_lot_feeds_supplier.production_batch.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [121/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.production_batch_produces_supplier.component_lot.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [122/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.purchase_order_receives_supplier.material_lot.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [123/153] 验证文件: examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.vendor_supplies_supplier.purchase_order.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [124/153] 验证文件: examples\service-localization\cross-domain\link\entity_set_link\data.store_hosted_on_infra.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [125/153] 验证文件: examples\service-localization\cross-domain\link\entity_set_link\product.api_calls_service.app.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [126/153] 验证文件: examples\service-localization\cross-domain\link\entity_set_link\service.app_reads_writes_data.store.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [127/153] 验证文件: examples\service-localization\cross-domain\link\entity_set_link\service.app_runs_on_infra.pod.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [128/153] 验证文件: examples\service-localization\data\entity_set\data.store.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [129/153] 验证文件: examples\service-localization\data\link\data_link\data.store_related_to_data.store.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [130/153] 验证文件: examples\service-localization\data\link\storage_link\data.store.metrics_to_prometheus.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [131/153] 验证文件: examples\service-localization\data\metric_set\data.store.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [132/153] 验证文件: examples\service-localization\infra\entity_set\infra.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [133/153] 验证文件: examples\service-localization\infra\entity_set\infra.pod.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [134/153] 验证文件: examples\service-localization\infra\link\data_link\infra.node_related_to_infra.node.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [135/153] 验证文件: examples\service-localization\infra\link\entity_set_link\infra.pod_scheduled_on_infra.node.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [136/153] 验证文件: examples\service-localization\infra\link\storage_link\infra.node.metrics_to_prometheus.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [137/153] 验证文件: examples\service-localization\infra\metric_set\infra.node.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [138/153] 验证文件: examples\service-localization\infra\storage\localization.prometheus.core.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [139/153] 验证文件: examples\service-localization\product\entity_set\product.api.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [140/153] 验证文件: examples\service-localization\product\entity_set\product.journey.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [141/153] 验证文件: examples\service-localization\product\link\data_link\product.api_related_to_product.api.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [142/153] 验证文件: examples\service-localization\product\link\entity_set_link\product.journey_depends_on_product.api.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [143/153] 验证文件: examples\service-localization\product\link\storage_link\product.api.metrics_to_prometheus.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [144/153] 验证文件: examples\service-localization\product\metric_set\product.api.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [145/153] 验证文件: examples\service-localization\service\entity_set\service.app.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [146/153] 验证文件: examples\service-localization\service\link\data_link\service.app_related_to_service.app.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [147/153] 验证文件: examples\service-localization\service\link\data_link\service.app_related_to_service.app.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [148/153] 验证文件: examples\service-localization\service\link\entity_set_link\service.app_calls_service.app.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [149/153] 验证文件: examples\service-localization\service\link\storage_link\service.app.logs_to_elasticsearch.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [150/153] 验证文件: examples\service-localization\service\link\storage_link\service.app.metrics_to_prometheus.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [151/153] 验证文件: examples\service-localization\service\log_set\service.app.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [152/153] 验证文件: examples\service-localization\service\metric_set\service.app.metrics.yaml
+----------------------------------------
+✅ 验证通过
+
+📄 [153/153] 验证文件: examples\service-localization\service\storage\localization.elasticsearch.logs.yaml
+----------------------------------------
+✅ 验证通过
+
+============================================================
+# 批量配置文件验证报告
+**目录**: examples
+**验证时间**: 2026-11-27 23:30:03
+
+## 📊 验证统计
+- 总文件数: 153
+- 验证通过: 153
+- 验证失败: 0
+- 成功率: 100.0%
+
+## ✅ 验证结果
+所有配置文件验证通过！
+
+## ⚠️ 有警告的文件 (7 个)
+
+### examples\incident-investigation\platform\metric_set\platform.service.metrics.yaml
+**警告:**
+- 字段 'spec.metrics[0].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[1].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[2].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[3].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[4].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[5].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[6].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[7].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[8].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[9].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+### examples\incident-investigation\platform\runbook_set\platform.service.ops.yaml
+**警告:**
+- 字段 'spec.observations' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.toolkits' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.knowledge' 已被弃用 (deprecated)，建议使用替代方案
+- 字段 'spec.automations' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.skills' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.terms' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+### examples\quickstart-multidomain\umodel\devops\metric_set\devops.metric.service.yaml
+**警告:**
+- 字段 'spec.metrics[0].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[1].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[2].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+### examples\service-localization\data\metric_set\data.store.metrics.yaml
+**警告:**
+- 字段 'spec.metrics[0].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[1].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[2].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+### examples\service-localization\infra\metric_set\infra.node.metrics.yaml
+**警告:**
+- 字段 'spec.metrics[0].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[1].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+### examples\service-localization\product\metric_set\product.api.metrics.yaml
+**警告:**
+- 字段 'spec.metrics[0].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[1].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[2].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+### examples\service-localization\service\metric_set\service.app.metrics.yaml
+**警告:**
+- 字段 'spec.metrics[0].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[1].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+- 字段 'spec.metrics[2].query_mode' 处于实验阶段 (experimental)，可能会有破坏性变更
+
+## ✅ 完全通过的文件 (146 个)
+- examples\extensible-storage\clickhouse.storage.yaml
+- examples\extensible-storage\victoriametrics.storage.yaml
+- examples\incident-investigation\business\entity_set\business.order_flow.yaml
+- examples\incident-investigation\business\entity_set\business.promotion.yaml
+- examples\incident-investigation\cross-domain\link\entity_set_link\business.order_flow_depends_on_platform.service.yaml
+- examples\incident-investigation\cross-domain\link\entity_set_link\business.promotion_triggers_platform.config_change.yaml
+- examples\incident-investigation\cross-domain\link\entity_set_link\platform.service_runs_as_runtime.workload.yaml
+- examples\incident-investigation\platform\entity_set\platform.config_change.yaml
+- examples\incident-investigation\platform\entity_set\platform.deployment.yaml
+- examples\incident-investigation\platform\entity_set\platform.incident.yaml
+- examples\incident-investigation\platform\entity_set\platform.service.yaml
+- examples\incident-investigation\platform\entity_set\platform.team.yaml
+- examples\incident-investigation\platform\link\data_link\platform.service_related_to_platform.service.logs.yaml
+- examples\incident-investigation\platform\link\data_link\platform.service_related_to_platform.service.metrics.yaml
+- examples\incident-investigation\platform\link\entity_set_link\platform.config_change_affects_platform.service.yaml
+- examples\incident-investigation\platform\link\entity_set_link\platform.deployment_targets_platform.service.yaml
+- examples\incident-investigation\platform\link\entity_set_link\platform.incident_impacts_platform.service.yaml
+- examples\incident-investigation\platform\link\entity_set_link\platform.service_calls_platform.service.yaml
+- examples\incident-investigation\platform\link\entity_set_link\platform.team_owns_platform.service.yaml
+- examples\incident-investigation\platform\link\runbook_link\platform.service_to_platform.service.ops.yaml
+- examples\incident-investigation\platform\link\storage_link\platform.service.logs_to_elasticsearch.yaml
+- examples\incident-investigation\platform\link\storage_link\platform.service.metrics_to_prometheus.yaml
+- examples\incident-investigation\platform\log_set\platform.service.logs.yaml
+- examples\incident-investigation\platform\storage\platform.elasticsearch.logs.yaml
+- examples\incident-investigation\platform\storage\platform.prometheus.core.yaml
+- examples\incident-investigation\runtime\entity_set\runtime.cluster.yaml
+- examples\incident-investigation\runtime\entity_set\runtime.namespace.yaml
+- examples\incident-investigation\runtime\entity_set\runtime.pod.yaml
+- examples\incident-investigation\runtime\entity_set\runtime.workload.yaml
+- examples\incident-investigation\runtime\link\entity_set_link\runtime.cluster_contains_runtime.namespace.yaml
+- examples\incident-investigation\runtime\link\entity_set_link\runtime.namespace_contains_runtime.workload.yaml
+- examples\incident-investigation\runtime\link\entity_set_link\runtime.workload_schedules_runtime.pod.yaml
+- examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.dealer.yaml
+- examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.factory.yaml
+- examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.production_order.yaml
+- examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.shipment.yaml
+- examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.vehicle.yaml
+- examples\quickstart-multidomain\umodel\automaker\entity_set\automaker.warehouse.yaml
+- examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.dealer_serves_automaker.vehicle.yaml
+- examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.factory_executes_automaker.production_order.yaml
+- examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.production_order_produces_automaker.vehicle.yaml
+- examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.shipment_contains_automaker.vehicle.yaml
+- examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.shipment_delivers_to_automaker.dealer.yaml
+- examples\quickstart-multidomain\umodel\automaker\link\entity_set_link\automaker.warehouse_ships_automaker.shipment.yaml
+- examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\automaker.vehicle_supported_by_devops.service.yaml
+- examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\devops.deployment_targets_k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\devops.environment_maps_k8s.namespace.yaml
+- examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\devops.service_runs_k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\game.server_runs_k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\cross-domain\link\entity_set_link\supplier.production_batch_supported_by_devops.service.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.change_request.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.deployment.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.environment.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.incident.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.pipeline.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.release.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.repository.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.service.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.slo.yaml
+- examples\quickstart-multidomain\umodel\devops\entity_set\devops.team.yaml
+- examples\quickstart-multidomain\umodel\devops\event_set\devops.event.deployment.yaml
+- examples\quickstart-multidomain\umodel\devops\link\data_link\devops.service_related_to_devops.event.deployment.yaml
+- examples\quickstart-multidomain\umodel\devops\link\data_link\devops.service_related_to_devops.log.service.yaml
+- examples\quickstart-multidomain\umodel\devops\link\data_link\devops.service_related_to_devops.metric.service.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.change_request_approves_devops.deployment.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.deployment_deploys_devops.service.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.incident_impacts_devops.service.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.pipeline_exec_devops.service.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.pipeline_produces_devops.deployment.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.release_contains_devops.deployment.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.repository_exec_devops.pipeline.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.service_contains_devops.repository.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.service_measured_by_devops.slo.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.service_runs_in_devops.environment.yaml
+- examples\quickstart-multidomain\umodel\devops\link\entity_set_link\devops.team_contains_devops.service.yaml
+- examples\quickstart-multidomain\umodel\devops\link\storage_link\devops.event.deployment_to_mysql.yaml
+- examples\quickstart-multidomain\umodel\devops\link\storage_link\devops.log.service_to_elasticsearch.yaml
+- examples\quickstart-multidomain\umodel\devops\link\storage_link\devops.metric.service_to_prometheus.yaml
+- examples\quickstart-multidomain\umodel\devops\log_set\devops.log.service.yaml
+- examples\quickstart-multidomain\umodel\devops\storage\devops.elasticsearch.logs.yaml
+- examples\quickstart-multidomain\umodel\devops\storage\devops.mysql.events.yaml
+- examples\quickstart-multidomain\umodel\devops\storage\devops.prometheus.core.yaml
+- examples\quickstart-multidomain\umodel\game\entity_set\game.account.yaml
+- examples\quickstart-multidomain\umodel\game\entity_set\game.character.yaml
+- examples\quickstart-multidomain\umodel\game\entity_set\game.dungeon_run.yaml
+- examples\quickstart-multidomain\umodel\game\entity_set\game.guild.yaml
+- examples\quickstart-multidomain\umodel\game\entity_set\game.market_order.yaml
+- examples\quickstart-multidomain\umodel\game\entity_set\game.server.yaml
+- examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.account_owns_game.character.yaml
+- examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.character_lists_game.market_order.yaml
+- examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.character_runs_game.dungeon_run.yaml
+- examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.guild_contains_game.character.yaml
+- examples\quickstart-multidomain\umodel\game\link\entity_set_link\game.server_hosts_game.account.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.cluster.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.ingress.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.namespace.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.node.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.pod.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.service.yaml
+- examples\quickstart-multidomain\umodel\k8s\entity_set\k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.cluster_contains_k8s.namespace.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.cluster_contains_k8s.node.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.cluster_contains_k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.ingress_exposes_k8s.service.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.namespace_contains_k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.pod_runs_k8s.node.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.service_routes_to_k8s.workload.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.workload_owns_k8s.pod.yaml
+- examples\quickstart-multidomain\umodel\k8s\link\entity_set_link\k8s.workload_runs_k8s.node.yaml
+- examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.component_lot.yaml
+- examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.delivery_order.yaml
+- examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.material_lot.yaml
+- examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.production_batch.yaml
+- examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.purchase_order.yaml
+- examples\quickstart-multidomain\umodel\supplier\entity_set\supplier.vendor.yaml
+- examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.component_lot_fulfills_supplier.delivery_order.yaml
+- examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.material_lot_feeds_supplier.production_batch.yaml
+- examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.production_batch_produces_supplier.component_lot.yaml
+- examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.purchase_order_receives_supplier.material_lot.yaml
+- examples\quickstart-multidomain\umodel\supplier\link\entity_set_link\supplier.vendor_supplies_supplier.purchase_order.yaml
+- examples\service-localization\cross-domain\link\entity_set_link\data.store_hosted_on_infra.node.yaml
+- examples\service-localization\cross-domain\link\entity_set_link\product.api_calls_service.app.yaml
+- examples\service-localization\cross-domain\link\entity_set_link\service.app_reads_writes_data.store.yaml
+- examples\service-localization\cross-domain\link\entity_set_link\service.app_runs_on_infra.pod.yaml
+- examples\service-localization\data\entity_set\data.store.yaml
+- examples\service-localization\data\link\data_link\data.store_related_to_data.store.metrics.yaml
+- examples\service-localization\data\link\storage_link\data.store.metrics_to_prometheus.yaml
+- examples\service-localization\infra\entity_set\infra.node.yaml
+- examples\service-localization\infra\entity_set\infra.pod.yaml
+- examples\service-localization\infra\link\data_link\infra.node_related_to_infra.node.metrics.yaml
+- examples\service-localization\infra\link\entity_set_link\infra.pod_scheduled_on_infra.node.yaml
+- examples\service-localization\infra\link\storage_link\infra.node.metrics_to_prometheus.yaml
+- examples\service-localization\infra\storage\localization.prometheus.core.yaml
+- examples\service-localization\product\entity_set\product.api.yaml
+- examples\service-localization\product\entity_set\product.journey.yaml
+- examples\service-localization\product\link\data_link\product.api_related_to_product.api.metrics.yaml
+- examples\service-localization\product\link\entity_set_link\product.journey_depends_on_product.api.yaml
+- examples\service-localization\product\link\storage_link\product.api.metrics_to_prometheus.yaml
+- examples\service-localization\service\entity_set\service.app.yaml
+- examples\service-localization\service\link\data_link\service.app_related_to_service.app.logs.yaml
+- examples\service-localization\service\link\data_link\service.app_related_to_service.app.metrics.yaml
+- examples\service-localization\service\link\entity_set_link\service.app_calls_service.app.yaml
+- examples\service-localization\service\link\storage_link\service.app.logs_to_elasticsearch.yaml
+- examples\service-localization\service\link\storage_link\service.app.metrics_to_prometheus.yaml
+- examples\service-localization\service\log_set\service.app.logs.yaml
+- examples\service-localization\service\storage\localization.elasticsearch.logs.yaml
+
+📄 批量验证报告已保存到: batch_validation_report_examples.md

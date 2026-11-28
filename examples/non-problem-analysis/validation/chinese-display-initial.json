@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-11-27T13:33:31.620Z",
+  "url": "http://localhost:5173/workspaces/non-problem-analysis/umodel",
+  "mocked": false,
+  "passed": false,
+  "error": "Error: browserType.launch: Executable doesn't exist at C:\\Users\\70791\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1223\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+}

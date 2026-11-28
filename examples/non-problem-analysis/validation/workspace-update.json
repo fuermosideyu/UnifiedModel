@@ -1,0 +1,871 @@
+{
+  "fixture_id": "non-problem-analysis-v1",
+  "data_origin": "synthetic",
+  "generated_at": "2026-11-27T08:18:53.655Z",
+  "workspace": "non-problem-analysis",
+  "address": "http://localhost:8080",
+  "fingerprint": "a7c35a1bbfc504f4eb9974d259413704fec0ffdc9fd7d73e03cdb538bc89a7d7",
+  "real_log_reads": false,
+  "skill_executed": false,
+  "checks": [
+    {
+      "name": "local model references and fixture consistency",
+      "passed": true,
+      "model_elements": 30,
+      "entities": 25,
+      "relations": 32
+    },
+    {
+      "name": "public model validation",
+      "passed": true,
+      "warnings": [
+        {
+          "field": "elements[0].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[0].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[1].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[1].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[2].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[2].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[3].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[3].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[4].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[4].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[5].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[5].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[6].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[6].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[7].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[7].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[8].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[8].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[9].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[9].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[10].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[10].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[11].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[11].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[12].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[12].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[13].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[13].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[14].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[14].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[15].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[15].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[16].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[16].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[17].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[17].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[18].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[18].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[19].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[19].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[20].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[20].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[21].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[21].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[22].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[22].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[23].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[23].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[24].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[24].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[25].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[25].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[26].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[26].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[27].spec.skills",
+          "reason": "field is experimental and may change in future versions"
+        },
+        {
+          "field": "elements[27].spec.knowledge",
+          "reason": "field is deprecated and may change in future versions"
+        },
+        {
+          "field": "elements[27].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[28].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[29].spec.display_name",
+          "reason": "field is not defined in schema"
+        }
+      ]
+    },
+    {
+      "name": "additive model update",
+      "passed": true,
+      "written": 20,
+      "previous": 17,
+      "resulting": 30
+    },
+    {
+      "name": "method discovery before seeding",
+      "passed": true,
+      "existing_entity_count": 0,
+      "discovered": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析（待开发）",
+          "description": "仅验证方法发现。实现未开发、未安装；不得执行。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"data_origin\":\"synthetic\",\"execution_enabled\":\"false\",\"implementation_status\":\"planned\"}",
+          "tags": "null",
+          "files": "null"
+        }
+      ]
+    },
+    {
+      "name": "seed entities",
+      "passed": true,
+      "accepted": 25,
+      "existing_preserved": 0
+    },
+    {
+      "name": "seed relations",
+      "passed": true,
+      "accepted": 32,
+      "existing_preserved": 0
+    },
+    {
+      "name": "fixture verification and existing content preservation",
+      "passed": true,
+      "fixture_entities": 25,
+      "fixture_relations": 32,
+      "total_entities": 25,
+      "total_relations": 32,
+      "model_elements": 30
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "title": "模型：十类对象",
+      "request": {
+        "query": ".umodel with(domain='non_problem', kind='entity_set') | project name | sort name | limit 100"
+      },
+      "expected": {
+        "min_count": 10,
+        "contains": [
+          {
+            "name": "non_problem.attribution"
+          },
+          {
+            "name": "non_problem.case"
+          },
+          {
+            "name": "non_problem.fault_category"
+          },
+          {
+            "name": "non_problem.issue"
+          },
+          {
+            "name": "non_problem.phenomenon"
+          },
+          {
+            "name": "non_problem.problem_type"
+          },
+          {
+            "name": "non_problem.root_cause"
+          },
+          {
+            "name": "non_problem.analysis"
+          },
+          {
+            "name": "non_problem.log_source"
+          },
+          {
+            "name": "non_problem.evidence"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "name": "non_problem.analysis"
+        },
+        {
+          "name": "non_problem.attribution"
+        },
+        {
+          "name": "non_problem.case"
+        },
+        {
+          "name": "non_problem.evidence"
+        },
+        {
+          "name": "non_problem.fault_category"
+        },
+        {
+          "name": "non_problem.issue"
+        },
+        {
+          "name": "non_problem.log_source"
+        },
+        {
+          "name": "non_problem.phenomenon"
+        },
+        {
+          "name": "non_problem.problem_type"
+        },
+        {
+          "name": "non_problem.root_cause"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "title": "问题单的原始 UE 日志路径",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.issue') | where ticket_number = 'SYN-I-001' | project ticket_number,ue_log_ref"
+      },
+      "expected": {
+        "rows": [
+          {
+            "ticket_number": "SYN-I-001",
+            "ue_log_ref": "fixture://collection-01/ue/special-log"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "ticket_number": "SYN-I-001",
+          "ue_log_ref": "fixture://collection-01/ue/special-log"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q03",
+      "title": "由问题单查到分析，再查到两侧日志",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a)-[:``来源问题单``]->(i {ticket_number: 'SYN-I-001'}), (a)-[r:``使用来源``]->(l) WHERE a.analysis_id = 'SYN-A-001' RETURN l.source_id AS source_id, l.source_kind AS source_kind, r.association_status AS association_status`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-UE-01",
+            "source_kind": "ue",
+            "association_status": "verified"
+          },
+          {
+            "source_id": "SYN-L-BS-01",
+            "source_kind": "base_station_excel",
+            "association_status": "verified"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-UE-01",
+          "source_kind": "ue",
+          "association_status": "verified"
+        },
+        {
+          "source_id": "SYN-L-BS-01",
+          "source_kind": "base_station_excel",
+          "association_status": "verified"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "title": "无问题单分析仍能找到 UE 和基站来源",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-002'})-[r:``使用来源``]->(l) RETURN l.source_id AS source_id, l.source_kind AS source_kind`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-UE-02",
+            "source_kind": "ue"
+          },
+          {
+            "source_id": "SYN-L-BS-02",
+            "source_kind": "base_station_excel"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-UE-02",
+          "source_kind": "ue"
+        },
+        {
+          "source_id": "SYN-L-BS-02",
+          "source_kind": "base_station_excel"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "title": "无问题单入口没有伪造问题单边",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-002'})-[:``来源问题单``]->(i) RETURN i.ticket_number AS ticket_number`)"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "title": "Excel 证据回到文件、sheet 和实际行号",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-001'})-[:``记录证据``]->(e)-[:``取自来源``]->(l) WHERE l.source_kind = 'base_station_excel' RETURN l.source_id AS source_id, e.sheet_name AS sheet_name, e.excel_row AS excel_row, e.cell_ref AS cell_ref, e.parser_version AS parser_version`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-BS-01",
+            "sheet_name": "Events",
+            "excel_row": "8",
+            "cell_ref": "A8:D8",
+            "parser_version": "fixture-reader-not-executed"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-BS-01",
+          "sheet_name": "Events",
+          "excel_row": "8",
+          "cell_ref": "A8:D8",
+          "parser_version": "fixture-reader-not-executed"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q07",
+      "title": "多执行候选来源保持分离",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-003'})-[r:``使用来源``]->(l) WHERE r.association_status = 'candidate' RETURN l.source_id AS source_id, l.execution_ref AS execution_ref, l.device_ref AS device_ref`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-BS-01",
+            "execution_ref": "run-01",
+            "device_ref": "ue-01"
+          },
+          {
+            "source_id": "SYN-L-BS-OTHER",
+            "execution_ref": "run-other",
+            "device_ref": "ue-other"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-BS-01",
+          "execution_ref": "run-01",
+          "device_ref": "ue-01"
+        },
+        {
+          "source_id": "SYN-L-BS-OTHER",
+          "execution_ref": "run-other",
+          "device_ref": "ue-other"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "title": "未确认候选不进入已核实基站来源查询",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-003'})-[r:``使用来源``]->(l) WHERE r.association_status = 'verified' AND l.source_kind = 'base_station_excel' RETURN l.source_id AS source_id`)"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "title": "基站文件缺失可查询",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-004'})-[:``使用来源``]->(l) WHERE l.availability = 'not_found' RETURN l.source_id AS source_id, l.availability AS availability`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-BS-MISSING",
+            "availability": "not_found"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-BS-MISSING",
+          "availability": "not_found"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "title": "原单与日志版本冲突并列保留",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.analysis') | where analysis_id = 'SYN-A-005' | project context_status,reported_ue_version,observed_ue_version,conclusion_status"
+      },
+      "expected": {
+        "rows": [
+          {
+            "context_status": "conflicting",
+            "reported_ue_version": "sim-v1",
+            "observed_ue_version": "sim-v2",
+            "conclusion_status": "undetermined"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "context_status": "conflicting",
+          "reported_ue_version": "sim-v1",
+          "observed_ue_version": "sim-v2",
+          "conclusion_status": "undetermined"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "title": "零命中保存读取覆盖，不确认事件不存在",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.evidence') | where evidence_id = 'SYN-E-EMPTY' | where read_status = 'empty' | project evidence_id,evidence_kind,read_status"
+      },
+      "expected": {
+        "rows": [
+          {
+            "evidence_id": "SYN-E-EMPTY",
+            "evidence_kind": "query_coverage",
+            "read_status": "empty"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "evidence_id": "SYN-E-EMPTY",
+          "evidence_kind": "query_coverage",
+          "read_status": "empty"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "title": "经验引用只返回 Wiki 索引",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-001'})-[:``参考案例``]->(c) RETURN c.case_id AS case_id, c.wiki_uri AS wiki_uri, c.wiki_revision AS wiki_revision, c.content_owner AS content_owner`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "case_id": "SYN-C-001",
+            "wiki_uri": "https://example.invalid/wiki/case/SYN-C-001",
+            "wiki_revision": "fixture-rev-1",
+            "content_owner": "llm_wiki"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "case_id": "SYN-C-001",
+          "wiki_uri": "https://example.invalid/wiki/case/SYN-C-001",
+          "wiki_revision": "fixture-rev-1",
+          "content_owner": "llm_wiki"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q13",
+      "title": "原因项候选与本次因果确认分开",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (a {analysis_id: 'SYN-A-001'})-[r:``检验候选``]->(c) RETURN c.root_cause_id AS root_cause_id, r.assessment AS assessment, r.causal_role AS causal_role`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "root_cause_id": "SYN-RC-001",
+            "assessment": "undetermined",
+            "causal_role": "unknown"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "root_cause_id": "SYN-RC-001",
+          "assessment": "undetermined",
+          "causal_role": "unknown"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q14",
+      "title": "类型可发现 Skill 与知识目录",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.analysis') | entity-call __list_method__()"
+      },
+      "expected": {
+        "contains": [
+          {
+            "name": "list_skills"
+          },
+          {
+            "name": "list_knowledge"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "name": "__list_method__",
+          "display_name": "List Available Methods",
+          "description": "Get all methods supported by current EntitySet",
+          "params": "null",
+          "returns": "[{\"key\":\"name\",\"type\":\"varchar\",\"display_name\":\"Method Name\",\"description\":\"\"},{\"key\":\"display_name\",\"type\":\"varchar\",\"display_name\":\"Method Display Name\",\"description\":\"\"},{\"key\":\"description\",\"type\":\"varchar\",\"display_name\":\"Method Description\",\"description\":\"\"},{\"key\":\"params\",\"type\":\"varchar\",\"display_name\":\"Method Parameters (JSON)\",\"description\":\"\"},{\"key\":\"returns\",\"type\":\"varchar\",\"display_name\":\"Method Returns (JSON)\",\"description\":\"\"}]"
+        },
+        {
+          "name": "list_data_set",
+          "display_name": "List DataSets",
+          "description": "Get DataSets(MetricSet, LogSet, TraceSet, EventSet...) related to EntitySet",
+          "params": "[{\"key\":\"data_set_types\",\"type\":\"array\\u003cvarchar\\u003e\",\"display_name\":\"Data Set Types, metric_set, log_set, trace_set, event_set\",\"description\":\"\",\"required\":false},{\"key\":\"detail\",\"type\":\"boolean\",\"display_name\":\"Detail Info, if true, return all fields of DataSet\",\"description\":\"\",\"required\":false,\"default\":false}]",
+          "returns": "[{\"key\":\"data_set_id\",\"type\":\"varchar\",\"display_name\":\"data_set_id\",\"description\":\"\"},{\"key\":\"type\",\"type\":\"varchar\",\"display_name\":\"type\",\"description\":\"\"},{\"key\":\"domain\",\"type\":\"varchar\",\"display_name\":\"domain\",\"description\":\"\"},{\"key\":\"name\",\"type\":\"varchar\",\"display_name\":\"name\",\"description\":\"\"},{\"key\":\"fields_mapping\",\"type\":\"varchar\",\"display_name\":\"fields_mapping\",\"description\":\"\"},{\"key\":\"filterable_fields\",\"type\":\"varchar\",\"display_name\":\"filterable_fields\",\"description\":\"\"},{\"key\":\"fields\",\"type\":\"varchar\",\"display_name\":\"fields\",\"description\":\"\"},{\"key\":\"storage_info\",\"type\":\"varchar\",\"display_name\":\"storage_info\",\"description\":\"\"},{\"key\":\"storage_link_info\",\"type\":\"varchar\",\"display_name\":\"storage_link_info\",\"description\":\"\"},{\"key\":\"data_link_detail\",\"type\":\"varchar\",\"display_name\":\"data_link_detail\",\"description\":\"\"},{\"key\":\"data_set_detail\",\"type\":\"varchar\",\"display_name\":\"data_set_detail\",\"description\":\"\"},{\"key\":\"storage_detail\",\"type\":\"varchar\",\"display_name\":\"storage_detail\",\"description\":\"\"},{\"key\":\"storage_link_detail\",\"type\":\"varchar\",\"display_name\":\"storage_link_detail\",\"description\":\"\"}]"
+        },
+        {
+          "name": "get_logs",
+          "display_name": "Get Logs",
+          "description": "Get log query plan from a LogSet",
+          "params": "[{\"key\":\"domain\",\"type\":\"varchar\",\"display_name\":\"log_set Domain\",\"description\":\"\",\"required\":true},{\"key\":\"name\",\"type\":\"varchar\",\"display_name\":\"log_set Name\",\"description\":\"\",\"required\":true},{\"key\":\"query\",\"type\":\"varchar\",\"display_name\":\"Query expression for the log set\",\"description\":\"Basic SPL where syntax, for example service_id = 'service_a' and level in ['ERROR', 'WARN'].\",\"required\":false},{\"key\":\"storage_domain\",\"type\":\"varchar\",\"display_name\":\"Storage Domain\",\"description\":\"Optional storage domain used to select a specific StorageLink target.\",\"required\":false},{\"key\":\"storage_name\",\"type\":\"varchar\",\"display_name\":\"Storage Name\",\"description\":\"Optional storage name used to select a specific StorageLink target.\",\"required\":false},{\"key\":\"storage_kind\",\"type\":\"varchar\",\"display_name\":\"Storage Kind\",\"description\":\"Optional storage kind used to select a specific StorageLink target.\",\"required\":false}]",
+          "returns": "[{\"key\":\"query\",\"type\":\"varchar\",\"display_name\":\"Log query plan\",\"description\":\"\"}]"
+        },
+        {
+          "name": "get_metrics",
+          "display_name": "Get Metrics",
+          "description": "Get metric query plan from a MetricSet",
+          "params": "[{\"key\":\"domain\",\"type\":\"varchar\",\"display_name\":\"metric_set Domain\",\"description\":\"\",\"required\":true},{\"key\":\"name\",\"type\":\"varchar\",\"display_name\":\"metric_set Name\",\"description\":\"\",\"required\":true},{\"key\":\"metric\",\"type\":\"varchar\",\"display_name\":\"Metric name\",\"description\":\"Optional metric name. When omitted, all metrics in the MetricSet are planned.\",\"required\":false},{\"key\":\"query\",\"type\":\"varchar\",\"display_name\":\"Query expression for metric labels\",\"description\":\"Basic SPL where syntax, for example service_id = 'service_a' and environment = 'prod'.\",\"required\":false},{\"key\":\"query_type\",\"type\":\"varchar\",\"display_name\":\"Prometheus query type\",\"description\":\"range or instant. Defaults to the MetricSet/storage preference.\",\"required\":false},{\"key\":\"step\",\"type\":\"varchar\",\"display_name\":\"Range query step\",\"description\":\"Range query step, for example 1m.\",\"required\":false},{\"key\":\"aggregate\",\"type\":\"boolean\",\"display_name\":\"Aggregate time series\",\"description\":\"Whether to aggregate the time series.\",\"required\":false,\"default\":true},{\"key\":\"storage_domain\",\"type\":\"varchar\",\"display_name\":\"Storage Domain\",\"description\":\"Optional storage domain used to select a specific StorageLink target.\",\"required\":false},{\"key\":\"storage_name\",\"type\":\"varchar\",\"display_name\":\"Storage Name\",\"description\":\"Optional storage name used to select a specific StorageLink target.\",\"required\":false},{\"key\":\"storage_kind\",\"type\":\"varchar\",\"display_name\":\"Storage Kind\",\"description\":\"Optional storage kind used to select a specific StorageLink target.\",\"required\":false}]",
+          "returns": "[{\"key\":\"query\",\"type\":\"varchar\",\"display_name\":\"Metric query plan\",\"description\":\"\"}]"
+        },
+        {
+          "name": "list_skills",
+          "display_name": "List Skills",
+          "description": "Get Skills from RunbookSets related to EntitySet",
+          "params": "[{\"key\":\"skill_ids\",\"type\":\"array\\u003cvarchar\\u003e\",\"display_name\":\"Skill IDs to filter\",\"description\":\"\",\"required\":false},{\"key\":\"detail\",\"type\":\"boolean\",\"display_name\":\"Detail Info, if true, return skill_detail\",\"description\":\"\",\"required\":false,\"default\":false}]",
+          "returns": "[{\"key\":\"skill_id\",\"type\":\"varchar\",\"display_name\":\"skill_id\",\"description\":\"\"},{\"key\":\"skill_name\",\"type\":\"varchar\",\"display_name\":\"skill_name\",\"description\":\"\"},{\"key\":\"display_name\",\"type\":\"varchar\",\"display_name\":\"display_name\",\"description\":\"\"},{\"key\":\"description\",\"type\":\"varchar\",\"display_name\":\"description\",\"description\":\"\"},{\"key\":\"license\",\"type\":\"varchar\",\"display_name\":\"license\",\"description\":\"\"},{\"key\":\"compatibility\",\"type\":\"varchar\",\"display_name\":\"compatibility\",\"description\":\"\"},{\"key\":\"allowed_tools\",\"type\":\"varchar\",\"display_name\":\"allowed_tools\",\"description\":\"\"},{\"key\":\"skill_url\",\"type\":\"varchar\",\"display_name\":\"skill_url\",\"description\":\"\"},{\"key\":\"priority\",\"type\":\"integer\",\"display_name\":\"priority\",\"description\":\"\"},{\"key\":\"metadata\",\"type\":\"varchar\",\"display_name\":\"metadata\",\"description\":\"\"},{\"key\":\"tags\",\"type\":\"varchar\",\"display_name\":\"tags\",\"description\":\"\"},{\"key\":\"files\",\"type\":\"varchar\",\"display_name\":\"files\",\"description\":\"\"},{\"key\":\"skill_detail\",\"type\":\"varchar\",\"display_name\":\"skill_detail\",\"description\":\"\"}]"
+        },
+        {
+          "name": "list_knowledge",
+          "display_name": "List Knowledge",
+          "description": "Get Knowledge from RunbookSets related to EntitySet",
+          "params": "[{\"key\":\"knowledge_ids\",\"type\":\"array\\u003cvarchar\\u003e\",\"display_name\":\"Knowledge IDs to filter, format: \\u003crunbook_domain\\u003e@runbook_set@\\u003crunbook_name\\u003e@knowledge@\\u003cknowledge_name\\u003e\",\"description\":\"\",\"required\":false},{\"key\":\"detail\",\"type\":\"boolean\",\"display_name\":\"Detail Info, if true, return all fields of Knowledge\",\"description\":\"\",\"required\":false,\"default\":false}]",
+          "returns": "[{\"key\":\"knowledge_id\",\"type\":\"varchar\",\"display_name\":\"knowledge_id\",\"description\":\"\"},{\"key\":\"knowledge_name\",\"type\":\"varchar\",\"display_name\":\"knowledge_name\",\"description\":\"\"},{\"key\":\"display_name\",\"type\":\"varchar\",\"display_name\":\"display_name\",\"description\":\"\"},{\"key\":\"description\",\"type\":\"varchar\",\"display_name\":\"description\",\"description\":\"\"},{\"key\":\"content_type\",\"type\":\"varchar\",\"display_name\":\"content_type\",\"description\":\"\"},{\"key\":\"apply_policy\",\"type\":\"varchar\",\"display_name\":\"apply_policy\",\"description\":\"\"},{\"key\":\"content\",\"type\":\"varchar\",\"display_name\":\"content\",\"description\":\"\"},{\"key\":\"content_url\",\"type\":\"varchar\",\"display_name\":\"content_url\",\"description\":\"\"},{\"key\":\"knowledge_detail\",\"type\":\"varchar\",\"display_name\":\"knowledge_detail\",\"description\":\"\"},{\"key\":\"runbook_link_detail\",\"type\":\"varchar\",\"display_name\":\"runbook_link_detail\",\"description\":\"\"},{\"key\":\"runbook_set_detail\",\"type\":\"varchar\",\"display_name\":\"runbook_set_detail\",\"description\":\"\"}]"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q15",
+      "title": "发现的 Skill 明确标为待开发",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.analysis') | entity-call list_skills()"
+      },
+      "expected": {
+        "contains": [
+          {
+            "skill_name": "non-problem-analysis",
+            "metadata.implementation_status": "planned",
+            "metadata.execution_enabled": "false"
+          }
+        ],
+        "min_count": 1
+      },
+      "actual": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析（待开发）",
+          "description": "仅验证方法发现。实现未开发、未安装；不得执行。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"data_origin\":\"synthetic\",\"execution_enabled\":\"false\",\"implementation_status\":\"planned\"}",
+          "tags": "null",
+          "files": "null"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q16",
+      "title": "请求上下文可用于未入图对象的方法发现",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.analysis') | entity-call list_skills()",
+        "entity_data": {
+          "header": [
+            "analysis_id",
+            "entry_mode"
+          ],
+          "data": [
+            [
+              "SYN-TRANSIENT-NOT-STORED",
+              "ad_hoc"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "contains": [
+          {
+            "skill_name": "non-problem-analysis"
+          }
+        ],
+        "min_count": 1
+      },
+      "actual": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析（待开发）",
+          "description": "仅验证方法发现。实现未开发、未安装；不得执行。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"data_origin\":\"synthetic\",\"execution_enabled\":\"false\",\"implementation_status\":\"planned\"}",
+          "tags": "null",
+          "files": "null"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q17",
+      "title": "entity_data 没有被自动持久化",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.analysis') | where analysis_id = 'SYN-TRANSIENT-NOT-STORED'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q18",
+      "title": "知识入口带模拟和未接通标识",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.analysis') | entity-call list_knowledge([] , true)"
+      },
+      "expected": {
+        "contains": [
+          {
+            "knowledge_name": "experience-index",
+            "knowledge_detail.tags.data_origin": "synthetic",
+            "knowledge_detail.tags.retrieval_status": "not_connected"
+          }
+        ],
+        "min_count": 1
+      },
+      "actual": [
+        {
+          "knowledge_id": "non_problem@runbook_set@non_problem.analysis.methods@knowledge@experience-index",
+          "knowledge_name": "experience-index",
+          "display_name": "经验页面入口（模拟）",
+          "description": "",
+          "content_type": "url",
+          "apply_policy": "{\"apply_type\":\"manual\"}",
+          "content": "",
+          "content_url": "https://example.invalid/non-problem/wiki",
+          "knowledge_detail": "{\"apply_policy\":{\"apply_type\":\"manual\"},\"content_type\":\"url\",\"content_url\":\"https://example.invalid/non-problem/wiki\",\"display_name\":{\"en_us\":\"Experience index (synthetic)\",\"zh_cn\":\"经验页面入口（模拟）\"},\"name\":\"experience-index\",\"short_description\":{\"en_us\":\"Wiki reference only; no real historical knowledge.\",\"zh_cn\":\"Wiki 页面索引；不返回真实历史知识。\"},\"tags\":{\"data_origin\":\"synthetic\",\"retrieval_status\":\"not_connected\"}}",
+          "runbook_link_detail": "[{\"kind\":\"runbook_link\",\"domain\":\"non_problem\",\"name\":\"non_problem.analysis_methods\",\"version\":\"v1.0.0\",\"spec\":{\"dest\":{\"domain\":\"non_problem\",\"kind\":\"runbook_set\",\"name\":\"non_problem.analysis.methods\"},\"display_name\":{\"en_us\":\"Binds analysis methods\",\"zh_cn\":\"绑定分析方法\"},\"src\":{\"domain\":\"non_problem\",\"kind\":\"entity_set\",\"name\":\"non_problem.analysis\"}}}]",
+          "runbook_set_detail": "{\"kind\":\"runbook_set\",\"domain\":\"non_problem\",\"name\":\"non_problem.analysis.methods\",\"version\":\"v1.0.0\",\"spec\":{\"display_name\":{\"en_us\":\"Non-problem analysis method catalog\",\"zh_cn\":\"非问题分析方法目录\"},\"knowledge\":[{\"apply_policy\":{\"apply_type\":\"manual\"},\"content_type\":\"url\",\"content_url\":\"https://example.invalid/non-problem/wiki\",\"display_name\":{\"en_us\":\"Experience index (synthetic)\",\"zh_cn\":\"经验页面入口（模拟）\"},\"name\":\"experience-index\",\"short_description\":{\"en_us\":\"Wiki reference only; no real historical knowledge.\",\"zh_cn\":\"Wiki 页面索引；不返回真实历史知识。\"},\"tags\":{\"data_origin\":\"synthetic\",\"retrieval_status\":\"not_connected\"}}],\"skills\":[{\"description\":{\"en_us\":\"Discovery declaration only. Not implemented or installed; do not execute.\",\"zh_cn\":\"仅验证方法发现。实现未开发、未安装；不得执行。\"},\"display_name\":{\"en_us\":\"Non-problem analysis (planned)\",\"zh_cn\":\"非问题分析（待开发）\"},\"metadata\":{\"data_origin\":\"synthetic\",\"execution_enabled\":\"false\",\"implementation_status\":\"planned\"},\"name\":\"non-problem-analysis\"}]}}"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "seed_fingerprint": "1ec1b7934c233e550bfddbc3f2ec078575ce8a315f1618b7921957f707223b25",
+  "verified_at": "2026-11-27T08:19:12.789Z",
+  "initial_query_error": "Error: Q11 零命中保存读取覆盖，不确认事件不存在: AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   '{\"evidence_id\":\"SYN-E-EMPTY\",\"evidence_kind\":\"query_coverage\",\"read_status\":\"empty\"}'\n- ]\n",
+  "query_recovery": "Q11 now uses successive scoped where stages; all current assertions passed."
+}

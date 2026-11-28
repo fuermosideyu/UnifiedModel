@@ -1,0 +1,6 @@
+WARN `--no-project` was provided, but no project was found
+Architecture guard failed:
+  - openwiki/.claims/concepts/query-planning-and-execution.json: business modules must not import provider implementation packages
+  - openwiki/.claims/concepts/workspace-and-object-graph.json: business modules must not import provider implementation packages
+  - openwiki/.claims/operations/providers-and-persistence.json: business modules must not import provider implementation packages
+  - openwiki/.claims/testing/query-and-contract-coverage.json: UModelAssistant is not part of the current open-source runtime

@@ -5,6 +5,7 @@ import type { UModelElement } from '../../api/types'
 import { useI18n } from '../../i18n'
 import {
   colorForKind,
+  domainDisplayName,
   elementKey,
   kindActsAsGraphNode,
   linkKinds,
@@ -18,6 +19,7 @@ import {
 
 export function SummarySidebar({
   stats,
+  domainDisplayNames = {},
   diff,
   kindFilters,
   domainFilters,
@@ -28,6 +30,7 @@ export function SummarySidebar({
   onToggleDomain,
 }: {
   stats: ReturnType<typeof summarize>
+  domainDisplayNames?: Record<string, unknown>
   diff: DraftDiff
   kindFilters: string[]
   domainFilters: string[]
@@ -127,7 +130,7 @@ export function SummarySidebar({
             <button key={domain} className={`ume-filter-row ${active ? 'active neutral' : ''}`} onClick={() => onToggleDomain(domain)} type="button">
               <span className="ume-filter-label">
                 <span className="ume-domain-dot" />
-                {domain === 'unknown' ? t('umodelExplorer.misc.unknown') : domain}
+                {domain === 'unknown' ? t('umodelExplorer.misc.unknown') : domainDisplayName(domain, domainDisplayNames)}
               </span>
               <strong>{count}</strong>
             </button>
@@ -258,6 +261,7 @@ function SectionTitle({ children }: { children: ReactNode }) {
 
 export function FilterBar({
   activeCount,
+  domainDisplayNames = {},
   focusIds,
   fullTextFilters,
   kindFilters,
@@ -275,6 +279,7 @@ export function FilterBar({
   onToggleStacking,
 }: {
   activeCount: number
+  domainDisplayNames?: Record<string, unknown>
   focusIds: string[]
   fullTextFilters: string[]
   kindFilters: string[]
@@ -352,7 +357,7 @@ export function FilterBar({
       {domainFilters.map((domain) => (
         <ActiveFilterChip
           key={domain}
-          label={domain === 'unknown' ? t('umodelExplorer.misc.unknown') : domain}
+          label={domain === 'unknown' ? t('umodelExplorer.misc.unknown') : domainDisplayName(domain, domainDisplayNames)}
           prefix={t('umodelExplorer.filter.domainPrefix')}
           dimmed={dimmed}
           onRemove={() => onRemoveDomain(domain)}

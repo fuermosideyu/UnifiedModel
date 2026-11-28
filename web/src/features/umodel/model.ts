@@ -687,7 +687,11 @@ export function formatKindLabel(kind: string): string {
 }
 
 export function titleForElement(element: UModelElement): string {
-  return element.name || elementKey(element)
+  return displayText((element.spec || {}).display_name) || element.name || elementKey(element)
+}
+
+export function domainDisplayName(domain: string, names: Record<string, unknown> = {}): string {
+  return optionalString(names[domain]) || domain
 }
 
 export function descriptionForElement(element: UModelElement): string {
@@ -723,7 +727,7 @@ export function tagsForElement(element: UModelElement): string[] {
   return source
     .map((item) => {
       if (typeof item === 'string') return item
-      if (isObject(item)) return optionalString(item.name) || optionalString(item.type) || ''
+      if (isObject(item)) return displayText(item.display_name) || optionalString(item.name) || optionalString(item.type) || ''
       return ''
     })
     .filter(Boolean)
@@ -764,6 +768,12 @@ export function asUnknownArray(value: unknown): unknown[] {
 
 export function optionalString(value: unknown): string | undefined {
   return typeof value === 'string' && value ? value : undefined
+}
+
+function displayText(value: unknown): string | undefined {
+  if (typeof value === 'string') return optionalString(value)
+  if (!isObject(value)) return undefined
+  return optionalString(value.zh_cn) || optionalString(value.en_us) || optionalString(value.en)
 }
 
 export function isObject(value: unknown): value is Record<string, unknown> {

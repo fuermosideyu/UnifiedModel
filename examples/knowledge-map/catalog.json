@@ -1,0 +1,462 @@
+{
+  "workspace": {
+    "id": "knowledge-map",
+    "name": "知识地图",
+    "description": "知识资源目录：BPCS 非问题案例库、测试设计领域知识图谱、用例代码仓 codedoc 知识、NV/AT/MML RAG 库。保存资源与来源关系，Skill/MCP 实现由宿主管理。",
+    "labels": {
+      "purpose": "knowledge-map",
+      "language": "zh-CN",
+      "catalog_id": "knowledge-map-2026-11-27"
+    },
+    "config": {
+      "domain_display_names": {
+        "知识地图": "知识地图"
+      }
+    }
+  },
+  "domain": "知识地图",
+  "declared_at": "2026-11-27",
+  "evidence_ref": "user-declaration:2026-11-27",
+  "nodes": [
+    {
+      "resource_id": "system:bpcs",
+      "node_type": "business_system",
+      "display_name": "BPCS问题确认单系统",
+      "description": "问题确认单的业务系统，是非问题案例库的原始业务资料来源。",
+      "lifecycle_status": "active",
+      "registration_status": "needs_details",
+      "business_purpose": "问题确认单管理",
+      "managed_object_types": [
+        "问题确认单"
+      ],
+      "documentation_ref": "",
+      "verification_status": "unverified",
+      "pending_items": [
+        "系统访问地址",
+        "数据 API 契约（如需接入）"
+      ]
+    },
+    {
+      "resource_id": "kb:non-problem-cases",
+      "node_type": "knowledge_base",
+      "display_name": "非问题案例库",
+      "description": "由 BPCS 问题确认单资料整理的非问题案例知识，采用 LLM Wiki 组织，通过 MCP 检索。",
+      "lifecycle_status": "active",
+      "registration_status": "needs_details",
+      "content_summary": "非问题案例及相关分析经验",
+      "content_forms": [
+        "wiki"
+      ],
+      "organization_methods": [
+        "llm_wiki"
+      ],
+      "retrieval_modes": [
+        "search"
+      ],
+      "access_mode": "mcp",
+      "verification_status": "unverified",
+      "pending_items": [
+        "MCP server 配置名",
+        "检索 tool 名称",
+        "知识库或 collection 标识（如工具需要）"
+      ],
+      "access_bindings": [
+        {
+          "operation": "检索",
+          "runbook_ref": {
+            "domain": "知识地图",
+            "kind": "runbook_set",
+            "name": "知识访问指引"
+          },
+          "entry_ref": {
+            "section": "toolkits",
+            "name": "example-non-problem-wiki",
+            "tool_name": "example-search-non-problem-cases"
+          },
+          "selection_parameters": {
+            "collection_id": "example-non-problem-cases"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实 MCP server/tool 名称",
+            "工具参数契约"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "kb:test-design-graph",
+      "node_type": "knowledge_base",
+      "display_name": "测试设计领域知识图谱",
+      "description": "测试设计领域的知识与关系图谱，通过 MCP 访问；具体图谱内容和工具契约待补充。",
+      "lifecycle_status": "active",
+      "registration_status": "needs_details",
+      "content_summary": "测试设计领域知识及关系",
+      "content_forms": [
+        "graph"
+      ],
+      "organization_methods": [
+        "knowledge_graph"
+      ],
+      "retrieval_modes": [
+        "graph"
+      ],
+      "access_mode": "mcp",
+      "verification_status": "unverified",
+      "pending_items": [
+        "MCP server 配置名",
+        "访问 tool 名称",
+        "图谱标识与查询参数"
+      ],
+      "access_bindings": [
+        {
+          "operation": "关系查询",
+          "runbook_ref": {
+            "domain": "知识地图",
+            "kind": "runbook_set",
+            "name": "知识访问指引"
+          },
+          "entry_ref": {
+            "section": "toolkits",
+            "name": "example-test-design-graph",
+            "tool_name": "example-query-test-design-graph"
+          },
+          "selection_parameters": {
+            "graph_id": "example-test-design-graph"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实 MCP server/tool 名称",
+            "图谱参数契约"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "source:testcase-repository",
+      "node_type": "source_collection",
+      "display_name": "用例代码仓",
+      "description": "用例代码知识的源代码仓，同时保存根目录 codedoc 下的逆向知识文档。仓库地址尚未提供有效值。",
+      "lifecycle_status": "active",
+      "registration_status": "needs_details",
+      "source_kind": "code_repository",
+      "repository_url": "https://example.invalid/testcase-repository.git",
+      "repository_url_hint": "http\\:///xxxx",
+      "repository_url_status": "placeholder",
+      "local_root": "",
+      "source_revision": "",
+      "verification_status": "unverified",
+      "pending_items": [
+        "真实代码仓地址或本地仓库路径",
+        "适用分支或代码 revision"
+      ]
+    },
+    {
+      "resource_id": "kb:testcase-codedoc",
+      "node_type": "knowledge_base",
+      "display_name": "用例代码仓知识",
+      "description": "从用例源代码逆向整理的知识，位于该代码仓根目录 codedoc/；未读取仓库，文档覆盖范围及与代码的一致性尚未核验。",
+      "lifecycle_status": "active",
+      "registration_status": "needs_details",
+      "content_summary": "用例源代码逆向知识",
+      "content_forms": [
+        "code_documentation"
+      ],
+      "organization_methods": [
+        "code_reverse_engineering"
+      ],
+      "retrieval_modes": [
+        "repository_files"
+      ],
+      "access_mode": "repository_files",
+      "content_relative_path": "codedoc/",
+      "location_semantics": "repository_root_relative",
+      "source_revision": "",
+      "documentation_revision": "",
+      "synchronization_status": "unverified",
+      "verification_status": "unverified",
+      "pending_items": [
+        "真实代码仓地址或本地仓库路径",
+        "codedoc 内容存在性",
+        "代码与文档的 revision 对应关系"
+      ],
+      "access_bindings": [
+        {
+          "operation": "文档检索",
+          "access_mode": "repository_files",
+          "selection_parameters": {
+            "repository_resource_id": "source:testcase-repository",
+            "content_relative_path": "codedoc/"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实代码仓地址或明确宿主绑定",
+            "宿主 Git 与文件读取能力"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "kb:nv-at-mml",
+      "node_type": "knowledge_base",
+      "display_name": "NV / AT / MML 知识库",
+      "description": "由本地 PDF、Word、CHM 手册构建的 NV/AT/MML 知识库，采用 RAG，通过宿主 Skill 检索。",
+      "lifecycle_status": "active",
+      "registration_status": "needs_details",
+      "content_summary": "NV、AT、MML 手册知识",
+      "content_forms": [
+        "documents"
+      ],
+      "organization_methods": [
+        "manual_ingestion"
+      ],
+      "retrieval_modes": [],
+      "knowledge_service_mode": "rag",
+      "response_modes": [
+        "rag_answer"
+      ],
+      "access_mode": "skill",
+      "knowledge_categories": [
+        "NV",
+        "AT",
+        "MML"
+      ],
+      "verification_status": "unverified",
+      "pending_items": [
+        "宿主实际 Skill 名称",
+        "RAG 知识库或 collection 标识（如 Skill 需要）",
+        "手册版本与适用范围"
+      ],
+      "access_bindings": [
+        {
+          "operation": "检索",
+          "runbook_ref": {
+            "domain": "知识地图",
+            "kind": "runbook_set",
+            "name": "知识访问指引"
+          },
+          "entry_ref": {
+            "section": "skills",
+            "name": "example-search-nv-at-mml-manuals"
+          },
+          "selection_parameters": {
+            "collection_id": "example-nv-at-mml-manuals"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实手册检索 Skill 名称",
+            "集合参数契约"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "topic:test-design",
+      "node_type": "topic",
+      "display_name": "测试设计",
+      "description": "测试设计领域知识与关系。",
+      "lifecycle_status": "active",
+      "registration_status": "registered",
+      "topic_key": "test-design",
+      "evidence_ref": "user-declaration:2026-11-27; topic-normalized"
+    },
+    {
+      "resource_id": "topic:test-development",
+      "node_type": "topic",
+      "display_name": "测试开发",
+      "description": "用例实现、代码结构、命令参数与调试支持等测试开发知识。",
+      "lifecycle_status": "active",
+      "registration_status": "registered",
+      "topic_key": "test-development",
+      "evidence_ref": "user-declaration:2026-11-27; topic-normalized"
+    },
+    {
+      "resource_id": "topic:test-execution",
+      "node_type": "topic",
+      "display_name": "测试执行",
+      "description": "测试运行、命令操作、现象分析与历史案例等测试执行知识。",
+      "lifecycle_status": "active",
+      "registration_status": "registered",
+      "topic_key": "test-execution",
+      "evidence_ref": "user-declaration:2026-11-27; topic-normalized"
+    }
+  ],
+  "relations": [
+    {
+      "source": "kb:non-problem-cases",
+      "type": "来源于",
+      "target": "system:bpcs",
+      "display_name": "来源于",
+      "description": "非问题案例知识来源于 BPCS 问题确认单资料；此为用户声明的来源关系，非本次采集记录。"
+    },
+    {
+      "source": "kb:testcase-codedoc",
+      "type": "来源于",
+      "target": "source:testcase-repository",
+      "display_name": "逆向自",
+      "description": "用例代码仓知识从用例源代码逆向整理。"
+    },
+    {
+      "source": "kb:testcase-codedoc",
+      "type": "存放于",
+      "target": "source:testcase-repository",
+      "display_name": "存放于 codedoc/",
+      "description": "知识文档存放在该代码仓根目录的 codedoc/ 路径。",
+      "content_relative_path": "codedoc/"
+    },
+    {
+      "source": "kb:test-design-graph",
+      "type": "覆盖主题",
+      "target": "topic:test-design",
+      "display_name": "覆盖",
+      "description": "按用户提供的资源说明归类。"
+    },
+    {
+      "source": "kb:non-problem-cases",
+      "type": "覆盖主题",
+      "target": "topic:test-execution",
+      "display_name": "覆盖",
+      "description": "按知识资源用途初始归类，支持一个知识库覆盖多个测试阶段主题。",
+      "assertion_status": "proposed",
+      "assertion_scope": "resource_purpose_classification"
+    },
+    {
+      "source": "kb:testcase-codedoc",
+      "type": "覆盖主题",
+      "target": "topic:test-development",
+      "display_name": "覆盖",
+      "description": "按知识资源用途初始归类，支持一个知识库覆盖多个测试阶段主题。",
+      "assertion_status": "proposed",
+      "assertion_scope": "resource_purpose_classification"
+    },
+    {
+      "source": "kb:nv-at-mml",
+      "type": "覆盖主题",
+      "target": "topic:test-development",
+      "display_name": "覆盖",
+      "description": "按知识资源用途初始归类，支持一个知识库覆盖多个测试阶段主题。",
+      "assertion_status": "proposed",
+      "assertion_scope": "resource_purpose_classification"
+    },
+    {
+      "source": "kb:nv-at-mml",
+      "type": "覆盖主题",
+      "target": "topic:test-execution",
+      "display_name": "覆盖",
+      "description": "按知识资源用途初始归类，支持一个知识库覆盖多个测试阶段主题。",
+      "assertion_status": "proposed",
+      "assertion_scope": "resource_purpose_classification"
+    }
+  ],
+  "model_revision": "shared-access-v4-integrated-repository",
+  "runbook": {
+    "kind": "runbook_set",
+    "domain": "知识地图",
+    "name": "知识访问指引",
+    "version": "v1.0.0",
+    "spec": {
+      "toolkits": [
+        {
+          "name": "example-non-problem-wiki",
+          "display_name": {
+            "zh_cn": "案例知识访问",
+            "en_us": "案例知识访问"
+          },
+          "toolkit_type": "mcp",
+          "description": {
+            "zh_cn": "占位声明：真实宿主名称与参数尚未核验，不可执行。",
+            "en_us": "占位声明：真实宿主名称与参数尚未核验，不可执行。"
+          },
+          "properties": {
+            "binding_status": "placeholder",
+            "executable": "false",
+            "host_binding_ref": "example-non-problem-wiki"
+          },
+          "tools": [
+            {
+              "name": "example-search-non-problem-cases",
+              "display_name": {
+                "zh_cn": "检索非问题案例",
+                "en_us": "检索非问题案例"
+              },
+              "properties": {
+                "binding_status": "placeholder",
+                "executable": "false"
+              }
+            }
+          ]
+        },
+        {
+          "name": "example-test-design-graph",
+          "display_name": {
+            "zh_cn": "测试设计图谱访问",
+            "en_us": "测试设计图谱访问"
+          },
+          "toolkit_type": "mcp",
+          "description": {
+            "zh_cn": "占位声明：真实宿主名称与参数尚未核验，不可执行。",
+            "en_us": "占位声明：真实宿主名称与参数尚未核验，不可执行。"
+          },
+          "properties": {
+            "binding_status": "placeholder",
+            "executable": "false",
+            "host_binding_ref": "example-test-design-graph"
+          },
+          "tools": [
+            {
+              "name": "example-query-test-design-graph",
+              "display_name": {
+                "zh_cn": "查询测试设计图谱",
+                "en_us": "查询测试设计图谱"
+              },
+              "properties": {
+                "binding_status": "placeholder",
+                "executable": "false"
+              }
+            }
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "name": "example-search-nv-at-mml-manuals",
+          "display_name": {
+            "zh_cn": "手册知识检索",
+            "en_us": "手册知识检索"
+          },
+          "description": {
+            "zh_cn": "NV/AT/MML 手册检索的占位名称，真实宿主 Skill 尚未配置；禁止调用。",
+            "en_us": "NV/AT/MML 手册检索的占位名称，真实宿主 Skill 尚未配置；禁止调用。"
+          },
+          "metadata": {
+            "binding_status": "placeholder",
+            "executable": "false",
+            "host_resolution": "name"
+          }
+        }
+      ]
+    }
+  },
+  "runbook_link": {
+    "kind": "runbook_link",
+    "domain": "知识地图",
+    "name": "知识库挂接知识访问指引",
+    "version": "v1.0.0",
+    "spec": {
+      "src": {
+        "domain": "知识地图",
+        "kind": "entity_set",
+        "name": "知识库"
+      },
+      "dest": {
+        "domain": "知识地图",
+        "kind": "runbook_set",
+        "name": "知识访问指引"
+      }
+    }
+  }
+}

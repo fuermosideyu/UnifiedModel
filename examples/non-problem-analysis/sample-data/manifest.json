@@ -1,0 +1,28 @@
+{
+  "fixture_id": "non-problem-analysis-v6",
+  "data_origin": "synthetic",
+  "source_model_workspace": "non-problem-analysis",
+  "source_model_inspected_on": "2026-11-27",
+  "target_workspace": "non-problem-analysis",
+  "migration_baseline": "validation/resources-v5-before.json",
+  "retired_log_source_ids": [
+    "ffffffffffffffffffffffffffff0009",
+    "ffffffffffffffffffffffffffff000a",
+    "ffffffffffffffffffffffffffff000b",
+    "ffffffffffffffffffffffffffff000c",
+    "ffffffffffffffffffffffffffff000d",
+    "ffffffffffffffffffffffffffff000e",
+    "ffffffffffffffffffffffffffff000f"
+  ],
+  "workspace_description": "非问题分析资源与能力模型；分类、现象、案例和原因知识统一由 LLM Wiki 维护。保留知识库、分析代码仓、诊断脚本和日志资源类型；日志路径在分析时传入，无需预先入库。主 Skill 在宿主组织两侧日志关联与候选检验；外部入口待绑定。",
+  "entity_count": 3,
+  "relation_count": 2,
+  "model_element_count": 13,
+  "skill_status": "implemented_external_bindings_pending",
+  "real_sources_connected": false,
+  "workspace_config": {
+    "domain_display_names": {
+      "non_problem": "非问题分析"
+    }
+  }
+}

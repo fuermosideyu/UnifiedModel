@@ -71,7 +71,7 @@ export function WorkspaceShell({
   const page = useMemo(() => {
     switch (view) {
       case 'umodel':
-        return <UModelPage api={api} workspaceId={workspaceId} refreshToken={refreshToken} />
+        return <UModelPage api={api} workspaceId={workspaceId} refreshToken={refreshToken} domainDisplayNames={workspace?.config?.domain_display_names} />
       case 'entityTopo':
         return <EntityTopoPage api={api} workspaceId={workspaceId} refreshToken={refreshToken} />
       case 'query':

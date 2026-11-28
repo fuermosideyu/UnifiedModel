@@ -1,0 +1,93 @@
+{
+  "fixture_id": "non-problem-analysis-v2",
+  "data_origin": "synthetic",
+  "generated_at": "2026-11-27T08:56:43.875Z",
+  "workspace": "non-problem-analysis",
+  "address": "http://localhost:8080",
+  "fingerprint": "41dc41f66ca7191b39e46fcfd2162385e778cc24ef9d426f9e3d7b1c68439c57",
+  "real_log_reads": false,
+  "skill_executed": false,
+  "checks": [
+    {
+      "name": "local model references and fixture consistency",
+      "passed": true,
+      "model_elements": 24,
+      "entities": 20,
+      "relations": 13
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "title": "模型：十类对象",
+      "request": {
+        "query": ".umodel with(domain='non_problem', kind='entity_set') | project name | sort name | limit 100"
+      },
+      "expected": {
+        "min_count": 10,
+        "contains": [
+          {
+            "name": "non_problem.attribution"
+          },
+          {
+            "name": "non_problem.case"
+          },
+          {
+            "name": "non_problem.fault_category"
+          },
+          {
+            "name": "non_problem.issue"
+          },
+          {
+            "name": "non_problem.phenomenon"
+          },
+          {
+            "name": "non_problem.problem_type"
+          },
+          {
+            "name": "non_problem.root_cause"
+          },
+          {
+            "name": "non_problem.log_source"
+          },
+          {
+            "name": "non_problem.evidence"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "name": "non_problem.attribution"
+        },
+        {
+          "name": "non_problem.case"
+        },
+        {
+          "name": "non_problem.evidence"
+        },
+        {
+          "name": "non_problem.fault_category"
+        },
+        {
+          "name": "non_problem.issue"
+        },
+        {
+          "name": "non_problem.log_source"
+        },
+        {
+          "name": "non_problem.phenomenon"
+        },
+        {
+          "name": "non_problem.problem_type"
+        },
+        {
+          "name": "non_problem.root_cause"
+        }
+      ],
+      "passed": false,
+      "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(actual.length >= expected.min_count)\n"
+    }
+  ],
+  "passed": false,
+  "error": "Error: Q01 模型：十类对象: AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(actual.length >= expected.min_count)\n"
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "url": "http://localhost:5173/workspaces/non-problem-analysis/umodel",
+  "nodes": [
+    "分析代码仓EntitySet分析代码仓EntitySetnon_problem•••分析代码仓代码仓编号名称统一绑定文件+2",
+    "日志资源类型EntitySet日志资源类型EntitySetnon_problem•••日志资源类型记录编号名称来源类型+12",
+    "诊断脚本EntitySet诊断脚本EntitySetnon_problem•••诊断脚本脚本编号名称相对入口+6",
+    "知识库EntitySet知识库EntitySetnon_problem•••知识库知识库编号名称统一绑定文件+3",
+    "非问题分析指引RunbookSet非问题分析指引RunbookSetnon_problem•••非问题分析指引",
+    "基站日志查询RunbookSet基站日志查询RunbookSetnon_problem•••基站日志查询",
+    "UE 日志查询RunbookSetUE 日志查询RunbookSetnon_problem•••UE 日志查询"
+  ],
+  "screenshot": "D:\\Work\\github-p\\UnifiedModel\\examples\\non-problem-analysis\\validation\\workspace-v6.png"
+}

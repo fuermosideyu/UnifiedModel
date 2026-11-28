@@ -90,10 +90,12 @@ export function UModelPage({
   api,
   workspaceId,
   refreshToken,
+  domainDisplayNames = {},
 }: {
   api: UModelApi
   workspaceId: string
   refreshToken: number
+  domainDisplayNames?: Record<string, unknown>
 }) {
   const { t } = useI18n()
   const [serverElements, setServerElements] = useState<UModelElement[]>([])
@@ -534,6 +536,7 @@ export function UModelPage({
         {sidebarTab === 'summary' ? (
           <SummarySidebar
             stats={stats}
+            domainDisplayNames={domainDisplayNames}
             diff={diff}
             kindFilters={kindFilters}
             domainFilters={domainFilters}
@@ -602,6 +605,7 @@ export function UModelPage({
             {searchPanelOpen && (
               <SearchPanel
                 index={searchIndex}
+                domainDisplayNames={domainDisplayNames}
                 query={searchText}
                 currentView={mode}
                 entitySetLinkDisplay={entitySetLinkDisplay}
@@ -667,6 +671,7 @@ export function UModelPage({
 
         <FilterBar
           activeCount={activeCount}
+          domainDisplayNames={domainDisplayNames}
           focusIds={focusIds}
           fullTextFilters={fullTextFilters}
           kindFilters={kindFilters}

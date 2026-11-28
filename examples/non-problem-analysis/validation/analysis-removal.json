@@ -1,0 +1,3303 @@
+{
+  "workspace": "non-problem-analysis",
+  "generated_at": "2026-11-27T08:56:32.006Z",
+  "before_counts": {
+    "model": 30,
+    "entities": 25,
+    "relations": 32
+  },
+  "operations": [
+    {
+      "label": "remove analysis relationships",
+      "result": {
+        "accepted": 19,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff0009",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000a",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/参考案例/non_problem/non_problem.case/ffffffffffffffffffffffffffff0014",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/来源问题单/non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/检验候选/non_problem/non_problem.root_cause/ffffffffffffffffffffffffffff0015",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/记录证据/non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0010",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004/记录证据/non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0011",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0005/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000b",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0005/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000c",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0005/记录证据/non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0012",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0006/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff0009",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0006/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000a",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0006/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000d",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0006/来源问题单/non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0007/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000b",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0007/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000e",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0008/使用来源/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000f",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0008/来源问题单/non_problem/non_problem.issue/ffffffffffffffffffffffffffff0002",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0008/记录证据/non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0013",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "remove analysis entities",
+      "result": {
+        "accepted": 5,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0004",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0005",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0006",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0007",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis/ffffffffffffffffffffffffffff0008",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "remove dependent model links",
+      "result": {
+        "accepted": 6,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.analysis_case/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis_evidence/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis_issue/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis_log_source/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis_methods/runbook_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.analysis_root_cause/entity_set_link",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "remove analysis entity definition",
+      "result": {
+        "accepted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.analysis/entity_set",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "update source description and method binding",
+      "result": {
+        "accepted": 2,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.log_source/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.log_source_methods/runbook_link",
+            "ok": true
+          }
+        ],
+        "warnings": [
+          {
+            "field": "elements[0].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[0].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[1].spec.display_name",
+            "reason": "field is not defined in schema"
+          }
+        ]
+      }
+    },
+    {
+      "label": "update workspace description",
+      "result": {
+        "id": "non-problem-analysis",
+        "name": "非问题分析",
+        "description": "UE通信测试非问题分析对象图；问题单关联日志来源，证据可回溯原始日志；分析上下文由宿主会话维护，经验由统一 LLM Wiki 承载。包含显式标记的模拟数据；真实日志与分析 Skill 尚未接入。",
+        "labels": {
+          "contains_synthetic_data": "true",
+          "language": "zh-CN",
+          "purpose": "non-problem-analysis",
+          "sample_fixture": "non-problem-analysis-v2"
+        },
+        "config": {
+          "domain_display_names": {
+            "non_problem": "问题分析"
+          }
+        },
+        "paths": {
+          "root": "data/instances/non-problem-analysis",
+          "tmp": "data/instances/non-problem-analysis/tmp"
+        },
+        "status": "active",
+        "resource_version": 4,
+        "created_at": "2026-11-27T01:24:28.8552576Z",
+        "updated_at": "2026-11-27T08:56:32.0847852Z"
+      }
+    }
+  ],
+  "passed": true,
+  "model_validation": {
+    "valid": true,
+    "warnings": [
+      {
+        "field": "elements[0].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[0].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[1].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[1].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[7].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[7].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[9].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[9].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[13].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[13].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[14].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[14].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[15].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[15].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[16].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[16].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[17].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[17].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[18].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[18].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[19].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[19].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[20].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[20].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[21].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[21].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[21].spec.knowledge",
+        "reason": "field is deprecated and may change in future versions"
+      },
+      {
+        "field": "elements[22].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[23].spec.display_name",
+        "reason": "field is not defined in schema"
+      }
+    ]
+  },
+  "after": {
+    "model": [
+      {
+        "kind": "runbook_set",
+        "domain": "non_problem",
+        "name": "non_problem.analysis.methods",
+        "version": "v1.0.0",
+        "spec": {
+          "display_name": {
+            "en_us": "Non-problem analysis method catalog",
+            "zh_cn": "非问题分析方法目录"
+          },
+          "knowledge": [
+            {
+              "apply_policy": {
+                "apply_type": "manual"
+              },
+              "content_type": "url",
+              "content_url": "https://example.invalid/non-problem/wiki",
+              "display_name": {
+                "en_us": "Experience index (synthetic)",
+                "zh_cn": "经验页面入口（模拟）"
+              },
+              "name": "experience-index",
+              "short_description": {
+                "en_us": "Wiki reference only; no real historical knowledge.",
+                "zh_cn": "Wiki 页面索引；不返回真实历史知识。"
+              },
+              "tags": {
+                "data_origin": "synthetic",
+                "retrieval_status": "not_connected"
+              }
+            }
+          ],
+          "skills": [
+            {
+              "description": {
+                "en_us": "Discovery declaration only. Not implemented or installed; do not execute.",
+                "zh_cn": "仅验证方法发现。实现未开发、未安装；不得执行。"
+              },
+              "display_name": {
+                "en_us": "Non-problem analysis (planned)",
+                "zh_cn": "非问题分析（待开发）"
+              },
+              "metadata": {
+                "data_origin": "synthetic",
+                "execution_enabled": "false",
+                "implementation_status": "planned"
+              },
+              "name": "non-problem-analysis"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.attribution",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题结论采用的归属分类；按当前参考模型独立保留，不预设枚举或互斥规则。",
+            "zh_cn": "问题结论采用的归属分类；按当前参考模型独立保留，不预设枚举或互斥规则。"
+          },
+          "display_name": {
+            "en_us": "问题归属",
+            "zh_cn": "问题归属"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "归属编号",
+                "zh_cn": "归属编号"
+              },
+              "name": "attribution_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            }
+          ],
+          "id_generator": "attribution_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "display_name",
+            "attribution_id",
+            "data_origin"
+          ],
+          "primary_key_fields": [
+            "attribution_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.case",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "从问题单沉淀的可维护经验，保留本次现象、诊断逻辑、经验总结与来源。",
+            "zh_cn": "从问题单沉淀的可维护经验，保留本次现象、诊断逻辑、经验总结与来源。"
+          },
+          "display_name": {
+            "en_us": "历史案例",
+            "zh_cn": "历史案例"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "本次现象描述",
+                "zh_cn": "本次现象描述"
+              },
+              "name": "observed_phenomenon",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "诊断逻辑（包含本次根因分析）",
+                "zh_cn": "诊断逻辑（包含本次根因分析）"
+              },
+              "name": "diagnosis_logic",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "经验总结",
+                "zh_cn": "经验总结"
+              },
+              "name": "experience_summary",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "案例编号",
+                "zh_cn": "案例编号"
+              },
+              "name": "case_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "来源路径",
+                "zh_cn": "来源路径"
+              },
+              "name": "source_path",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Wiki page ID",
+                "zh_cn": "Wiki 页面标识"
+              },
+              "name": "wiki_page_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Wiki location",
+                "zh_cn": "Wiki 页面位置"
+              },
+              "name": "wiki_uri",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Wiki revision",
+                "zh_cn": "Wiki 版本"
+              },
+              "name": "wiki_revision",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Content owner",
+                "zh_cn": "正文维护方"
+              },
+              "name": "content_owner",
+              "type": "string"
+            }
+          ],
+          "id_generator": "case_id",
+          "name_fields": [
+            "case_id"
+          ],
+          "ordered_fields": [
+            "observed_phenomenon",
+            "diagnosis_logic",
+            "experience_summary",
+            "case_id",
+            "source_path",
+            "data_origin",
+            "wiki_page_id",
+            "wiki_uri",
+            "wiki_revision",
+            "content_owner"
+          ],
+          "primary_key_fields": [
+            "case_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.evidence",
+        "version": "v1.0.0",
+        "spec": {
+          "description": {
+            "en_us": "选取的观察或读取覆盖记录。零命中不是事件不存在；数据来源为模拟时不可当成真实日志证据。 Selected observations or query coverage; an empty result is not proof of absence. Synthetic data is not real log evidence.",
+            "zh_cn": "选取的观察或读取覆盖记录。零命中不是事件不存在；数据来源为模拟时不可当成真实日志证据。 Selected observations or query coverage; an empty result is not proof of absence. Synthetic data is not real log evidence."
+          },
+          "display_name": {
+            "en_us": "Evidence excerpt",
+            "zh_cn": "证据片段"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "Record ID",
+                "zh_cn": "记录编号"
+              },
+              "name": "evidence_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Name",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Evidence kind",
+                "zh_cn": "证据类型"
+              },
+              "name": "evidence_kind",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Observed claim",
+                "zh_cn": "观察主张"
+              },
+              "name": "claim",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Raw excerpt",
+                "zh_cn": "原始摘录"
+              },
+              "name": "raw_excerpt",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Source locator",
+                "zh_cn": "原始定位"
+              },
+              "name": "locator",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Worksheet",
+                "zh_cn": "工作表"
+              },
+              "name": "sheet_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Original row number",
+                "zh_cn": "原始行号"
+              },
+              "name": "excel_row",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Cell reference",
+                "zh_cn": "单元格"
+              },
+              "name": "cell_ref",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Message reference",
+                "zh_cn": "消息定位"
+              },
+              "name": "message_ref",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Source revision",
+                "zh_cn": "来源版本"
+              },
+              "name": "source_version",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Reader version",
+                "zh_cn": "读取器版本"
+              },
+              "name": "parser_version",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Read state",
+                "zh_cn": "读取状态"
+              },
+              "name": "read_status",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Query and coverage",
+                "zh_cn": "查询与覆盖范围"
+              },
+              "name": "query_scope",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Original timestamp",
+                "zh_cn": "原始时间"
+              },
+              "name": "raw_time",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            }
+          ],
+          "id_generator": "evidence_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "evidence_id",
+            "display_name",
+            "evidence_kind",
+            "claim",
+            "raw_excerpt",
+            "locator",
+            "sheet_name",
+            "excel_row",
+            "cell_ref",
+            "message_ref",
+            "source_version",
+            "parser_version",
+            "read_status",
+            "query_scope",
+            "raw_time",
+            "data_origin"
+          ],
+          "primary_key_fields": [
+            "evidence_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.evidence_log_source",
+        "version": "v1.0.0",
+        "spec": {
+          "description": {
+            "en_us": "Defines relationship semantics; instance records supply scope and provenance.",
+            "zh_cn": "仅定义关系语义；具体关系及范围由实例记录提供。"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.log_source"
+          },
+          "display_name": {
+            "en_us": "Extracted from",
+            "zh_cn": "取自来源"
+          },
+          "entity_link_type": "取自来源",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.evidence"
+          }
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.fault_category",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "一组合法的故障对象与故障名称；两者作为属性保留，不拆成两个对象。",
+            "zh_cn": "一组合法的故障对象与故障名称；两者作为属性保留，不拆成两个对象。"
+          },
+          "display_name": {
+            "en_us": "故障大类",
+            "zh_cn": "故障大类"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "故障对象",
+                "zh_cn": "故障对象"
+              },
+              "name": "fault_object",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "故障名称",
+                "zh_cn": "故障名称"
+              },
+              "name": "fault_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "分类编号",
+                "zh_cn": "分类编号"
+              },
+              "name": "category_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "目录版本",
+                "zh_cn": "目录版本"
+              },
+              "name": "catalog_version",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            }
+          ],
+          "id_generator": "category_id",
+          "name_fields": [
+            "category_id"
+          ],
+          "ordered_fields": [
+            "fault_object",
+            "fault_name",
+            "category_id",
+            "catalog_version",
+            "data_origin"
+          ],
+          "primary_key_fields": [
+            "category_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.issue",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "不可变的原始问题资料引用；流转记录和问题结论按来源保留，不回写原单。",
+            "zh_cn": "不可变的原始问题资料引用；流转记录和问题结论按来源保留，不回写原单。"
+          },
+          "display_name": {
+            "en_us": "问题单",
+            "zh_cn": "问题单"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "单号",
+                "zh_cn": "单号"
+              },
+              "name": "ticket_number",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "流转记录",
+                "zh_cn": "流转记录"
+              },
+              "name": "circulation_record",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "问题结论",
+                "zh_cn": "问题结论"
+              },
+              "name": "issue_conclusion",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "来源路径",
+                "zh_cn": "来源路径"
+              },
+              "name": "source_path",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Reported phenomenon",
+                "zh_cn": "原单现象"
+              },
+              "name": "observed_phenomenon",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Original UE log reference",
+                "zh_cn": "原始 UE 日志引用"
+              },
+              "name": "ue_log_ref",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Reported UE version",
+                "zh_cn": "原单 UE 版本"
+              },
+              "name": "reported_ue_version",
+              "type": "string"
+            }
+          ],
+          "id_generator": "ticket_number",
+          "name_fields": [
+            "ticket_number"
+          ],
+          "ordered_fields": [
+            "ticket_number",
+            "circulation_record",
+            "issue_conclusion",
+            "source_path",
+            "data_origin",
+            "observed_phenomenon",
+            "ue_log_ref",
+            "reported_ue_version"
+          ],
+          "primary_key_fields": [
+            "ticket_number"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.issue_log_source",
+        "version": "v1.0.0",
+        "spec": {
+          "description": {
+            "en_us": "Defines relationship semantics; instance records supply scope and provenance.",
+            "zh_cn": "仅定义关系语义；具体关系及范围由实例记录提供。"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.log_source"
+          },
+          "display_name": {
+            "en_us": "References log",
+            "zh_cn": "引用日志"
+          },
+          "entity_link_type": "引用日志",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "runbook_link",
+        "domain": "non_problem",
+        "name": "non_problem.issue_methods",
+        "version": "v1.0.0",
+        "spec": {
+          "dest": {
+            "domain": "non_problem",
+            "kind": "runbook_set",
+            "name": "non_problem.analysis.methods"
+          },
+          "display_name": {
+            "en_us": "Binds analysis methods",
+            "zh_cn": "绑定分析方法"
+          },
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.log_source",
+        "version": "v1.0.0",
+        "spec": {
+          "description": {
+            "en_us": "One log source or unresolved reference, not all log rows. Per-request source matching stays in host context.",
+            "zh_cn": "一份可引用的日志资料或待定位引用；不是全量日志行。本次来源匹配状态由宿主会话维护。"
+          },
+          "display_name": {
+            "en_us": "Log source",
+            "zh_cn": "日志来源"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "Record ID",
+                "zh_cn": "记录编号"
+              },
+              "name": "source_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Name",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Source kind",
+                "zh_cn": "来源类型"
+              },
+              "name": "source_kind",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Original reference",
+                "zh_cn": "原始引用"
+              },
+              "name": "raw_path",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Resolved location",
+                "zh_cn": "解析后位置"
+              },
+              "name": "resolved_path",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Collection reference",
+                "zh_cn": "采集引用"
+              },
+              "name": "collection_ref",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Execution reference",
+                "zh_cn": "执行引用"
+              },
+              "name": "execution_ref",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Device reference",
+                "zh_cn": "设备引用"
+              },
+              "name": "device_ref",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Source revision",
+                "zh_cn": "来源版本"
+              },
+              "name": "source_version",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Availability",
+                "zh_cn": "可用状态"
+              },
+              "name": "availability",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Clock basis",
+                "zh_cn": "时基"
+              },
+              "name": "clock_basis",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Window start",
+                "zh_cn": "窗口起点"
+              },
+              "name": "window_start",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Window end",
+                "zh_cn": "窗口终点"
+              },
+              "name": "window_end",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Access method declaration",
+                "zh_cn": "访问方式声明"
+              },
+              "name": "access_method",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            }
+          ],
+          "id_generator": "source_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "source_id",
+            "display_name",
+            "source_kind",
+            "raw_path",
+            "resolved_path",
+            "collection_ref",
+            "execution_ref",
+            "device_ref",
+            "source_version",
+            "availability",
+            "clock_basis",
+            "window_start",
+            "window_end",
+            "access_method",
+            "data_origin"
+          ],
+          "primary_key_fields": [
+            "source_id"
+          ]
+        }
+      },
+      {
+        "kind": "runbook_link",
+        "domain": "non_problem",
+        "name": "non_problem.log_source_methods",
+        "version": "v1.0.0",
+        "spec": {
+          "dest": {
+            "domain": "non_problem",
+            "kind": "runbook_set",
+            "name": "non_problem.analysis.methods"
+          },
+          "display_name": {
+            "en_us": "Log-source analysis methods",
+            "zh_cn": "日志来源绑定分析方法"
+          },
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.log_source"
+          }
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "标准化的可观察表现；保留案例本次原文，不由分类关联推定原因。",
+            "zh_cn": "标准化的可观察表现；保留案例本次原文，不由分类关联推定原因。"
+          },
+          "display_name": {
+            "en_us": "问题现象",
+            "zh_cn": "问题现象"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "现象特征",
+                "zh_cn": "现象特征"
+              },
+              "name": "characteristics",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "现象编号",
+                "zh_cn": "现象编号"
+              },
+              "name": "phenomenon_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            }
+          ],
+          "id_generator": "phenomenon_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "display_name",
+            "characteristics",
+            "phenomenon_id",
+            "data_origin"
+          ],
+          "primary_key_fields": [
+            "phenomenon_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.problem_type",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单归类使用的业务类型，按当前参考模型包含问题现象；正式词表尚未提供。",
+            "zh_cn": "问题单归类使用的业务类型，按当前参考模型包含问题现象；正式词表尚未提供。"
+          },
+          "display_name": {
+            "en_us": "问题类型",
+            "zh_cn": "问题类型"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "类型编号",
+                "zh_cn": "类型编号"
+              },
+              "name": "type_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            }
+          ],
+          "id_generator": "type_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "display_name",
+            "type_id",
+            "data_origin"
+          ],
+          "primary_key_fields": [
+            "type_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_01_issue_problem_type",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单—归类→问题类型",
+            "zh_cn": "问题单—归类→问题类型"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.problem_type"
+          },
+          "display_name": {
+            "en_us": "问题单—归类→问题类型",
+            "zh_cn": "问题单—归类→问题类型"
+          },
+          "entity_link_type": "归类",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_02_issue_case",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单—沉淀为→历史案例",
+            "zh_cn": "问题单—沉淀为→历史案例"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.case"
+          },
+          "display_name": {
+            "en_us": "问题单—沉淀为→历史案例",
+            "zh_cn": "问题单—沉淀为→历史案例"
+          },
+          "entity_link_type": "沉淀为",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_03_issue_attribution",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单—问题结论→问题归属",
+            "zh_cn": "问题单—问题结论→问题归属"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.attribution"
+          },
+          "display_name": {
+            "en_us": "问题单—问题结论→问题归属",
+            "zh_cn": "问题单—问题结论→问题归属"
+          },
+          "entity_link_type": "问题结论",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_04_case_root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "历史案例—关联根因项→根因项",
+            "zh_cn": "历史案例—关联根因项→根因项"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          },
+          "display_name": {
+            "en_us": "历史案例—关联根因项→根因项",
+            "zh_cn": "历史案例—关联根因项→根因项"
+          },
+          "entity_link_type": "关联根因项",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.case"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_05_case_phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "历史案例—引用问题现象→问题现象",
+            "zh_cn": "历史案例—引用问题现象→问题现象"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.phenomenon"
+          },
+          "display_name": {
+            "en_us": "历史案例—引用问题现象→问题现象",
+            "zh_cn": "历史案例—引用问题现象→问题现象"
+          },
+          "entity_link_type": "引用问题现象",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.case"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_06_attribution_root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题归属—包含→根因项",
+            "zh_cn": "问题归属—包含→根因项"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          },
+          "display_name": {
+            "en_us": "问题归属—包含→根因项",
+            "zh_cn": "问题归属—包含→根因项"
+          },
+          "entity_link_type": "包含",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.attribution"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_07_fault_category_root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "故障大类—适用根因项→根因项。原属性行端点归一到所属对象，原始端点保存在来源模型中。",
+            "zh_cn": "故障大类—适用根因项→根因项。原属性行端点归一到所属对象，原始端点保存在来源模型中。"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          },
+          "display_name": {
+            "en_us": "故障大类—适用根因项→根因项",
+            "zh_cn": "故障大类—适用根因项→根因项"
+          },
+          "entity_link_type": "适用根因项",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.fault_category"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_08_fault_category_problem_type",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "故障大类—包含→问题类型",
+            "zh_cn": "故障大类—包含→问题类型"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.problem_type"
+          },
+          "display_name": {
+            "en_us": "故障大类—包含→问题类型",
+            "zh_cn": "故障大类—包含→问题类型"
+          },
+          "entity_link_type": "包含",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.fault_category"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_09_problem_type_phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题类型—包含→问题现象",
+            "zh_cn": "问题类型—包含→问题现象"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.phenomenon"
+          },
+          "display_name": {
+            "en_us": "问题类型—包含→问题现象",
+            "zh_cn": "问题类型—包含→问题现象"
+          },
+          "entity_link_type": "包含",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.problem_type"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_10_root_cause_phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "根因项—一般关联→问题现象。原图连线未命名；为满足关系类型要求以一般关联承载，不表示导致或已确认因果。",
+            "zh_cn": "根因项—一般关联→问题现象。原图连线未命名；为满足关系类型要求以一般关联承载，不表示导致或已确认因果。"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.phenomenon"
+          },
+          "display_name": {
+            "en_us": "根因项—一般关联→问题现象",
+            "zh_cn": "根因项—一般关联→问题现象"
+          },
+          "entity_link_type": "一般关联",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          }
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "可核查机制知识；是否构成某个案例的根因，必须由该案例证据和分析边界判定。",
+            "zh_cn": "可核查机制知识；是否构成某个案例的根因，必须由该案例证据和分析边界判定。"
+          },
+          "display_name": {
+            "en_us": "根因项",
+            "zh_cn": "根因项"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "机制描述",
+                "zh_cn": "机制描述"
+              },
+              "name": "mechanism_description",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "识别方法",
+                "zh_cn": "识别方法"
+              },
+              "name": "identification_method",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "根因编号",
+                "zh_cn": "根因编号"
+              },
+              "name": "root_cause_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Data origin",
+                "zh_cn": "数据来源性质"
+              },
+              "name": "data_origin",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Wiki page ID",
+                "zh_cn": "Wiki 页面标识"
+              },
+              "name": "wiki_page_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Wiki location",
+                "zh_cn": "Wiki 页面位置"
+              },
+              "name": "wiki_uri",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Wiki revision",
+                "zh_cn": "Wiki 版本"
+              },
+              "name": "wiki_revision",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "Content owner",
+                "zh_cn": "正文维护方"
+              },
+              "name": "content_owner",
+              "type": "string"
+            }
+          ],
+          "id_generator": "root_cause_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "mechanism_description",
+            "identification_method",
+            "display_name",
+            "root_cause_id",
+            "data_origin",
+            "wiki_page_id",
+            "wiki_uri",
+            "wiki_revision",
+            "content_owner"
+          ],
+          "primary_key_fields": [
+            "root_cause_id"
+          ]
+        }
+      }
+    ],
+    "entities": [
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.attribution",
+        "__entity_id__": "ffffffffffffffffffffffffffff0019",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": "SYN-AT-001",
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟历史归属",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": null,
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.case",
+        "__entity_id__": "ffffffffffffffffffffffffffff0014",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": "SYN-C-001",
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": "llm_wiki",
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": null,
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": "模拟历史现象",
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": "fixture://issues/SYN-I-HISTORY",
+        "source_version": null,
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": "SYN-WIKI-CASE-001",
+        "wiki_revision": "fixture-rev-1",
+        "wiki_uri": "https://example.invalid/wiki/case/SYN-C-001",
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.evidence",
+        "__entity_id__": "ffffffffffffffffffffffffffff0010",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": "模拟 UE 消息记录存在",
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟证据 SYN-E-UE-01",
+        "evidence_id": "SYN-E-UE-01",
+        "evidence_kind": "message",
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": "frame:10;field:message",
+        "message_ref": "frame:10",
+        "observed_phenomenon": null,
+        "parser_version": "fixture-reader-not-executed",
+        "phenomenon_id": null,
+        "query_scope": "模拟范围；没有执行真实日志读取",
+        "raw_excerpt": "SIM_REQUEST",
+        "raw_path": null,
+        "raw_time": "2026-11-26T00:01:00Z",
+        "read_status": "ok",
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.evidence",
+        "__entity_id__": "ffffffffffffffffffffffffffff0011",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": "A8:D8",
+        "characteristics": null,
+        "claim": "模拟基站接收记录存在",
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟证据 SYN-E-BS-01",
+        "evidence_id": "SYN-E-BS-01",
+        "evidence_kind": "row",
+        "excel_row": "8",
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": "sheet:Events;row:8;cells:A8:D8",
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": "fixture-reader-not-executed",
+        "phenomenon_id": null,
+        "query_scope": "模拟范围；没有执行真实日志读取",
+        "raw_excerpt": "SIM_RECEIVED",
+        "raw_path": null,
+        "raw_time": "2026-11-26T00:01:00Z",
+        "read_status": "ok",
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": "Events",
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.evidence",
+        "__entity_id__": "ffffffffffffffffffffffffffff0012",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": "模拟窗口内查询零命中；不证明事件不存在",
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟证据 SYN-E-EMPTY",
+        "evidence_id": "SYN-E-EMPTY",
+        "evidence_kind": "query_coverage",
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": "query:SIM_RESPONSE;window:synthetic-02",
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": "fixture-reader-not-executed",
+        "phenomenon_id": null,
+        "query_scope": "模拟范围；没有执行真实日志读取",
+        "raw_excerpt": "",
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": "empty",
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.evidence",
+        "__entity_id__": "ffffffffffffffffffffffffffff0013",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": "模拟日志版本为 sim-v2",
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟证据 SYN-E-VERSION",
+        "evidence_id": "SYN-E-VERSION",
+        "evidence_kind": "field",
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": "frame:1;field:version",
+        "message_ref": "frame:1",
+        "observed_phenomenon": null,
+        "parser_version": "fixture-reader-not-executed",
+        "phenomenon_id": null,
+        "query_scope": "模拟范围；没有执行真实日志读取",
+        "raw_excerpt": "sim-v2",
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": "ok",
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.fault_category",
+        "__entity_id__": "ffffffffffffffffffffffffffff0018",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": "fixture-only",
+        "category_id": "SYN-FC-001",
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": null,
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": "模拟步骤判断",
+        "fault_object": "模拟故障对象",
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": null,
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.issue",
+        "__entity_id__": "ffffffffffffffffffffffffffff0001",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": null,
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": "模拟资料；本次未确认根因",
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": "模拟：连接步骤失败",
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": "sim-v1",
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": "fixture://issues/SYN-I-001",
+        "source_version": null,
+        "ticket_number": "SYN-I-001",
+        "type_id": null,
+        "ue_log_ref": "fixture://collection-01/ue/special-log",
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.issue",
+        "__entity_id__": "ffffffffffffffffffffffffffff0002",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": null,
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": "模拟资料；本次未确认根因",
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": "模拟：版本信息冲突",
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": "sim-v1",
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": "fixture://issues/SYN-I-002",
+        "source_version": null,
+        "ticket_number": "SYN-I-002",
+        "type_id": null,
+        "ue_log_ref": "fixture://collection-03/ue/special-log",
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.issue",
+        "__entity_id__": "ffffffffffffffffffffffffffff0003",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": null,
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": "模拟资料；本次未确认根因",
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": "模拟：历史测试判据差异",
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": "sim-history",
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": "fixture://issues/SYN-I-HISTORY",
+        "source_version": null,
+        "ticket_number": "SYN-I-HISTORY",
+        "type_id": null,
+        "ue_log_ref": "",
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff0009",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "ue_skill_binding_pending",
+        "attribution_id": null,
+        "availability": "available",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-01",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "ue-01",
+        "display_name": "模拟来源 SYN-L-UE-01",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "run-01",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-01/ue/special-log",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "fixture://collection-01/ue/special-log",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-UE-01",
+        "source_kind": "ue",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff000a",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "excel_reader_planned",
+        "attribution_id": null,
+        "availability": "available",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-01",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "ue-01",
+        "display_name": "模拟来源 SYN-L-BS-01",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "run-01",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-01/base-station/SYN-L-BS-01.xlsx",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "fixture://collection-01/base-station/SYN-L-BS-01.xlsx",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-BS-01",
+        "source_kind": "base_station_excel",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff000b",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "ue_skill_binding_pending",
+        "attribution_id": null,
+        "availability": "available",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-02",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "ue-02",
+        "display_name": "模拟来源 SYN-L-UE-02",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "run-02",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-02/ue/special-log",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "fixture://collection-02/ue/special-log",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-UE-02",
+        "source_kind": "ue",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff000c",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "excel_reader_planned",
+        "attribution_id": null,
+        "availability": "available",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-02",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "ue-02",
+        "display_name": "模拟来源 SYN-L-BS-02",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "run-02",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-02/base-station/SYN-L-BS-02.xlsx",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "fixture://collection-02/base-station/SYN-L-BS-02.xlsx",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-BS-02",
+        "source_kind": "base_station_excel",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff000d",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "excel_reader_planned",
+        "attribution_id": null,
+        "availability": "available",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-01",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "ue-other",
+        "display_name": "模拟来源 SYN-L-BS-OTHER",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "run-other",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-01/base-station/SYN-L-BS-OTHER.xlsx",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "fixture://collection-01/base-station/SYN-L-BS-OTHER.xlsx",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-BS-OTHER",
+        "source_kind": "base_station_excel",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff000e",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "excel_reader_planned",
+        "attribution_id": null,
+        "availability": "not_found",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-02",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "unknown",
+        "display_name": "模拟来源 SYN-L-BS-MISSING",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "unknown",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-02/base-station/SYN-L-BS-MISSING.xlsx",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-BS-MISSING",
+        "source_kind": "base_station_excel",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.log_source",
+        "__entity_id__": "ffffffffffffffffffffffffffff000f",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": "ue_skill_binding_pending",
+        "attribution_id": null,
+        "availability": "available",
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": "synthetic UTC",
+        "collection_ref": "synthetic-collection-03",
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": "ue-01",
+        "display_name": "模拟来源 SYN-L-UE-03",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": "run-03",
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": "fixture://collection-03/ue/special-log",
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": "fixture://collection-03/ue/special-log",
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": "SYN-L-UE-03",
+        "source_kind": "ue",
+        "source_path": null,
+        "source_version": "fixture-rev-1",
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": "2026-11-26T00:05:00Z",
+        "window_start": "2026-11-26T00:00:00Z"
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.phenomenon",
+        "__entity_id__": "ffffffffffffffffffffffffffff0017",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": "仅用于检索与关系验证，不代表正式词表",
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟现象：连接步骤未完成",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": "SYN-PH-001",
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": null,
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.problem_type",
+        "__entity_id__": "ffffffffffffffffffffffffffff0016",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": null,
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟问题类型：步骤失败",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": null,
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": null,
+        "ticket_number": null,
+        "type_id": "SYN-PT-001",
+        "ue_log_ref": null,
+        "wiki_page_id": null,
+        "wiki_revision": null,
+        "wiki_uri": null,
+        "window_end": null,
+        "window_start": null
+      },
+      {
+        "__domain__": "non_problem",
+        "__entity_type__": "non_problem.root_cause",
+        "__entity_id__": "ffffffffffffffffffffffffffff0015",
+        "__method__": "Update",
+        "__deleted__": false,
+        "__category__": "entity",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "access_method": null,
+        "attribution_id": null,
+        "availability": null,
+        "case_id": null,
+        "catalog_version": null,
+        "category_id": null,
+        "cell_ref": null,
+        "characteristics": null,
+        "claim": null,
+        "clock_basis": null,
+        "collection_ref": null,
+        "content_owner": "llm_wiki",
+        "data_origin": "synthetic",
+        "device_ref": null,
+        "display_name": "模拟机制：判据版本与执行版本不一致",
+        "evidence_id": null,
+        "evidence_kind": null,
+        "excel_row": null,
+        "execution_ref": null,
+        "fault_name": null,
+        "fault_object": null,
+        "issue_conclusion": null,
+        "locator": null,
+        "message_ref": null,
+        "observed_phenomenon": null,
+        "parser_version": null,
+        "phenomenon_id": null,
+        "query_scope": null,
+        "raw_excerpt": null,
+        "raw_path": null,
+        "raw_time": null,
+        "read_status": null,
+        "reported_ue_version": null,
+        "resolved_path": null,
+        "root_cause_id": "SYN-RC-001",
+        "sheet_name": null,
+        "source_id": null,
+        "source_kind": null,
+        "source_path": null,
+        "source_version": null,
+        "ticket_number": null,
+        "type_id": null,
+        "ue_log_ref": null,
+        "wiki_page_id": "SYN-WIKI-RC-001",
+        "wiki_revision": "fixture-rev-1",
+        "wiki_uri": "https://example.invalid/wiki/root-cause/SYN-RC-001",
+        "window_end": null,
+        "window_start": null
+      }
+    ],
+    "relations": [
+      {
+        "src": "non_problem/non_problem.case/ffffffffffffffffffffffffffff0014",
+        "relation": "关联根因项",
+        "dest": "non_problem/non_problem.root_cause/ffffffffffffffffffffffffffff0015",
+        "__relation_type__": "关联根因项",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0015",
+        "__dest_entity_type__": "non_problem.root_cause",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0014",
+        "__src_entity_type__": "non_problem.case",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": "synthetic_history_only",
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.case/ffffffffffffffffffffffffffff0014",
+        "relation": "引用问题现象",
+        "dest": "non_problem/non_problem.phenomenon/ffffffffffffffffffffffffffff0017",
+        "__relation_type__": "引用问题现象",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0017",
+        "__dest_entity_type__": "non_problem.phenomenon",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0014",
+        "__src_entity_type__": "non_problem.case",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0010",
+        "relation": "取自来源",
+        "dest": "non_problem/non_problem.log_source/ffffffffffffffffffffffffffff0009",
+        "__relation_type__": "取自来源",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0009",
+        "__dest_entity_type__": "non_problem.log_source",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0010",
+        "__src_entity_type__": "non_problem.evidence",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": "fixture-rev-1"
+      },
+      {
+        "src": "non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0011",
+        "relation": "取自来源",
+        "dest": "non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000a",
+        "__relation_type__": "取自来源",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff000a",
+        "__dest_entity_type__": "non_problem.log_source",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0011",
+        "__src_entity_type__": "non_problem.evidence",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": "fixture-rev-1"
+      },
+      {
+        "src": "non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0012",
+        "relation": "取自来源",
+        "dest": "non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000b",
+        "__relation_type__": "取自来源",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff000b",
+        "__dest_entity_type__": "non_problem.log_source",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0012",
+        "__src_entity_type__": "non_problem.evidence",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": "fixture-rev-1"
+      },
+      {
+        "src": "non_problem/non_problem.evidence/ffffffffffffffffffffffffffff0013",
+        "relation": "取自来源",
+        "dest": "non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000f",
+        "__relation_type__": "取自来源",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff000f",
+        "__dest_entity_type__": "non_problem.log_source",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0013",
+        "__src_entity_type__": "non_problem.evidence",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": "fixture-rev-1"
+      },
+      {
+        "src": "non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0018",
+        "relation": "包含",
+        "dest": "non_problem/non_problem.problem_type/ffffffffffffffffffffffffffff0016",
+        "__relation_type__": "包含",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0016",
+        "__dest_entity_type__": "non_problem.problem_type",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0018",
+        "__src_entity_type__": "non_problem.fault_category",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": "fixture-only",
+        "source_locator": null,
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0018",
+        "relation": "适用根因项",
+        "dest": "non_problem/non_problem.root_cause/ffffffffffffffffffffffffffff0015",
+        "__relation_type__": "适用根因项",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0015",
+        "__dest_entity_type__": "non_problem.root_cause",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0018",
+        "__src_entity_type__": "non_problem.fault_category",
+        "applicability": "candidate",
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001",
+        "relation": "引用日志",
+        "dest": "non_problem/non_problem.log_source/ffffffffffffffffffffffffffff0009",
+        "__relation_type__": "引用日志",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0009",
+        "__dest_entity_type__": "non_problem.log_source",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0001",
+        "__src_entity_type__": "non_problem.issue",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": "fixture issue field:ue_log_ref",
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001",
+        "relation": "归类",
+        "dest": "non_problem/non_problem.problem_type/ffffffffffffffffffffffffffff0016",
+        "__relation_type__": "归类",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0016",
+        "__dest_entity_type__": "non_problem.problem_type",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0001",
+        "__src_entity_type__": "non_problem.issue",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": "synthetic",
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0002",
+        "relation": "引用日志",
+        "dest": "non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000f",
+        "__relation_type__": "引用日志",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff000f",
+        "__dest_entity_type__": "non_problem.log_source",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0002",
+        "__src_entity_type__": "non_problem.issue",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": "fixture issue field:ue_log_ref",
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0003",
+        "relation": "沉淀为",
+        "dest": "non_problem/non_problem.case/ffffffffffffffffffffffffffff0014",
+        "__relation_type__": "沉淀为",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0014",
+        "__dest_entity_type__": "non_problem.case",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0003",
+        "__src_entity_type__": "non_problem.issue",
+        "applicability": null,
+        "assertion_origin": null,
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": null
+      },
+      {
+        "src": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0003",
+        "relation": "问题结论",
+        "dest": "non_problem/non_problem.attribution/ffffffffffffffffffffffffffff0019",
+        "__relation_type__": "问题结论",
+        "__deleted__": false,
+        "__category__": "entity_link",
+        "__dest_domain__": "non_problem",
+        "__dest_entity_id__": "ffffffffffffffffffffffffffff0019",
+        "__dest_entity_type__": "non_problem.attribution",
+        "__first_observed_time__": 1795737600,
+        "__keep_alive_seconds__": 3600,
+        "__last_observed_time__": 4102444800,
+        "__method__": "Update",
+        "__src_domain__": "non_problem",
+        "__src_entity_id__": "ffffffffffffffffffffffffffff0003",
+        "__src_entity_type__": "non_problem.issue",
+        "applicability": null,
+        "assertion_origin": "synthetic_original_issue",
+        "assessment": null,
+        "data_origin": "synthetic",
+        "mapping_status": null,
+        "mapping_version": null,
+        "source_locator": null,
+        "source_version": null
+      }
+    ],
+    "metadata": {
+      "id": "non-problem-analysis",
+      "name": "非问题分析",
+      "description": "UE通信测试非问题分析对象图；问题单关联日志来源，证据可回溯原始日志；分析上下文由宿主会话维护，经验由统一 LLM Wiki 承载。包含显式标记的模拟数据；真实日志与分析 Skill 尚未接入。",
+      "labels": {
+        "contains_synthetic_data": "true",
+        "language": "zh-CN",
+        "purpose": "non-problem-analysis",
+        "sample_fixture": "non-problem-analysis-v2"
+      },
+      "config": {
+        "domain_display_names": {
+          "non_problem": "问题分析"
+        }
+      },
+      "paths": {
+        "root": "data/instances/non-problem-analysis",
+        "tmp": "data/instances/non-problem-analysis/tmp"
+      },
+      "status": "active",
+      "resource_version": 4,
+      "created_at": "2026-11-27T01:24:28.8552576Z",
+      "updated_at": "2026-11-27T08:56:32.0847852Z"
+    }
+  },
+  "after_counts": {
+    "model": 24,
+    "entities": 20,
+    "relations": 13
+  },
+  "preserved": {
+    "entities": 20,
+    "relations": 13,
+    "unrelated_models": 22
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-11-27T15:52:13.359Z",
+  "workspace": "non-problem-analysis",
+  "address": "http://localhost:8080",
+  "apply": false,
+  "writes": [],
+  "real_sources_connected": false,
+  "plan": {
+    "retire_models": 7,
+    "update_models": 4,
+    "retire_entities": 11,
+    "retire_relations": 5,
+    "add_entities": 0,
+    "add_relations": 0
+  },
+  "validation": {
+    "valid": true,
+    "warnings": [
+      {
+        "field": "elements[0].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[0].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[1].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[1].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[2].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[7].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[9].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      }
+    ]
+  },
+  "passed": true
+}

@@ -1,0 +1,707 @@
+{
+  "captured_on": "2026-11-27",
+  "workspace": "non-problem-analysis",
+  "model": {
+    "elements": [
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.attribution",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题结论采用的归属分类；按当前参考模型独立保留，不预设枚举或互斥规则。",
+            "zh_cn": "问题结论采用的归属分类；按当前参考模型独立保留，不预设枚举或互斥规则。"
+          },
+          "display_name": {
+            "en_us": "问题归属",
+            "zh_cn": "问题归属"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "归属编号",
+                "zh_cn": "归属编号"
+              },
+              "name": "attribution_id",
+              "type": "string"
+            }
+          ],
+          "id_generator": "attribution_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "display_name",
+            "attribution_id"
+          ],
+          "primary_key_fields": [
+            "attribution_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.case",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "从问题单沉淀的可维护经验，保留本次现象、诊断逻辑、经验总结与来源。",
+            "zh_cn": "从问题单沉淀的可维护经验，保留本次现象、诊断逻辑、经验总结与来源。"
+          },
+          "display_name": {
+            "en_us": "历史案例",
+            "zh_cn": "历史案例"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "本次现象描述",
+                "zh_cn": "本次现象描述"
+              },
+              "name": "observed_phenomenon",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "诊断逻辑（包含本次根因分析）",
+                "zh_cn": "诊断逻辑（包含本次根因分析）"
+              },
+              "name": "diagnosis_logic",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "经验总结",
+                "zh_cn": "经验总结"
+              },
+              "name": "experience_summary",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "案例编号",
+                "zh_cn": "案例编号"
+              },
+              "name": "case_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "来源路径",
+                "zh_cn": "来源路径"
+              },
+              "name": "source_path",
+              "type": "string"
+            }
+          ],
+          "id_generator": "case_id",
+          "name_fields": [
+            "case_id"
+          ],
+          "ordered_fields": [
+            "observed_phenomenon",
+            "diagnosis_logic",
+            "experience_summary",
+            "case_id",
+            "source_path"
+          ],
+          "primary_key_fields": [
+            "case_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.fault_category",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "一组合法的故障对象与故障名称；两者作为属性保留，不拆成两个对象。",
+            "zh_cn": "一组合法的故障对象与故障名称；两者作为属性保留，不拆成两个对象。"
+          },
+          "display_name": {
+            "en_us": "故障大类",
+            "zh_cn": "故障大类"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "故障对象",
+                "zh_cn": "故障对象"
+              },
+              "name": "fault_object",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "故障名称",
+                "zh_cn": "故障名称"
+              },
+              "name": "fault_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "分类编号",
+                "zh_cn": "分类编号"
+              },
+              "name": "category_id",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "目录版本",
+                "zh_cn": "目录版本"
+              },
+              "name": "catalog_version",
+              "type": "string"
+            }
+          ],
+          "id_generator": "category_id",
+          "name_fields": [
+            "category_id"
+          ],
+          "ordered_fields": [
+            "fault_object",
+            "fault_name",
+            "category_id",
+            "catalog_version"
+          ],
+          "primary_key_fields": [
+            "category_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.issue",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "不可变的原始问题资料引用；流转记录和问题结论按来源保留，不回写原单。",
+            "zh_cn": "不可变的原始问题资料引用；流转记录和问题结论按来源保留，不回写原单。"
+          },
+          "display_name": {
+            "en_us": "问题单",
+            "zh_cn": "问题单"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "单号",
+                "zh_cn": "单号"
+              },
+              "name": "ticket_number",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "流转记录",
+                "zh_cn": "流转记录"
+              },
+              "name": "circulation_record",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "问题结论",
+                "zh_cn": "问题结论"
+              },
+              "name": "issue_conclusion",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "来源路径",
+                "zh_cn": "来源路径"
+              },
+              "name": "source_path",
+              "type": "string"
+            }
+          ],
+          "id_generator": "ticket_number",
+          "name_fields": [
+            "ticket_number"
+          ],
+          "ordered_fields": [
+            "ticket_number",
+            "circulation_record",
+            "issue_conclusion",
+            "source_path"
+          ],
+          "primary_key_fields": [
+            "ticket_number"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "标准化的可观察表现；保留案例本次原文，不由分类关联推定原因。",
+            "zh_cn": "标准化的可观察表现；保留案例本次原文，不由分类关联推定原因。"
+          },
+          "display_name": {
+            "en_us": "问题现象",
+            "zh_cn": "问题现象"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "现象特征",
+                "zh_cn": "现象特征"
+              },
+              "name": "characteristics",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "现象编号",
+                "zh_cn": "现象编号"
+              },
+              "name": "phenomenon_id",
+              "type": "string"
+            }
+          ],
+          "id_generator": "phenomenon_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "display_name",
+            "characteristics",
+            "phenomenon_id"
+          ],
+          "primary_key_fields": [
+            "phenomenon_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.problem_type",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单归类使用的业务类型，按当前参考模型包含问题现象；正式词表尚未提供。",
+            "zh_cn": "问题单归类使用的业务类型，按当前参考模型包含问题现象；正式词表尚未提供。"
+          },
+          "display_name": {
+            "en_us": "问题类型",
+            "zh_cn": "问题类型"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "类型编号",
+                "zh_cn": "类型编号"
+              },
+              "name": "type_id",
+              "type": "string"
+            }
+          ],
+          "id_generator": "type_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "display_name",
+            "type_id"
+          ],
+          "primary_key_fields": [
+            "type_id"
+          ]
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_01_issue_problem_type",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单—归类→问题类型",
+            "zh_cn": "问题单—归类→问题类型"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.problem_type"
+          },
+          "display_name": {
+            "en_us": "问题单—归类→问题类型",
+            "zh_cn": "问题单—归类→问题类型"
+          },
+          "entity_link_type": "归类",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_02_issue_case",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单—沉淀为→历史案例",
+            "zh_cn": "问题单—沉淀为→历史案例"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.case"
+          },
+          "display_name": {
+            "en_us": "问题单—沉淀为→历史案例",
+            "zh_cn": "问题单—沉淀为→历史案例"
+          },
+          "entity_link_type": "沉淀为",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_03_issue_attribution",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题单—问题结论→问题归属",
+            "zh_cn": "问题单—问题结论→问题归属"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.attribution"
+          },
+          "display_name": {
+            "en_us": "问题单—问题结论→问题归属",
+            "zh_cn": "问题单—问题结论→问题归属"
+          },
+          "entity_link_type": "问题结论",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.issue"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_04_case_root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "历史案例—关联根因项→根因项",
+            "zh_cn": "历史案例—关联根因项→根因项"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          },
+          "display_name": {
+            "en_us": "历史案例—关联根因项→根因项",
+            "zh_cn": "历史案例—关联根因项→根因项"
+          },
+          "entity_link_type": "关联根因项",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.case"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_05_case_phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "历史案例—引用问题现象→问题现象",
+            "zh_cn": "历史案例—引用问题现象→问题现象"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.phenomenon"
+          },
+          "display_name": {
+            "en_us": "历史案例—引用问题现象→问题现象",
+            "zh_cn": "历史案例—引用问题现象→问题现象"
+          },
+          "entity_link_type": "引用问题现象",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.case"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_06_attribution_root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题归属—包含→根因项",
+            "zh_cn": "问题归属—包含→根因项"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          },
+          "display_name": {
+            "en_us": "问题归属—包含→根因项",
+            "zh_cn": "问题归属—包含→根因项"
+          },
+          "entity_link_type": "包含",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.attribution"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_07_fault_category_root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "故障大类—适用根因项→根因项。原属性行端点归一到所属对象，原始端点保存在来源模型中。",
+            "zh_cn": "故障大类—适用根因项→根因项。原属性行端点归一到所属对象，原始端点保存在来源模型中。"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          },
+          "display_name": {
+            "en_us": "故障大类—适用根因项→根因项",
+            "zh_cn": "故障大类—适用根因项→根因项"
+          },
+          "entity_link_type": "适用根因项",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.fault_category"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_08_fault_category_problem_type",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "故障大类—包含→问题类型",
+            "zh_cn": "故障大类—包含→问题类型"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.problem_type"
+          },
+          "display_name": {
+            "en_us": "故障大类—包含→问题类型",
+            "zh_cn": "故障大类—包含→问题类型"
+          },
+          "entity_link_type": "包含",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.fault_category"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_09_problem_type_phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "问题类型—包含→问题现象",
+            "zh_cn": "问题类型—包含→问题现象"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.phenomenon"
+          },
+          "display_name": {
+            "en_us": "问题类型—包含→问题现象",
+            "zh_cn": "问题类型—包含→问题现象"
+          },
+          "entity_link_type": "包含",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.problem_type"
+          }
+        }
+      },
+      {
+        "kind": "entity_set_link",
+        "domain": "non_problem",
+        "name": "non_problem.relation_10_root_cause_phenomenon",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "根因项—一般关联→问题现象。原图连线未命名；为满足关系类型要求以一般关联承载，不表示导致或已确认因果。",
+            "zh_cn": "根因项—一般关联→问题现象。原图连线未命名；为满足关系类型要求以一般关联承载，不表示导致或已确认因果。"
+          },
+          "dest": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.phenomenon"
+          },
+          "display_name": {
+            "en_us": "根因项—一般关联→问题现象",
+            "zh_cn": "根因项—一般关联→问题现象"
+          },
+          "entity_link_type": "一般关联",
+          "src": {
+            "domain": "non_problem",
+            "kind": "entity_set",
+            "name": "non_problem.root_cause"
+          }
+        }
+      },
+      {
+        "kind": "entity_set",
+        "domain": "non_problem",
+        "name": "non_problem.root_cause",
+        "version": "v0.1.0",
+        "spec": {
+          "description": {
+            "en_us": "可核查机制知识；是否构成某个案例的根因，必须由该案例证据和分析边界判定。",
+            "zh_cn": "可核查机制知识；是否构成某个案例的根因，必须由该案例证据和分析边界判定。"
+          },
+          "display_name": {
+            "en_us": "根因项",
+            "zh_cn": "根因项"
+          },
+          "fields": [
+            {
+              "display_name": {
+                "en_us": "机制描述",
+                "zh_cn": "机制描述"
+              },
+              "name": "mechanism_description",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "识别方法",
+                "zh_cn": "识别方法"
+              },
+              "name": "identification_method",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "名称",
+                "zh_cn": "名称"
+              },
+              "name": "display_name",
+              "type": "string"
+            },
+            {
+              "display_name": {
+                "en_us": "根因编号",
+                "zh_cn": "根因编号"
+              },
+              "name": "root_cause_id",
+              "type": "string"
+            }
+          ],
+          "id_generator": "root_cause_id",
+          "name_fields": [
+            "display_name"
+          ],
+          "ordered_fields": [
+            "mechanism_description",
+            "identification_method",
+            "display_name",
+            "root_cause_id"
+          ],
+          "primary_key_fields": [
+            "root_cause_id"
+          ]
+        }
+      }
+    ]
+  },
+  "entity_count": 0,
+  "relation_count": 0,
+  "workspace_metadata": {
+    "id": "non-problem-analysis",
+    "name": "非问题分析",
+    "description": "UE通信测试非问题分析对象图；依据2026-11-26当前问题分析模型，中文对象与属性，暂不导入业务案例。",
+    "labels": {
+      "language": "zh-CN",
+      "purpose": "non-problem-analysis"
+    },
+    "config": {
+      "domain_display_names": {
+        "non_problem": "问题分析"
+      }
+    },
+    "paths": {
+      "root": "data/instances/non-problem-analysis",
+      "tmp": "data/instances/non-problem-analysis/tmp"
+    },
+    "status": "active",
+    "resource_version": 2,
+    "created_at": "2026-11-27T01:24:28.8552576Z",
+    "updated_at": "2026-11-27T01:29:01.3643057Z"
+  }
+}

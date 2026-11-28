@@ -1,0 +1,30 @@
+%%{init: {"theme":"base","htmlLabels":false,"fontFamily":"Microsoft YaHei, sans-serif","themeVariables":{"fontSize":"18px","primaryTextColor":"#26384a","lineColor":"#75879a","edgeLabelBackground":"#ffffff"},"flowchart":{"nodeSpacing":28,"rankSpacing":55,"curve":"linear","padding":16}}}%%
+flowchart LR
+accTitle: 业务知识库层级索引
+accDescr: 从知识库首页进入四个内容区，再按主题定位知识条目。连线表示导航层级。
+    Home["知识库首页"]
+    Base["共享基础"]
+    Design["测试设计"]
+    Develop["测试开发"]
+    Analysis["测试分析"]
+    BaseTopic["协议、特性、消息与命令"]
+    DesignTopic["特性与测试场景"]
+    DevelopTopic["AW 与用例脚本"]
+    AnalysisTopic["问题现象与技术对象"]
+    BaseItem["测试关注点、协议条款<br/>参考条目"]
+    DesignItem["场景与用例、测试经验<br/>漏测改进"]
+    DevelopItem["调用规则、调试案例<br/>调试经验"]
+    AnalysisItem["问题案例、原因机制<br/>分析方法"]
+    Home --- Base & Design & Develop & Analysis
+    Base --- BaseTopic --- BaseItem
+    Design --- DesignTopic --- DesignItem
+    Develop --- DevelopTopic --- DevelopItem
+    Analysis --- AnalysisTopic --- AnalysisItem
+    classDef home fill:#eaf2ff,stroke:#6e91be,color:#26384a,stroke-width:1.5px
+    classDef area fill:#f0f5fc,stroke:#829bb8,color:#26384a,stroke-width:1.5px
+    classDef topic fill:#ffffff,stroke:#91a4b8,color:#26384a,stroke-width:1.5px
+    classDef item fill:#edf8f5,stroke:#76a89e,color:#26384a,stroke-width:1.5px
+    class Home home
+    class Base,Design,Develop,Analysis area
+    class BaseTopic,DesignTopic,DevelopTopic,AnalysisTopic topic
+    class BaseItem,DesignItem,DevelopItem,AnalysisItem item

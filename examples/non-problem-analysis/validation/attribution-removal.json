@@ -1,0 +1,308 @@
+{
+  "workspace": "non-problem-analysis",
+  "generated_at": "2026-11-27T13:30:25.861Z",
+  "fixture_id": "non-problem-analysis-v3",
+  "operations": [
+    {
+      "label": "remove synthetic attribution relation",
+      "result": {
+        "accepted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0003/问题结论/non_problem/non_problem.attribution/ffffffffffffffffffffffffffff0019",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "remove synthetic attribution entity",
+      "result": {
+        "accepted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.attribution/ffffffffffffffffffffffffffff0019",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "remove dependent model links",
+      "result": {
+        "accepted": 2,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.relation_03_issue_attribution/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_06_attribution_root_cause/entity_set_link",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "remove attribution model",
+      "result": {
+        "accepted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.attribution/entity_set",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "rename analysis guidance",
+      "result": {
+        "accepted": 1,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.analysis.methods/runbook_set",
+            "ok": true
+          }
+        ],
+        "warnings": [
+          {
+            "field": "elements[0].spec.skills",
+            "reason": "field is experimental and may change in future versions"
+          },
+          {
+            "field": "elements[0].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[0].spec.knowledge",
+            "reason": "field is deprecated and may change in future versions"
+          }
+        ]
+      }
+    },
+    {
+      "label": "set Chinese domain display name",
+      "result": {
+        "id": "non-problem-analysis",
+        "name": "非问题分析",
+        "description": "UE通信测试非问题分析对象图；问题单关联日志来源，证据可回溯原始日志；分析上下文由宿主会话维护，经验由统一 LLM Wiki 承载。包含显式标记的模拟数据；真实日志与分析 Skill 尚未接入。",
+        "labels": {
+          "contains_synthetic_data": "true",
+          "language": "zh-CN",
+          "purpose": "non-problem-analysis",
+          "sample_fixture": "non-problem-analysis-v3"
+        },
+        "config": {
+          "domain_display_names": {
+            "non_problem": "非问题分析"
+          }
+        },
+        "paths": {
+          "root": "data/instances/non-problem-analysis",
+          "tmp": "data/instances/non-problem-analysis/tmp"
+        },
+        "status": "active",
+        "resource_version": 5,
+        "created_at": "2026-11-27T01:24:28.8552576Z",
+        "updated_at": "2026-11-27T13:30:26.0014388Z"
+      }
+    }
+  ],
+  "passed": true,
+  "model_validation": {
+    "valid": true,
+    "warnings": [
+      {
+        "field": "elements[0].spec.knowledge",
+        "reason": "field is deprecated and may change in future versions"
+      },
+      {
+        "field": "elements[0].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[0].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[1].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[1].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[7].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[9].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[13].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[13].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[14].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[14].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[15].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[15].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[16].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[16].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[17].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[17].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[18].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[18].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[19].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[19].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[20].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[20].spec.display_name",
+        "reason": "field is not defined in schema"
+      }
+    ]
+  },
+  "before_counts": {
+    "model": 24,
+    "entities": 20,
+    "relations": 13
+  },
+  "after_counts": {
+    "model": 21,
+    "entities": 19,
+    "relations": 12
+  },
+  "preservation": {
+    "other_models_unchanged": true,
+    "other_entities_unchanged": true,
+    "other_relations_unchanged": true,
+    "other_workspace_metadata_unchanged": true
+  },
+  "domain_display_name": "非问题分析",
+  "runbook_display_name": {
+    "en_us": "Non-problem analysis guidance",
+    "zh_cn": "非问题分析指引"
+  }
+}

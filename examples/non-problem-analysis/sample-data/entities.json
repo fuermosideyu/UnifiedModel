@@ -1,0 +1,52 @@
+[
+  {
+    "__domain__": "non_problem",
+    "__entity_type__": "non_problem.code_repository",
+    "__entity_id__": "ffffffffffffffffffffffffffff0021",
+    "__method__": "Update",
+    "__category__": "entity",
+    "__first_observed_time__": 1795737600,
+    "__keep_alive_seconds__": 3600,
+    "__last_observed_time__": 4102444800,
+    "binding_ref": "skills/non-problem-analysis/references/access-bindings.json",
+    "binding_role": "analysis_repository",
+    "data_origin": "synthetic",
+    "display_name": "分析代码仓（占位）",
+    "repository_id": "SYN-REPO-001"
+  },
+  {
+    "__domain__": "non_problem",
+    "__entity_type__": "non_problem.diagnostic_script",
+    "__entity_id__": "ffffffffffffffffffffffffffff0022",
+    "__method__": "Update",
+    "__category__": "entity",
+    "__first_observed_time__": 1795737600,
+    "__keep_alive_seconds__": 3600,
+    "__last_observed_time__": 4102444800,
+    "applicability": "仅用于模型验证；实际适用性按仓库契约核对",
+    "data_origin": "synthetic",
+    "display_name": "跨分类检查入口（模拟占位）",
+    "entry_point": "",
+    "implementation_status": "placeholder",
+    "input_contract": "unbound",
+    "output_contract": "unbound",
+    "script_id": "SYN-SCRIPT-001",
+    "side_effects": "unknown"
+  },
+  {
+    "__domain__": "non_problem",
+    "__entity_type__": "non_problem.knowledge_base",
+    "__entity_id__": "ffffffffffffffffffffffffffff0020",
+    "__method__": "Update",
+    "__category__": "entity",
+    "__first_observed_time__": 1795737600,
+    "__keep_alive_seconds__": 3600,
+    "__last_observed_time__": 4102444800,
+    "binding_ref": "skills/non-problem-analysis/references/access-bindings.json",
+    "binding_roles": "wiki_search,wiki_read",
+    "content_owner": "llm_wiki",
+    "data_origin": "synthetic",
+    "display_name": "统一 LLM Wiki（占位）",
+    "knowledge_base_id": "SYN-KB-001"
+  }
+]

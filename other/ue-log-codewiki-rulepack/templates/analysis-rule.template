@@ -1,0 +1,36 @@
+---
+type: analysis-rule
+id: "{{CONTENT_ID}}"
+title: "{{TITLE}}"
+applicable_module: "{{TARGET_MODULE_NAME}}"
+evidence_refs: []
+related_refs: [] # 对应类型 .rule 中定义的页面对象关系，目标使用页面 id
+---
+# {{TITLE}}
+
+## 分析目的与适用条件
+代码分析什么现象或计算什么量：{{ANALYSIS_PURPOSE}}。
+代码限定的制式、版本、输入与状态前提：{{APPLICABILITY}}。
+不适用或输入不足的情况：{{NON_APPLICABLE_OR_INSUFFICIENT_INPUT}}。
+
+## 必要日志语义
+| 消息/事件/日志字段 | 含义与单位 | 有效性要求 | 缺失或无效时的实际处理 |
+|---|---|---|---|
+| {{LOG_INPUT}} | {{MEANING_AND_UNIT}} | {{VALIDITY_REQUIREMENT}} | {{MISSING_OR_INVALID_BEHAVIOR}} |
+
+## 分析逻辑
+{{ANALYSIS_LOGIC}}
+
+<!-- 按源码主题使用判定表、公式或迁移表，保留必要关联、状态、参数、统计边界和顺序；无关内容不生成。成品删除本注释。 -->
+
+## 输出与结论边界
+代码输出的问题类型/诊断标签、指标或结果：{{CODE_OUTPUT_AND_MEANING}}。
+条件满足与不满足时的处理：{{MATCHED_AND_UNMATCHED_BEHAVIOR}}。
+证据不足或冲突时的处理：{{INCONCLUSIVE_BEHAVIOR}}。
+能够支持和不能支持的判断：{{CONCLUSION_LIMITS}}。
+关联知识页面（数据映射，以及由反向关系查询到的模块实现）：{{RELATED_OBJECT_LINKS}}。
+
+## 依据与验证
+源码依据及支持范围：{{CODE_BASIS_AND_SCOPE}}。
+静态核对、实际运行及已有领域确认分别为：{{VERIFICATION_SUMMARY}}。
+尚未确认的内容及其影响：{{UNKNOWNS_AND_IMPACT}}。

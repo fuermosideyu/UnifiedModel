@@ -1,0 +1,391 @@
+[
+  {
+    "id": "Q01",
+    "title": "四类资源，无重复知识词条",
+    "request": {
+      "query": ".umodel with(domain='non_problem', kind='entity_set') | project name | sort name | limit 100"
+    },
+    "expected": {
+      "min_count": 4,
+      "contains": [
+        {
+          "name": "non_problem.code_repository"
+        },
+        {
+          "name": "non_problem.diagnostic_script"
+        },
+        {
+          "name": "non_problem.knowledge_base"
+        },
+        {
+          "name": "non_problem.log_source"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q02",
+    "title": "不存在 issue",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.issue'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q03",
+    "title": "不存在 case",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.case'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q04",
+    "title": "不存在 root_cause",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.root_cause'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q05",
+    "title": "不存在 problem",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.problem'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q06",
+    "title": "不存在 analysis",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.analysis'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q07",
+    "title": "不存在 attribution",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.attribution'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q08",
+    "title": "不存在 evidence",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.evidence'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q09",
+    "title": "不存在 problem_type",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.problem_type'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q10",
+    "title": "不存在 fault_category",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.fault_category'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q11",
+    "title": "不存在 phenomenon",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.phenomenon'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q12",
+    "title": "旧模拟日志实例已清理",
+    "request": {
+      "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where __entity_id__ = 'ffffffffffffffffffffffffffff0009' or __entity_id__ = 'ffffffffffffffffffffffffffff000a' or __entity_id__ = 'ffffffffffffffffffffffffffff000b' or __entity_id__ = 'ffffffffffffffffffffffffffff000c' or __entity_id__ = 'ffffffffffffffffffffffffffff000d' or __entity_id__ = 'ffffffffffffffffffffffffffff000e' or __entity_id__ = 'ffffffffffffffffffffffffffff000f' | project source_id"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q13",
+    "title": "未登记日志也能开始方法发现",
+    "request": {
+      "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where source_id = 'SYN-TRANSIENT-NOT-STORED'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q14",
+    "title": "ue 从临时输入发现查询能力",
+    "request": {
+      "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+      "entity_data": {
+        "header": [
+          "source_id",
+          "source_kind",
+          "raw_path"
+        ],
+        "data": [
+          [
+            "SYN-TRANSIENT-NOT-STORED",
+            "ue",
+            "runtime-input://unregistered/ue"
+          ]
+        ]
+      }
+    },
+    "expected": {
+      "contains": [
+        {
+          "skill_name": "non-problem-analysis",
+          "metadata.implementation_status": "implemented"
+        },
+        {
+          "skill_name": "query-ue-logs",
+          "metadata.host_resolution_required": "true"
+        }
+      ],
+      "absent": [
+        {
+          "skill_name": "query-base-station-logs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q15",
+    "title": "base_station 从临时输入发现查询能力",
+    "request": {
+      "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+      "entity_data": {
+        "header": [
+          "source_id",
+          "source_kind",
+          "raw_path"
+        ],
+        "data": [
+          [
+            "SYN-TRANSIENT-NOT-STORED",
+            "base_station",
+            "runtime-input://unregistered/base_station"
+          ]
+        ]
+      }
+    },
+    "expected": {
+      "contains": [
+        {
+          "skill_name": "non-problem-analysis",
+          "metadata.implementation_status": "implemented"
+        },
+        {
+          "skill_name": "query-base-station-logs",
+          "metadata.host_resolution_required": "true"
+        }
+      ],
+      "absent": [
+        {
+          "skill_name": "query-ue-logs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q16",
+    "title": "base_station_excel 从临时输入发现查询能力",
+    "request": {
+      "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+      "entity_data": {
+        "header": [
+          "source_id",
+          "source_kind",
+          "raw_path"
+        ],
+        "data": [
+          [
+            "SYN-TRANSIENT-NOT-STORED",
+            "base_station_excel",
+            "runtime-input://unregistered/base_station_excel"
+          ]
+        ]
+      }
+    },
+    "expected": {
+      "contains": [
+        {
+          "skill_name": "non-problem-analysis",
+          "metadata.implementation_status": "implemented"
+        },
+        {
+          "skill_name": "query-base-station-logs",
+          "metadata.host_resolution_required": "true"
+        }
+      ],
+      "absent": [
+        {
+          "skill_name": "query-ue-logs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q17",
+    "title": "未知日志侧仅发现主 Skill",
+    "request": {
+      "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+      "entity_data": {
+        "header": [
+          "source_kind"
+        ],
+        "data": [
+          [
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "expected": {
+      "contains": [
+        {
+          "skill_name": "non-problem-analysis"
+        }
+      ],
+      "absent": [
+        {
+          "skill_name": "query-ue-logs"
+        },
+        {
+          "skill_name": "query-base-station-logs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q18",
+    "title": "脚本实现仓库",
+    "request": {
+      "query": ".topo | graph-call cypher(`MATCH (s {script_id: 'SYN-SCRIPT-001'})-[:``实现于``]->(r) RETURN r.repository_id AS repository_id`)"
+    },
+    "expected": {
+      "rows": [
+        {
+          "repository_id": "SYN-REPO-001"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q19",
+    "title": "同一知识入口",
+    "request": {
+      "query": ".topo | graph-call cypher(`MATCH (s {script_id: 'SYN-SCRIPT-001'})-[:``参考知识``]->(k) RETURN k.knowledge_base_id AS knowledge_base_id, k.binding_roles AS binding_roles`)"
+    },
+    "expected": {
+      "rows": [
+        {
+          "knowledge_base_id": "SYN-KB-001",
+          "binding_roles": "wiki_search,wiki_read"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q20",
+    "title": "主 Skill 已同步到新版",
+    "request": {
+      "query": ".entity_set with(domain='non_problem', name='non_problem.diagnostic_script') | entity-call list_skills()"
+    },
+    "expected": {
+      "contains": [
+        {
+          "skill_name": "non-problem-analysis",
+          "metadata.package_version": "1.1.0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q21",
+    "title": "脚本占位不执行",
+    "request": {
+      "query": ".entity with(domain='non_problem', name='non_problem.diagnostic_script') | where script_id = 'SYN-SCRIPT-001' | project implementation_status,entry_point"
+    },
+    "expected": {
+      "rows": [
+        {
+          "implementation_status": "placeholder",
+          "entry_point": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q22",
+    "title": "临时日志路径没有自动入库",
+    "request": {
+      "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where source_id = 'SYN-TRANSIENT-NOT-STORED'"
+    },
+    "expected": {
+      "rows": []
+    }
+  },
+  {
+    "id": "Q23",
+    "title": "日志节点明确为资源类型",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.log_source'"
+    },
+    "expected": {
+      "count": 1,
+      "contains": [
+        {
+          "spec.display_name.zh_cn": "日志资源类型"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Q24",
+    "title": "知识内容归 Wiki 维护",
+    "request": {
+      "query": ".umodel | where name = 'non_problem.knowledge_base'"
+    },
+    "expected": {
+      "count": 1,
+      "contains": [
+        {
+          "spec.description.zh_cn": "统一 LLM Wiki 入口；问题类型、故障分类、标准化现象、历史案例与原因机制均由知识库维护，不在 UModel 复制词条。"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,28 @@
+%%{init: {"theme":"base","htmlLabels":false,"fontFamily":"Microsoft YaHei, sans-serif","themeVariables":{"fontSize":"18px","primaryTextColor":"#26384a","lineColor":"#75879a","edgeLabelBackground":"#ffffff"},"flowchart":{"nodeSpacing":34,"rankSpacing":65,"curve":"linear","padding":16}}}%%
+flowchart LR
+accTitle: 测试设计知识模型
+accDescr: 用例关联特性和测试场景，场景关联 TOPO；测试经验、漏测改进与商用评审按具体依据关联原始记录和用例。虚线是待依据确认的设计关联。
+    Improvement["漏测改进"]
+    Review["商用评审"]
+    Case["用例"]
+    Feature["特性"]
+    Scene["测试场景"]
+    Topo["TOPO"]
+    Experience["测试经验"]
+    BPCS["BPCS 原始工单"]
+    DTS["DTS 原始记录"]
+    Case -->|验证| Feature
+    Case -->|采用| Scene
+    Scene -.->|采用| Topo
+    Case -.->|参考经验| Experience
+    Experience -.->|引用来源| BPCS
+    Improvement -.->|改进覆盖| Case
+    Improvement -.->|漏测依据| DTS
+    Improvement -.->|回应发现| Review
+    Review -.->|评审| Case
+    classDef object fill:#eaf2ff,stroke:#6e91be,color:#26384a,stroke-width:1.5px
+    classDef knowledge fill:#edf8f5,stroke:#76a89e,color:#26384a,stroke-width:1.5px
+    classDef source fill:#fff8eb,stroke:#b79b64,color:#26384a,stroke-width:1.5px
+    class Case,Feature,Scene,Topo object
+    class Improvement,Experience knowledge
+    class BPCS,DTS,Review source

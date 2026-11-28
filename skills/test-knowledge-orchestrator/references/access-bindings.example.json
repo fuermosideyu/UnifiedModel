@@ -1,0 +1,210 @@
+{
+  "schema_version": 3,
+  "generated_from": "examples/knowledge-map/catalog.json",
+  "workspace": "knowledge-map",
+  "domain": "知识地图",
+  "description": "Generated review data; not native import payload or active host configuration. Placeholder declarations must not execute.",
+  "runbook": {
+    "kind": "runbook_set",
+    "domain": "知识地图",
+    "name": "知识访问指引",
+    "version": "v1.0.0",
+    "spec": {
+      "toolkits": [
+        {
+          "name": "example-non-problem-wiki",
+          "display_name": {
+            "zh_cn": "案例知识访问",
+            "en_us": "案例知识访问"
+          },
+          "toolkit_type": "mcp",
+          "description": {
+            "zh_cn": "占位声明：真实宿主名称与参数尚未核验，不可执行。",
+            "en_us": "占位声明：真实宿主名称与参数尚未核验，不可执行。"
+          },
+          "properties": {
+            "binding_status": "placeholder",
+            "executable": "false",
+            "host_binding_ref": "example-non-problem-wiki"
+          },
+          "tools": [
+            {
+              "name": "example-search-non-problem-cases",
+              "display_name": {
+                "zh_cn": "检索非问题案例",
+                "en_us": "检索非问题案例"
+              },
+              "properties": {
+                "binding_status": "placeholder",
+                "executable": "false"
+              }
+            }
+          ]
+        },
+        {
+          "name": "example-test-design-graph",
+          "display_name": {
+            "zh_cn": "测试设计图谱访问",
+            "en_us": "测试设计图谱访问"
+          },
+          "toolkit_type": "mcp",
+          "description": {
+            "zh_cn": "占位声明：真实宿主名称与参数尚未核验，不可执行。",
+            "en_us": "占位声明：真实宿主名称与参数尚未核验，不可执行。"
+          },
+          "properties": {
+            "binding_status": "placeholder",
+            "executable": "false",
+            "host_binding_ref": "example-test-design-graph"
+          },
+          "tools": [
+            {
+              "name": "example-query-test-design-graph",
+              "display_name": {
+                "zh_cn": "查询测试设计图谱",
+                "en_us": "查询测试设计图谱"
+              },
+              "properties": {
+                "binding_status": "placeholder",
+                "executable": "false"
+              }
+            }
+          ]
+        }
+      ],
+      "skills": [
+        {
+          "name": "example-search-nv-at-mml-manuals",
+          "display_name": {
+            "zh_cn": "手册知识检索",
+            "en_us": "手册知识检索"
+          },
+          "description": {
+            "zh_cn": "NV/AT/MML 手册检索的占位名称，真实宿主 Skill 尚未配置；禁止调用。",
+            "en_us": "NV/AT/MML 手册检索的占位名称，真实宿主 Skill 尚未配置；禁止调用。"
+          },
+          "metadata": {
+            "binding_status": "placeholder",
+            "executable": "false",
+            "host_resolution": "name"
+          }
+        }
+      ]
+    }
+  },
+  "resources": [
+    {
+      "resource_id": "kb:non-problem-cases",
+      "access_mode": "mcp",
+      "access_bindings": [
+        {
+          "operation": "检索",
+          "runbook_ref": {
+            "domain": "知识地图",
+            "kind": "runbook_set",
+            "name": "知识访问指引"
+          },
+          "entry_ref": {
+            "section": "toolkits",
+            "name": "example-non-problem-wiki",
+            "tool_name": "example-search-non-problem-cases"
+          },
+          "selection_parameters": {
+            "collection_id": "example-non-problem-cases"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实 MCP server/tool 名称",
+            "工具参数契约"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "kb:test-design-graph",
+      "access_mode": "mcp",
+      "access_bindings": [
+        {
+          "operation": "关系查询",
+          "runbook_ref": {
+            "domain": "知识地图",
+            "kind": "runbook_set",
+            "name": "知识访问指引"
+          },
+          "entry_ref": {
+            "section": "toolkits",
+            "name": "example-test-design-graph",
+            "tool_name": "example-query-test-design-graph"
+          },
+          "selection_parameters": {
+            "graph_id": "example-test-design-graph"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实 MCP server/tool 名称",
+            "图谱参数契约"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "kb:testcase-codedoc",
+      "access_mode": "repository_files",
+      "content_relative_path": "codedoc/",
+      "access_bindings": [
+        {
+          "operation": "文档检索",
+          "access_mode": "repository_files",
+          "selection_parameters": {
+            "repository_resource_id": "source:testcase-repository",
+            "content_relative_path": "codedoc/"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实代码仓地址或明确宿主绑定",
+            "宿主 Git 与文件读取能力"
+          ]
+        }
+      ]
+    },
+    {
+      "resource_id": "kb:nv-at-mml",
+      "access_mode": "skill",
+      "access_bindings": [
+        {
+          "operation": "检索",
+          "runbook_ref": {
+            "domain": "知识地图",
+            "kind": "runbook_set",
+            "name": "知识访问指引"
+          },
+          "entry_ref": {
+            "section": "skills",
+            "name": "example-search-nv-at-mml-manuals"
+          },
+          "selection_parameters": {
+            "collection_id": "example-nv-at-mml-manuals"
+          },
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": [
+            "真实手册检索 Skill 名称",
+            "集合参数契约"
+          ]
+        }
+      ]
+    }
+  ],
+  "repository_sources": [
+    {
+      "resource_id": "source:testcase-repository",
+      "source_kind": "code_repository",
+      "repository_url": "https://example.invalid/testcase-repository.git",
+      "repository_url_status": "placeholder",
+      "executable": false
+    }
+  ]
+}

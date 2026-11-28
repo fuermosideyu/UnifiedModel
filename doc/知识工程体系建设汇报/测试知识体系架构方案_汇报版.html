@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>测试知识工程体系建设汇报</title>
+<style>
+:root{
+  --red:#C7000B;
+  --ink:#231815;
+  --gray:#444441;
+  --mute:#7A7872;
+  --line:#BFBFBF;
+  --line2:#D9D9D9;
+  --palered:#FDEBEC;
+  --palegray:#F7F7F6;
+  --bg:#FFFFFF;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#EDECE8;font-family:"HarmonyOS Sans SC","Microsoft YaHei","PingFang SC",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.stage{display:flex;justify-content:center;padding:20px 0 88px}
+.deck{width:1280px;transform-origin:top center}
+.slide{display:none;flex-direction:column;width:1280px;height:720px;margin:0 auto;padding:44px 72px 30px;background:var(--bg);box-shadow:0 1px 10px rgba(0,0,0,.07)}
+.slide.active{display:flex}
+.chapter{flex:none;text-align:right;font-size:13px;letter-spacing:1px;color:var(--mute);margin-bottom:12px}
+h2{flex:none;margin:0;font-size:34px;line-height:1.34;font-weight:700;letter-spacing:.5px;color:var(--ink);max-width:1090px}
+.rule{flex:none;width:76px;height:3px;background:var(--red);margin:18px 0 0}
+.main{flex:1;min-height:0;margin-top:30px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.viewpoint{flex:none;display:flex;align-items:center;gap:16px;background:var(--palered);border-left:5px solid var(--red);padding:15px 22px;min-height:62px;margin-top:12px}
+.vp-label{flex:none;font-size:15px;font-weight:700;color:var(--red);letter-spacing:2px}
+.vp-text{font-size:17px;line-height:1.55;color:var(--ink)}
+.foot{flex:none;display:flex;justify-content:space-between;margin-top:16px;font-size:12px;color:#A5A39C;letter-spacing:.5px}
+.blk{border:1px solid var(--line);padding:16px 20px;background:var(--bg);display:flex;flex-direction:column;justify-content:center}
+.blk-k{font-size:12px;color:var(--mute);letter-spacing:1px;margin-bottom:7px}
+.blk-t{font-size:19px;font-weight:700;line-height:1.3;margin-bottom:7px}
+.blk-d{font-size:14px;line-height:1.6;color:var(--gray)}
+.blk.soft{background:var(--palegray);border-color:var(--line2)}
+.blk.key{border-left:4px solid var(--red)}
+.blk.red{border-color:var(--red)}
+.blk.red .blk-k{color:var(--red)}
+.row{display:flex;gap:16px;align-items:stretch}
+.row>*{flex:1;min-width:0}
+.row3>*{flex:1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sec-h{font-size:15px;font-weight:700;color:var(--ink);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.sec-h .dot{width:7px;height:7px;background:var(--red);display:inline-block}
+.sec-h .en{font-size:12px;font-weight:400;color:var(--mute);letter-spacing:1px}
+.brk{display:flex;align-items:center;gap:14px}
+.brk i{flex:1;border-top:1px dashed var(--red);height:0}
+.brk span{font-size:14px;color:var(--red);font-weight:700;letter-spacing:1px;white-space:nowrap}
+.split{display:flex;gap:0;align-items:stretch}
+.split .side{flex:1;display:flex;flex-direction:column;gap:10px}
+.split .side.pad{padding-left:26px}
+.split .vline{width:1px;background:var(--line2);margin:0 26px}
+.mini{border:1px solid var(--line);padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mini .mt{font-size:16px;font-weight:700}
+.mini .md{font-size:13px;color:var(--gray);text-align:right;line-height:1.5}
+.mini.r{border-color:var(--red)}
+.mini.r .mt{color:var(--red)}
+.nobuild{border-top:1px solid var(--line2);padding-top:12px;font-size:14px;color:var(--gray);display:flex;gap:12px;align-items:center}
+.nobuild b{color:var(--ink);font-size:14px;white-space:nowrap}
+.layer{display:flex;align-items:center;gap:18px;border:1px solid var(--line);border-left:4px solid var(--line);padding:0 20px;height:60px}
+.layer.top{border-left-color:var(--red)}
+.lnum{font-size:12px;color:var(--mute);width:30px;flex:none}
+.lname{font-size:18px;font-weight:700;width:118px;flex:none}
+.ldesc{font-size:14px;color:var(--gray);flex:1;line-height:1.5}
+.lcarry{font-size:12px;color:var(--mute);border:1px solid var(--line2);padding:4px 10px;flex:none}
+.archwrap{display:flex;gap:24px;align-items:stretch}
+.archwrap .layers{flex:1;display:flex;flex-direction:column;gap:9px}
+.archwrap .notes{width:300px;flex:none;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.note{border:1px solid var(--line2);background:var(--palegray);padding:14px 16px}
+.note .nt{font-size:15px;font-weight:700;margin-bottom:6px}
+.note .nd{font-size:13px;line-height:1.6;color:var(--gray)}
+.flow{display:flex;align-items:stretch;gap:0}
+.step{flex:1;border:1px solid var(--line);padding:16px 14px;display:flex;flex-direction:column;min-height:158px}
+.step .sn{font-size:12px;font-weight:700;color:var(--red);letter-spacing:1px;margin-bottom:10px}
+.step .stt{font-size:17px;font-weight:700;line-height:1.35;margin-bottom:12px}
+.step .sout{font-size:12.5px;line-height:1.6;color:var(--gray);border-top:1px solid var(--line2);padding-top:10px;margin-top:auto}
+.arw{width:26px;flex:none;display:flex;align-items:center;justify-content:center}
+.arw:after{content:"";width:0;height:0;border-left:9px solid var(--line);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.hub{border:1px solid var(--line);border-left:4px solid var(--red);padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.hub .ht{font-size:18px;font-weight:700}
+.hub .hd{font-size:13px;color:var(--gray)}
+.lane{display:grid;grid-template-columns:130px 190px 1fr 260px;gap:0;border:1px solid var(--line);border-top:none}
+.lane:first-of-type{border-top:1px solid var(--line)}
+.lane>div{padding:12px 16px;border-right:1px solid var(--line2);display:flex;flex-direction:column;justify-content:center}
+.lane>div:last-child{border-right:none}
+.lane .lc{font-size:16px;font-weight:700}
+.lane .lh{background:var(--palegray)}
+.lane .lh .lc{font-size:13px;color:var(--mute);letter-spacing:1px}
+.lane .lv{font-size:13.5px;line-height:1.55;color:var(--gray)}
+.lane .lo{font-size:13.5px;line-height:1.55;color:var(--ink)}
+.dcard{border:1px solid var(--line);padding:14px 16px;min-height:112px;display:flex;flex-direction:column}
+.dcard .dt{font-size:16px;font-weight:700;margin-bottom:8px}
+.dcard .dd{font-size:13px;line-height:1.6;color:var(--gray);flex:1}
+.dcard .db{font-size:12px;color:var(--mute);border-top:1px solid var(--line2);padding-top:8px;margin-top:8px}
+.req{display:flex;align-items:center;gap:18px;border:1px solid var(--red);background:var(--palered);padding:14px 20px}
+.req .rt{font-size:15px;font-weight:700;color:var(--red);white-space:nowrap}
+.req .rv{font-size:15px;color:var(--ink);line-height:1.5}
+.caveat{border-top:1px solid var(--line2);padding-top:11px;font-size:13.5px;color:var(--gray)}
+.caveat b{color:var(--red)}
+.cover{display:none;flex-direction:column;justify-content:center;padding:0 96px}
+.slide.cover.active{display:flex}
+.cover .ctag{font-size:14px;letter-spacing:3px;color:var(--mute);margin-bottom:28px}
+.cover h1{font-size:56px;line-height:1.25;font-weight:700;letter-spacing:1px;margin:0}
+.cover .csub{font-size:24px;color:var(--gray);margin-top:24px;letter-spacing:1px}
+.cover .crule{width:140px;height:5px;background:var(--red);margin:46px 0 30px}
+.cover .cmeta{font-size:15px;line-height:2;color:var(--mute)}
+.cover .cscenes{display:flex;gap:16px;margin-top:70px}
+.cover .cscenes .blk{width:250px;border-color:var(--line2);background:var(--bg);padding:14px 18px}
+.cover .cscenes .blk .blk-t{font-size:16px;margin-bottom:4px}
+.cover .cscenes .blk .blk-d{font-size:12.5px}
+.nav{position:fixed;left:0;right:0;bottom:0;height:54px;background:#FFFFFF;border-top:1px solid var(--line2);display:flex;align-items:center;justify-content:center;gap:18px;z-index:10}
+.nav button{border:1px solid var(--line);background:#FFFFFF;color:var(--ink);padding:6px 18px;font-size:14px;cursor:pointer}
+.nav button:hover{border-color:var(--red);color:var(--red)}
+.nav .pno{min-width:72px;text-align:center;color:var(--gray);font-size:14px}
+.nav .hint{color:var(--mute);font-size:12px;margin-left:12px}
+@media print{
+  @page{size:landscape;margin:0}
+  body{background:#FFFFFF}
+  .stage{padding:0;display:block}
+  .deck{transform:none!important;width:auto}
+  .slide{display:flex!important;box-shadow:none;margin:0;page-break-after:always;break-after:page}
+  .nav{display:none}
+}
+</style>
+</head>
+<body>
+<div class="stage" id="stage"><div class="deck" id="deck">
+
+<section class="slide cover active">
+  <div class="ctag">架构规划与建设方案　·　V1.12</div>
+  <h1>测试知识工程体系建设汇报</h1>
+  <div class="csub">优先复用已有能力，按确认缺口精准补齐</div>
+  <div class="crule"></div>
+  <div class="cmeta">2026 年 11 月　|　汇报对象：管理层</div>
+  <div class="cscenes">
+    <div class="blk"><div class="blk-t">测试设计</div><div class="blk-d">特性、用例、维测知识与设计依据</div></div>
+    <div class="blk"><div class="blk-t">测试开发</div><div class="blk-d">用例脚本、AW、调用规则与调试案例</div></div>
+    <div class="blk"><div class="blk-t">测试分析</div><div class="blk-d">故障分类、问题单案例与根因脚本</div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="chapter">01 / 问题与目标</div>
+  <h2>知识分散在三类来源，四个动作都缺少可靠依据</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div>
+      <div class="sec-h">知识来源<span class="en">WHERE IT LIVES</span></div>
+      <div class="row row3">
+        <div class="blk"><div class="blk-k">01 / 业务系统</div><div class="blk-t">原有业务系统</div><div class="blk-d">需求、特性、用例原始记录<br>BPCS 工单 · 执行与现场记录</div></div>
+        <div class="blk"><div class="blk-k">02 / 文档平台</div><div class="blk-t">Wiki 与文档平台</div><div class="blk-d">需求、方案与开发文档<br>接口说明 · 协议规范 · 过程经验</div></div>
+        <div class="blk"><div class="blk-k">03 / 代码仓库</div><div class="blk-t">代码仓库</div><div class="blk-d">AW 实现源码 · 用例脚本<br>配置及测试分析代码</div></div>
+      </div>
+    </div>
+    <div class="brk"><i></i><span>断点：知识未按用途组织，依据无法回查</span><i></i></div>
+    <div>
+      <div class="sec-h"><span class="dot"></span>建设目标<span class="en">WHAT MUST WORK</span></div>
+      <div class="row row3">
+        <div class="blk soft"><div class="blk-t">找到知识</div><div class="blk-d">知道有哪些资产、在哪个入口</div></div>
+        <div class="blk soft"><div class="blk-t">理解内容</div><div class="blk-d">取得原理、参数、条件与结果含义</div></div>
+        <div class="blk soft"><div class="blk-t">判断适用性</div><div class="blk-d">确认适用条件与当前任务是否匹配</div></div>
+        <div class="blk soft"><div class="blk-t">回查依据</div><div class="blk-d">可回到原文、工单与源码</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">判断</span><span class="vp-text">建设目标是打通「找到 — 理解 — 判断 — 回查」闭环，让人和 Agent 拿到可回查的知识，不是再建一套系统。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 1.1、2.2 节</span><span>02 / 08</span></div>
+</section>
+
+<section class="slide">
+  <div class="chapter">02 / 核心主张</div>
+  <h2>已有能力先复用，只有确认缺口才进入建设</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div class="split">
+      <div class="side">
+        <div class="sec-h">已有基础 · 直接复用<span class="en">REUSE</span></div>
+        <div class="mini"><span class="mt">测试设计图谱与查询服务</span><span class="md">核对覆盖后沿用原模型与入口</span></div>
+        <div class="mini"><span class="mt">知识库 MCP / Skill</span><span class="md">保留原入口、标识与版本信息</span></div>
+        <div class="mini"><span class="mt">RAG 服务平台</span><span class="md">资料按需接入，调用现有检索问答</span></div>
+        <div class="mini"><span class="mt">业务系统与代码仓库</span><span class="md">原始记录与源码继续由原平台管理</span></div>
+      </div>
+      <div class="vline"></div>
+      <div class="side pad">
+        <div class="sec-h"><span class="dot"></span>确认缺口 · 才进入建设<span class="en">GAP ONLY</span></div>
+        <div class="mini r"><span class="mt">内容缺口</span><span class="md">AW 说明、规则、案例缺失或质量不足</span></div>
+        <div class="mini r"><span class="mt">关联缺口</span><span class="md">脚本到 AW、案例到特征等关系缺失</span></div>
+        <div class="mini r"><span class="mt">服务适配缺口</span><span class="md">字段或返回信息存在确认差异</span></div>
+        <div class="mini" style="border-style:dashed"><span class="mt" style="color:var(--mute)">待核对项</span><span class="md">不等于开发需求，先盘点再判断</span></div>
+      </div>
+    </div>
+    <div class="nobuild"><b>明确不建</b><span>不新建图谱或数据库系统　·　不重复建设 RAG 平台　·　不预设知识服务层独立部署</span></div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">判断</span><span class="vp-text">需求已满足且维护责任明确的事项直接复用，不增加建设任务；待核对项不视为确定的开发需求。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 1.4、7.3 节</span><span>03 / 08</span></div>
+</section>
+
+<section class="slide">
+  <div class="chapter">03 / 总体架构</div>
+  <h2>五层划分是职责视图，不等于新建五套系统</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div class="archwrap">
+      <div class="layers">
+        <div class="layer top"><span class="lnum">L5</span><span class="lname">知识消费</span><span class="ldesc">人员查阅问答　·　测试设计 / 开发 / 分析辅助</span><span class="lcarry">现有入口</span></div>
+        <div class="layer"><span class="lnum">L4</span><span class="lname">知识服务</span><span class="ldesc">知识导航、检索查询、内容读取、知识问答；经 API / MCP / Skill 提供</span><span class="lcarry">现有服务</span></div>
+        <div class="layer"><span class="lnum">L3</span><span class="lname">知识建模</span><span class="ldesc">复用已有实体关系模型，补必要字段、映射、接入萃取范式与核验约定</span><span class="lcarry">按需补充</span></div>
+        <div class="layer"><span class="lnum">L2</span><span class="lname">测试知识</span><span class="ldesc">特性、用例、脚本、AW、开发文档、规则、案例、维测及问题分析知识</span><span class="lcarry">现有资产</span></div>
+        <div class="layer"><span class="lnum">L1</span><span class="lname">知识来源</span><span class="ldesc">原有业务系统　·　Wiki 与文档平台　·　代码仓库</span><span class="lcarry">原平台</span></div>
+      </div>
+      <div class="notes">
+        <div class="note"><div class="nt">全景与分工</div><div class="nd">五层体现知识体系全景，同时包含已有能力与待补能力，用于明确职责边界。</div></div>
+        <div class="note"><div class="nt">承接方式</div><div class="nd">每层均可由现有平台承载，软件模块、存储与部署按实际工程任务确定。</div></div>
+        <div class="note" style="border-left:3px solid var(--red)"><div class="nt">建设边界</div><div class="nd">只纳入经需求核对确认的缺口，不按五层分别新建系统。</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">判断</span><span class="vp-text">五层是管理和分工视图，落地优先复用现有平台；工程范围由确认的缺口决定。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 1.2 节</span><span>04 / 08</span></div>
+</section>
+
+<section class="slide">
+  <div class="chapter">04 / 建设路径</div>
+  <h2>五步推进，缺口触发后续建设</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div class="flow">
+      <div class="step"><div class="sn">01</div><div class="stt">知识与<br>能力盘点</div><div class="sout">需求清单<br>知识与服务清单</div></div>
+      <div class="arw"></div>
+      <div class="step"><div class="sn">02</div><div class="stt">复用与<br>缺口确认</div><div class="sout">复用清单<br>确认缺口 · 待核对项</div></div>
+      <div class="arw"></div>
+      <div class="step"><div class="sn">03</div><div class="stt">模型与<br>范式补充</div><div class="sout">可复用模型<br>必要补充 · 加工方案</div></div>
+      <div class="arw"></div>
+      <div class="step"><div class="sn">04</div><div class="stt">知识加工<br>与入库</div><div class="sout">知识文档<br>字段关系 · 核验依据</div></div>
+      <div class="arw"></div>
+      <div class="step"><div class="sn">05</div><div class="stt">服务复用<br>与核验</div><div class="sout">可用入口<br>必要适配 · 核验结果</div></div>
+    </div>
+    <div class="row row3">
+      <div class="blk soft"><div class="blk-k">当前重心</div><div class="blk-d">明确复用范围、实际缺口和任务归属，用代表性材料与查询需求核对判断依据</div></div>
+      <div class="blk soft"><div class="blk-k">触发条件</div><div class="blk-d">后续工作由已确认缺口触发；已有知识和服务可直接用于对应场景</div></div>
+      <div class="blk key"><div class="blk-k">工程定界</div><div class="blk-d">工程开发范围在缺口确认后确定，不预先锁定工具和工期</div></div>
+    </div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">判断</span><span class="vp-text">先核清已有能力，再决定补什么；把不确定性留在盘点阶段，不留给实施阶段。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 1.3、7.1 节</span><span>05 / 08</span></div>
+</section>
+
+<section class="slide">
+  <div class="chapter">05 / 场景落地</div>
+  <h2>三个测试视角共用同一套知识供给</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div class="hub"><span class="ht">统一知识资产</span><span class="hd">同一条知识 · 人员与 Agent 共用 · 按用途取用</span></div>
+    <div class="lane lh"><div><span class="lc">场景</span></div><div><span class="lc">输入</span></div><div><span class="lc">知识使用步骤</span></div><div><span class="lc">输出</span></div></div>
+    <div class="lane"><div><span class="lc">测试设计辅助</span></div><div><span class="lv">特性、测试范围与约束</span></div><div><span class="lv">优先调用已有图谱查询服务；按需读取资料与依据；组织候选场景及判据</span></div><div><span class="lo">测试关注点、候选场景、参考用例、设计依据</span></div></div>
+    <div class="lane"><div><span class="lc">测试开发辅助</span></div><div><span class="lv">用例、目标 AW 或开发问题</span></div><div><span class="lv">读取用例与 AW；查询调用规则；按需检索调试案例；核对参数与前置条件</span></div><div><span class="lo">实现参考、AW 使用资料、调用约束、待核验项</span></div></div>
+    <div class="lane"><div><span class="lc">测试分析辅助</span></div><div><span class="lv">问题现象、环境与日志证据</span></div><div><span class="lv">检索问题单案例和特征；核对故障分类与维测定义；对照本次证据</span></div><div><span class="lo">候选线索、排查与验证方法、证据对应关系及未确认事项</span></div></div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">判断</span><span class="vp-text">场景接入不改变现有测试流程；知识条件与当前任务不一致时列出差异，不把相似性直接当作结论。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 6.2、5.2 节</span><span>06 / 08</span></div>
+</section>
+
+<section class="slide">
+  <div class="chapter">06 / 阶段交付</div>
+  <h2>规划阶段交付四类清单，验收看复用结论和任务边界</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div class="grid2">
+      <div class="dcard"><div class="dt">来源目录与代表性材料清单</div><div class="dd">来源入口、原标识、样例位置、访问条件、维护方、更新方式及未确认事项</div><div class="db">第 2.4 节</div></div>
+      <div class="dcard"><div class="dt">测试知识目录与资产盘点表</div><div class="dd">用途、适用范围、来源位置、建设判断、任务归属、可用服务与未知项</div><div class="db">第 3.4 节</div></div>
+      <div class="dcard"><div class="dt">模型与范式清单</div><div class="dd">已有模型与规范、必要字段关系补充、接入与萃取范式选用结果</div><div class="db">第 4.6 节</div></div>
+      <div class="dcard"><div class="dt">服务对照与核验用例</div><div class="dd">需求与现有服务对照、可复用入口、必要适配项及需求核验用例</div><div class="db">第 5.5 节</div></div>
+    </div>
+    <div class="row row3">
+      <div class="blk soft"><div class="blk-k">验收 · 三项清楚</div><div class="blk-d">复用结论、缺口依据、任务边界</div></div>
+      <div class="blk soft"><div class="blk-k">验收 · 两类分开</div><div class="blk-d">能力未核实与能力确实缺失分别记录</div></div>
+      <div class="blk soft"><div class="blk-k">验收 · 结果留痕</div><div class="blk-d">服务核验以执行记录为准</div></div>
+    </div>
+    <div class="caveat"><b>当前不承诺</b>　人员、工具与工期 —— 在缺口确认后按任务核定（第 7.2 节）</div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">判断</span><span class="vp-text">本阶段交付的是清单和边界，不承诺未经核对的建设内容和工作量。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 7.1、7.2 节</span><span>07 / 08</span></div>
+</section>
+
+<section class="slide">
+  <div class="chapter">07 / 决策请求</div>
+  <h2>六项待决事项决定建设范围、责任与适配边界</h2>
+  <div class="rule"></div>
+  <div class="main">
+    <div class="grid3">
+      <div class="dcard"><div class="dt">建设范围与分工</div><div class="dd">确认直接复用项、新增任务及承担方，沿用已有能力维护归属</div><div class="db">依据：需求与能力对照表、确认缺口</div></div>
+      <div class="dcard"><div class="dt">治理成果与责任</div><div class="dd">确认质量与维护规则适用范围，以及新增知识审核、发布和维护职责</div><div class="db">依据：现有规范、核验记录、维护条件</div></div>
+      <div class="dcard"><div class="dt">已有服务适配</div><div class="dd">明确图谱查询服务及 API / MCP / Skill 哪些直接复用、哪些需要适配</div><div class="db">依据：调用入口、字段、覆盖与访问限制</div></div>
+      <div class="dcard"><div class="dt">接入与萃取实施</div><div class="dd">确定必要的资料整理、萃取、更新任务及工具与分工</div><div class="db">依据：来源条件、平台能力、加工缺口</div></div>
+      <div class="dcard"><div class="dt">既有平台接入适配</div><div class="dd">确认必要的资料格式、字段与接口适配</div><div class="db">依据：知识服务与 RAG 平台接入要求</div></div>
+      <div class="dcard"><div class="dt">模型维护</div><div class="dd">确认已有模型复用、必要扩展和变更处理方式</div><div class="db">依据：字段映射、条目与接口变更影响</div></div>
+    </div>
+    <div class="req"><span class="rt">本次只请确认</span><span class="rv">复用优先的建设原则　·　六项责任归属　·　缺口确认后再定工程量的推进节奏</span></div>
+  </div>
+  <div class="viewpoint"><span class="vp-label">请求</span><span class="vp-text">请确认原则与责任边界；工期、人员与工作量在缺口确认后按任务核定，不在本次承诺。</span></div>
+  <div class="foot"><span>测试知识体系架构方案 v1.12　|　来源：第 7.4 节</span><span>08 / 08</span></div>
+</section>
+
+</div></div>
+<div class="nav">
+  <button id="prev">上一页</button>
+  <span class="pno" id="pno">1 / 8</span>
+  <button id="next">下一页</button>
+  <span class="hint">← → 翻页　|　打印可直接导出 PDF</span>
+</div>
+<script>
+var slides=Array.prototype.slice.call(document.querySelectorAll('.slide'));
+var cur=0;
+var deck=document.getElementById('deck');
+var stage=document.getElementById('stage');
+function show(i){
+  cur=Math.max(0,Math.min(slides.length-1,i));
+  slides.forEach(function(s,k){s.classList.toggle('active',k===cur)});
+  document.getElementById('pno').textContent=(cur+1)+' / '+slides.length;
+  window.scrollTo(0,0);
+}
+function fit(){
+  var s=Math.min(1,(window.innerWidth-48)/1280,(window.innerHeight-110)/720);
+  deck.style.transform='scale('+s+')';
+  stage.style.height=(720*s+20)+'px';
+}
+document.getElementById('prev').onclick=function(){show(cur-1)};
+document.getElementById('next').onclick=function(){show(cur+1)};
+document.addEventListener('keydown',function(e){
+  if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();show(cur+1)}
+  if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();show(cur-1)}
+  if(e.key==='Home'){show(0)}
+  if(e.key==='End'){show(slides.length-1)}
+});
+window.addEventListener('resize',fit);
+fit();
+var h=parseInt(location.hash.replace('#',''),10);
+if(isNaN(h)||h<1||h>slides.length){h=1}
+show(h-1);
+</script>
+</body>
+</html>

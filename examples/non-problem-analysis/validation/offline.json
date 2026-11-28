@@ -1,0 +1,21 @@
+{
+  "fixture_id": "non-problem-analysis-v6",
+  "data_origin": "synthetic",
+  "generated_at": "2026-11-27T15:52:13.124Z",
+  "workspace": "non-problem-analysis",
+  "address": "http://localhost:8080",
+  "fingerprint": "9816d4715e294a680a7f6b728854881f659f4fd23fa435e5605005418286f1cc",
+  "real_log_reads": false,
+  "skill_executed": false,
+  "checks": [
+    {
+      "name": "local model references and fixture consistency",
+      "passed": true,
+      "model_elements": 13,
+      "entities": 3,
+      "relations": 2
+    }
+  ],
+  "queries": [],
+  "passed": true
+}

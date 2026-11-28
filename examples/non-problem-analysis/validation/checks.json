@@ -1,0 +1,18 @@
+[
+  {
+    "check": "guard unit",
+    "exit_code": 0
+  },
+  {
+    "check": "public link guard",
+    "exit_code": 0
+  },
+  {
+    "check": "architecture guard",
+    "exit_code": 1
+  },
+  {
+    "check": "example validator",
+    "exit_code": 0
+  }
+]

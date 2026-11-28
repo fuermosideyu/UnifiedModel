@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="npe-page-map" viewBox="0 0 1480 230" role="img" aria-labelledby="npe-map-title npe-map-desc">
+<title id="npe-map-title">非问题经验库页面关系设计示意</title>
+<desc id="npe-map-desc">案例页回查 BPCS 来源。案例 A 和案例 B 可以在证据支持时引用同一根因页，根因页反向列出支撑案例。拟增加的现象导航页聚合相关案例并指向需要区分的候选根因；现象相似不证明根因相同。实线为现行页面关系约定，虚线为现象导航设计。图中 A、B 是结构示意，不是真实记录。</desc>
+<style>.npe-page-map{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}.npe-page-map .box{fill:#f2f6fa;stroke:#8fa5b7;stroke-width:1.5;rx:4}.npe-page-map .cause{fill:#eef6f1;stroke:#8aa998}.npe-page-map .source{fill:#f4f5f7;stroke:#a1adb8}.npe-page-map .navigation{fill:#fbf5e9;stroke:#b69c6c;stroke-dasharray:6 4}.npe-page-map .name{font-size:22px;font-weight:700;fill:#304b60}.npe-page-map .detail{font-size:18px;fill:#586b7a}.npe-page-map .edge{fill:none;stroke:#7d93a5;stroke-width:2;stroke-linejoin:round}.npe-page-map .proposed{stroke:#b29661;stroke-dasharray:6 4}.npe-page-map .label{font-size:18px;fill:#53697a;paint-order:stroke;stroke:white;stroke-width:6;stroke-linejoin:round}</style>
+<defs><marker id="npe-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9Z" fill="#7d93a5"/></marker><marker id="npe-proposed-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#b29661"/></marker></defs>
+<g data-from="case-a" data-to="bpcs" data-relation="案例回查来源"><path class="edge" d="M380 85H290V95H200" marker-end="url(#npe-arrow)"/></g>
+<g data-from="case-b" data-to="bpcs" data-relation="案例回查来源"><path class="edge" d="M380 185H290V145H200" marker-end="url(#npe-arrow)"/></g>
+<text class="label" x="290" y="125" text-anchor="middle">回查来源</text>
+<g data-from="case-a" data-to="cause-a" data-relation="案例引用机制，根因页列出支撑案例"><path class="edge" d="M560 85H820" marker-start="url(#npe-arrow)" marker-end="url(#npe-arrow)"/></g>
+<text class="label" x="690" y="70" text-anchor="middle">机制解释 / 支撑案例</text>
+<g data-from="case-b" data-to="cause-a" data-relation="不同案例可支撑同一已确认机制"><path class="edge" d="M560 185H680V105H820" marker-start="url(#npe-arrow)" marker-end="url(#npe-arrow)"/></g>
+<text class="label" x="690" y="207" text-anchor="middle">按证据关联</text>
+<g data-from="phenomenon" data-to="case-a" data-relation="现象导航聚合相关案例"><path class="edge proposed" d="M1355 100V20H470V60" marker-end="url(#npe-proposed-arrow)"/></g>
+<text class="label" x="905" y="26" text-anchor="middle">归集相关案例</text>
+<g data-from="phenomenon" data-to="cause-a" data-relation="现象导航提供候选机制"><path class="edge proposed" d="M1250 115H1165V85H1040" marker-end="url(#npe-proposed-arrow)"/></g>
+<g data-from="phenomenon" data-to="cause-b" data-relation="现象导航区分其他候选机制"><path class="edge proposed" d="M1250 145H1165V185H1040" marker-end="url(#npe-proposed-arrow)"/></g>
+<text class="label" x="1148" y="59" text-anchor="middle">区分候选机制</text>
+<g class="node" data-node="bpcs" transform="translate(20 70)"><rect class="box source" width="180" height="100"/><text class="name" x="90" y="42" text-anchor="middle">BPCS 来源</text><text class="detail" x="90" y="72" text-anchor="middle">问题确认工单</text></g>
+<g class="node" data-node="case-a" transform="translate(380 60)"><rect class="box" width="180" height="50"/><text class="name" x="90" y="33" text-anchor="middle">案例页 A</text></g>
+<g class="node" data-node="case-b" transform="translate(380 160)"><rect class="box" width="180" height="50"/><text class="name" x="90" y="33" text-anchor="middle">案例页 B</text></g>
+<g class="node" data-node="cause-a" transform="translate(820 60)"><rect class="box cause" width="220" height="50"/><text class="name" x="110" y="33" text-anchor="middle">根因页 A</text></g>
+<g class="node" data-node="cause-b" transform="translate(820 160)"><rect class="box cause" width="220" height="50"/><text class="name" x="110" y="33" text-anchor="middle">其他根因页</text></g>
+<g class="node" data-node="phenomenon" transform="translate(1250 100)"><rect class="box navigation" width="210" height="60"/><text class="name" x="105" y="27" text-anchor="middle">现象页</text><text class="detail" x="105" y="49" text-anchor="middle">导航设计</text></g>
+</svg>

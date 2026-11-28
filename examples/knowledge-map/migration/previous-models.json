@@ -1,0 +1,911 @@
+{
+  "elements": [
+    {
+      "kind": "entity_set",
+      "domain": "知识地图",
+      "name": "知识库",
+      "version": "v0.1.0",
+      "spec": {
+        "fields": [
+          {
+            "name": "resource_id",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "资源标识",
+              "en_us": "资源标识"
+            }
+          },
+          {
+            "name": "display_name",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "名称",
+              "en_us": "名称"
+            }
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "描述",
+              "en_us": "描述"
+            }
+          },
+          {
+            "name": "lifecycle_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录生命周期",
+              "en_us": "目录生命周期"
+            }
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记状态",
+              "en_us": "登记状态"
+            }
+          },
+          {
+            "name": "managed_by",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记包",
+              "en_us": "登记包"
+            }
+          },
+          {
+            "name": "evidence_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记依据",
+              "en_us": "登记依据"
+            }
+          },
+          {
+            "name": "catalog_updated_at",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录更新时间",
+              "en_us": "目录更新时间"
+            }
+          },
+          {
+            "name": "content_summary",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "内容概述",
+              "en_us": "内容概述"
+            }
+          },
+          {
+            "name": "content_forms",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "内容形态",
+              "en_us": "内容形态"
+            }
+          },
+          {
+            "name": "organization_methods",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "组织方式",
+              "en_us": "组织方式"
+            }
+          },
+          {
+            "name": "retrieval_modes",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "检索方式",
+              "en_us": "检索方式"
+            }
+          },
+          {
+            "name": "access_mode",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "访问方式",
+              "en_us": "访问方式"
+            }
+          },
+          {
+            "name": "verification_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "核验状态",
+              "en_us": "核验状态"
+            }
+          },
+          {
+            "name": "pending_items",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "待补充信息",
+              "en_us": "待补充信息"
+            }
+          },
+          {
+            "name": "access_guidance_names",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "访问指引",
+              "en_us": "访问指引"
+            }
+          },
+          {
+            "name": "access_guidance",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "访问声明摘要",
+              "en_us": "访问声明摘要"
+            }
+          },
+          {
+            "name": "access_binding_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "访问绑定状态",
+              "en_us": "访问绑定状态"
+            }
+          },
+          {
+            "name": "access_pending_items",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "访问待补信息",
+              "en_us": "访问待补信息"
+            }
+          },
+          {
+            "name": "content_relative_path",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "文档相对路径",
+              "en_us": "文档相对路径"
+            }
+          },
+          {
+            "name": "location_semantics",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "路径基准",
+              "en_us": "路径基准"
+            }
+          },
+          {
+            "name": "source_revision",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "源代码或资料版本",
+              "en_us": "源代码或资料版本"
+            }
+          },
+          {
+            "name": "documentation_revision",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "文档版本",
+              "en_us": "文档版本"
+            }
+          },
+          {
+            "name": "synchronization_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "内容同步核验",
+              "en_us": "内容同步核验"
+            }
+          },
+          {
+            "name": "knowledge_service_mode",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "知识服务方式",
+              "en_us": "知识服务方式"
+            }
+          },
+          {
+            "name": "response_modes",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "回答方式",
+              "en_us": "回答方式"
+            }
+          },
+          {
+            "name": "knowledge_categories",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "知识类别",
+              "en_us": "知识类别"
+            }
+          }
+        ],
+        "name_fields": [
+          "display_name"
+        ],
+        "primary_key_fields": [
+          "resource_id"
+        ],
+        "id_generator": "resource_id",
+        "ordered_fields": [
+          "display_name",
+          "description",
+          "registration_status",
+          "resource_id"
+        ]
+      }
+    },
+    {
+      "kind": "entity_set",
+      "domain": "知识地图",
+      "name": "业务系统",
+      "version": "v0.1.0",
+      "spec": {
+        "fields": [
+          {
+            "name": "resource_id",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "资源标识",
+              "en_us": "资源标识"
+            }
+          },
+          {
+            "name": "display_name",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "名称",
+              "en_us": "名称"
+            }
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "描述",
+              "en_us": "描述"
+            }
+          },
+          {
+            "name": "lifecycle_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录生命周期",
+              "en_us": "目录生命周期"
+            }
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记状态",
+              "en_us": "登记状态"
+            }
+          },
+          {
+            "name": "managed_by",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记包",
+              "en_us": "登记包"
+            }
+          },
+          {
+            "name": "evidence_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记依据",
+              "en_us": "登记依据"
+            }
+          },
+          {
+            "name": "catalog_updated_at",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录更新时间",
+              "en_us": "目录更新时间"
+            }
+          },
+          {
+            "name": "business_purpose",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "业务职责",
+              "en_us": "业务职责"
+            }
+          },
+          {
+            "name": "managed_object_types",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "业务对象",
+              "en_us": "业务对象"
+            }
+          },
+          {
+            "name": "documentation_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "文档入口",
+              "en_us": "文档入口"
+            }
+          },
+          {
+            "name": "verification_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "核验状态",
+              "en_us": "核验状态"
+            }
+          },
+          {
+            "name": "pending_items",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "待补充信息",
+              "en_us": "待补充信息"
+            }
+          }
+        ],
+        "name_fields": [
+          "display_name"
+        ],
+        "primary_key_fields": [
+          "resource_id"
+        ],
+        "id_generator": "resource_id",
+        "ordered_fields": [
+          "display_name",
+          "description",
+          "registration_status",
+          "resource_id"
+        ]
+      }
+    },
+    {
+      "kind": "entity_set",
+      "domain": "知识地图",
+      "name": "数据接口",
+      "version": "v0.1.0",
+      "spec": {
+        "fields": [
+          {
+            "name": "resource_id",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "资源标识",
+              "en_us": "资源标识"
+            }
+          },
+          {
+            "name": "display_name",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "名称",
+              "en_us": "名称"
+            }
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "描述",
+              "en_us": "描述"
+            }
+          },
+          {
+            "name": "lifecycle_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录生命周期",
+              "en_us": "目录生命周期"
+            }
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记状态",
+              "en_us": "登记状态"
+            }
+          },
+          {
+            "name": "managed_by",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记包",
+              "en_us": "登记包"
+            }
+          },
+          {
+            "name": "evidence_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记依据",
+              "en_us": "登记依据"
+            }
+          },
+          {
+            "name": "catalog_updated_at",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录更新时间",
+              "en_us": "目录更新时间"
+            }
+          },
+          {
+            "name": "api_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "API 引用",
+              "en_us": "API 引用"
+            }
+          },
+          {
+            "name": "operation_id",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "操作标识",
+              "en_us": "操作标识"
+            }
+          },
+          {
+            "name": "api_document_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "API 契约",
+              "en_us": "API 契约"
+            }
+          },
+          {
+            "name": "input_summary",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "输入说明",
+              "en_us": "输入说明"
+            }
+          },
+          {
+            "name": "output_summary",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "输出说明",
+              "en_us": "输出说明"
+            }
+          }
+        ],
+        "name_fields": [
+          "display_name"
+        ],
+        "primary_key_fields": [
+          "resource_id"
+        ],
+        "id_generator": "resource_id",
+        "ordered_fields": [
+          "display_name",
+          "description",
+          "registration_status",
+          "resource_id"
+        ]
+      }
+    },
+    {
+      "kind": "entity_set",
+      "domain": "知识地图",
+      "name": "知识主题",
+      "version": "v0.1.0",
+      "spec": {
+        "fields": [
+          {
+            "name": "resource_id",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "资源标识",
+              "en_us": "资源标识"
+            }
+          },
+          {
+            "name": "display_name",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "名称",
+              "en_us": "名称"
+            }
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "描述",
+              "en_us": "描述"
+            }
+          },
+          {
+            "name": "lifecycle_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录生命周期",
+              "en_us": "目录生命周期"
+            }
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记状态",
+              "en_us": "登记状态"
+            }
+          },
+          {
+            "name": "managed_by",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记包",
+              "en_us": "登记包"
+            }
+          },
+          {
+            "name": "evidence_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记依据",
+              "en_us": "登记依据"
+            }
+          },
+          {
+            "name": "catalog_updated_at",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录更新时间",
+              "en_us": "目录更新时间"
+            }
+          },
+          {
+            "name": "topic_key",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "主题标识",
+              "en_us": "主题标识"
+            }
+          }
+        ],
+        "name_fields": [
+          "display_name"
+        ],
+        "primary_key_fields": [
+          "resource_id"
+        ],
+        "id_generator": "resource_id",
+        "ordered_fields": [
+          "display_name",
+          "description",
+          "registration_status",
+          "resource_id"
+        ]
+      }
+    },
+    {
+      "kind": "entity_set",
+      "domain": "知识地图",
+      "name": "原始资料源",
+      "version": "v0.1.0",
+      "spec": {
+        "fields": [
+          {
+            "name": "resource_id",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "资源标识",
+              "en_us": "资源标识"
+            }
+          },
+          {
+            "name": "display_name",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "名称",
+              "en_us": "名称"
+            }
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "描述",
+              "en_us": "描述"
+            }
+          },
+          {
+            "name": "lifecycle_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录生命周期",
+              "en_us": "目录生命周期"
+            }
+          },
+          {
+            "name": "registration_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记状态",
+              "en_us": "登记状态"
+            }
+          },
+          {
+            "name": "managed_by",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记包",
+              "en_us": "登记包"
+            }
+          },
+          {
+            "name": "evidence_ref",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "登记依据",
+              "en_us": "登记依据"
+            }
+          },
+          {
+            "name": "catalog_updated_at",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "目录更新时间",
+              "en_us": "目录更新时间"
+            }
+          },
+          {
+            "name": "source_kind",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "来源类型",
+              "en_us": "来源类型"
+            }
+          },
+          {
+            "name": "repository_url",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "代码仓地址",
+              "en_us": "代码仓地址"
+            }
+          },
+          {
+            "name": "repository_url_hint",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "原始地址提示",
+              "en_us": "原始地址提示"
+            }
+          },
+          {
+            "name": "repository_url_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "代码仓地址状态",
+              "en_us": "代码仓地址状态"
+            }
+          },
+          {
+            "name": "local_root",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "本地资料目录",
+              "en_us": "本地资料目录"
+            }
+          },
+          {
+            "name": "source_revision",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "源代码或资料版本",
+              "en_us": "源代码或资料版本"
+            }
+          },
+          {
+            "name": "verification_status",
+            "type": "string",
+            "display_name": {
+              "zh_cn": "核验状态",
+              "en_us": "核验状态"
+            }
+          },
+          {
+            "name": "pending_items",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "待补充信息",
+              "en_us": "待补充信息"
+            }
+          },
+          {
+            "name": "formats",
+            "type": "json_array",
+            "display_name": {
+              "zh_cn": "资料格式",
+              "en_us": "资料格式"
+            }
+          }
+        ],
+        "name_fields": [
+          "display_name"
+        ],
+        "primary_key_fields": [
+          "resource_id"
+        ],
+        "id_generator": "resource_id",
+        "ordered_fields": [
+          "display_name",
+          "description",
+          "registration_status",
+          "resource_id"
+        ]
+      }
+    },
+    {
+      "kind": "entity_set_link",
+      "domain": "知识地图",
+      "name": "知识库来源于业务系统",
+      "version": "v0.1.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "业务系统"
+        },
+        "entity_link_type": "来源于"
+      }
+    },
+    {
+      "kind": "entity_set_link",
+      "domain": "知识地图",
+      "name": "知识库来源于原始资料源",
+      "version": "v0.1.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "原始资料源"
+        },
+        "entity_link_type": "来源于"
+      }
+    },
+    {
+      "kind": "entity_set_link",
+      "domain": "知识地图",
+      "name": "知识库存放于原始资料源",
+      "version": "v0.1.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "原始资料源"
+        },
+        "entity_link_type": "存放于"
+      }
+    },
+    {
+      "kind": "entity_set_link",
+      "domain": "知识地图",
+      "name": "知识库覆盖主题知识主题",
+      "version": "v0.1.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识主题"
+        },
+        "entity_link_type": "覆盖主题"
+      }
+    },
+    {
+      "kind": "runbook_set",
+      "domain": "知识地图",
+      "name": "非问题案例检索指引",
+      "version": "v1.0.0",
+      "spec": {
+        "toolkits": []
+      }
+    },
+    {
+      "kind": "runbook_link",
+      "domain": "知识地图",
+      "name": "知识库挂接非问题案例检索指引",
+      "version": "v1.0.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "runbook_set",
+          "name": "非问题案例检索指引"
+        },
+        "filter_by_entity": "resource_id = 'kb:non-problem-cases'"
+      }
+    },
+    {
+      "kind": "runbook_set",
+      "domain": "知识地图",
+      "name": "测试设计图谱访问指引",
+      "version": "v1.0.0",
+      "spec": {
+        "toolkits": []
+      }
+    },
+    {
+      "kind": "runbook_link",
+      "domain": "知识地图",
+      "name": "知识库挂接测试设计图谱访问指引",
+      "version": "v1.0.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "runbook_set",
+          "name": "测试设计图谱访问指引"
+        },
+        "filter_by_entity": "resource_id = 'kb:test-design-graph'"
+      }
+    },
+    {
+      "kind": "runbook_set",
+      "domain": "知识地图",
+      "name": "手册检索指引",
+      "version": "v1.0.0",
+      "spec": {
+        "skills": []
+      }
+    },
+    {
+      "kind": "runbook_link",
+      "domain": "知识地图",
+      "name": "知识库挂接手册检索指引",
+      "version": "v1.0.0",
+      "spec": {
+        "src": {
+          "domain": "知识地图",
+          "kind": "entity_set",
+          "name": "知识库"
+        },
+        "dest": {
+          "domain": "知识地图",
+          "kind": "runbook_set",
+          "name": "手册检索指引"
+        },
+        "filter_by_entity": "resource_id = 'kb:nv-at-mml'"
+      }
+    }
+  ]
+}

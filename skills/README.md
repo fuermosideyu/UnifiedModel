@@ -20,6 +20,14 @@ runtimes such as Claude Code, Cursor, Qoder, and Codex.
 | `umodel-rca` | [`umodel-rca/SKILL.md`](umodel-rca/SKILL.md) | Model-guided **autonomous root-cause analysis** over the object graph: fetch the right telemetry, traverse cross-domain relationships, reason to a root cause. Builds on `umodel-query`. |
 | `umodel-skill-runner` | [`umodel-skill-runner/SKILL.md`](umodel-skill-runner/SKILL.md) | Run an entity-linked RunbookSet Skill when `list_skills` is available, with optional policy-controlled `list_knowledge` context and runtime-enforced Tool boundaries. Builds on `umodel-query`. |
 
+## Draft skills
+
+- [`non-problem-analysis`](non-problem-analysis/SKILL.md) — host-started UE/base-station analysis with log association and hypothesis checks; no ticket or graph writes required. The main Skill and deterministic helpers are implemented; real integrations await the single [binding file](non-problem-analysis/references/access-bindings.json). See the [workspace package](../examples/non-problem-analysis/README.md). Not included in the published plugin.
+
+- [`test-knowledge-orchestrator`](test-knowledge-orchestrator/SKILL.md) — plan test-knowledge queries, execute directly or delegate bounded retrieval tasks, and check evidence across MCP/Skill bindings and repository files; includes binding, repository, and delegation guidance.
+
+This Skill is maintained in this repository and is not included in the published plugin. For a separate OpenCode installation, use the [review and trial guide](../docs/en/guides/test-knowledge-orchestrator-review.md). External retrieval remains unverified. See the [design](../docs/en/architecture/test-knowledge-orchestrator.md) and [workspace package](../examples/knowledge-map/README.md).
+
 ## Prerequisites
 
 A running UModel server the agent can reach. The quickest path uses the bundled

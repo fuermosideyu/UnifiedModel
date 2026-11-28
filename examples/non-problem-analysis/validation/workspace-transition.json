@@ -1,0 +1,47 @@
+{
+  "completed_on": "2026-11-27",
+  "target": {
+    "id": "non-problem-analysis",
+    "name": "非问题分析",
+    "description": "UE通信测试非问题分析对象图；在既有模型上补充分析记录、日志来源、证据和方法绑定，包含显式标记的模拟数据用于查询验证；真实日志与分析 Skill 尚未接入。",
+    "labels": {
+      "contains_synthetic_data": "true",
+      "language": "zh-CN",
+      "purpose": "non-problem-analysis",
+      "sample_fixture": "non-problem-analysis-v1"
+    },
+    "config": {
+      "domain_display_names": {
+        "non_problem": "问题分析"
+      }
+    },
+    "paths": {
+      "root": "data/instances/non-problem-analysis",
+      "tmp": "data/instances/non-problem-analysis/tmp"
+    },
+    "status": "active",
+    "resource_version": 3,
+    "created_at": "2026-11-27T01:24:28.8552576Z",
+    "updated_at": "2026-11-27T08:20:45.5530535Z"
+  },
+  "previous_workspace": {
+    "id": "non-problem-analysis-validation",
+    "status": "deleted",
+    "operation": "workspace metadata soft-delete",
+    "data_purged": false
+  },
+  "active_workspaces": [
+    {
+      "id": "demo",
+      "name": "Demo"
+    },
+    {
+      "id": "knowledge-map",
+      "name": "知识地图"
+    },
+    {
+      "id": "non-problem-analysis",
+      "name": "非问题分析"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+---
+type: data-mapping
+id: "{{CONTENT_ID}}"
+title: "{{TITLE}}"
+applicable_module: "{{TARGET_MODULE_NAME}}"
+evidence_refs: []
+related_refs: [] # 对应类型 .rule 中定义的页面对象关系，目标使用页面 id
+---
+# {{TITLE}}
+
+## 范围与来源
+目标模块路径：{{TARGET_MODULE_PATH}}。
+分析用途和对应分析规则：{{ANALYSIS_PURPOSE_AND_REFERENCES}}。
+解码、转换、写入和读取所属模块及版本：{{IMPLEMENTATION_OWNERS_AND_VERSIONS}}。
+
+## 日志到存储映射
+| 原始消息/协议字段 | 解码字段/路径 | 转换、单位及缺省处理 | 实际表/视图及列/嵌套路径 | 消息/日志字段语义 | 证据与确认状态 |
+|---|---|---|---|---|---|
+| {{PROTOCOL_MESSAGE_OR_FIELD}} | {{DECODED_FIELD_OR_PATH}} | {{TRANSFORMATION}} | {{PHYSICAL_RELATION_AND_FIELD}} | {{LOG_SEMANTIC_DESCRIPTION}} | {{EVIDENCE_AND_STATUS}} |
+
+数据源/schema、ORM 属性或别名、动态表/分区及已知绑定：{{PHYSICAL_CONTEXT_AND_BINDINGS}}。
+记录粒度、消息到记录的基数、派生/聚合/更新/丢弃：{{RECORD_GRAIN_AND_LIFECYCLE}}。
+时间含义、无效值、信息损失和不可逆关系：{{VALUE_SEMANTICS_AND_LIMITS}}。
+
+## 查询及分析口径
+SQL/ORM 表达式或精确引用、参数及证据性质：{{QUERY_AND_PARAMETER_EVIDENCE}}。
+筛选、关联及其基数、排序/取值、窗口、去重和聚合：{{QUERY_SEMANTICS}}。
+查询结果的语义粒度、样本范围和对分析结论的影响：{{ANALYSIS_DATASET_EFFECTS}}。
+实际语义与代码所声明含义的差异（无则说明）：{{SEMANTIC_DIFFERENCES_OR_NONE}}。
+
+## 依据与验证
+映射和查询的依据及其支持范围：{{BASIS_AND_SUPPORTED_SCOPE}}。
+静态核对、运行验证和领域确认分别为：{{VERIFICATION_SUMMARY}}。
+未解析映射、动态条件或冲突及影响：{{UNKNOWNS_AND_IMPACT}}。
+关联知识页面（由反向关系查询到的分析规则与模块实现）：{{RELATED_OBJECT_LINKS}}。

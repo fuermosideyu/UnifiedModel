@@ -17,6 +17,14 @@
 | `umodel-rca` | [`umodel-rca/SKILL.md`](umodel-rca/SKILL.md) | 在对象图上做模型引导的**自主根因分析**：取对的遥测、跨域遍历关系、推理到根因。构建于 `umodel-query` 之上。 |
 | `umodel-skill-runner` | [`umodel-skill-runner/SKILL.md`](umodel-skill-runner/SKILL.md) | 当 EntitySet 提供 `list_skills` 时执行关联的 RunbookSet Skill，可按策略加载 `list_knowledge` 上下文，并由 Runtime 执行工具边界。构建于 `umodel-query` 之上。 |
 
+## 技能草案
+
+- [`non-problem-analysis`](non-problem-analysis/SKILL.md) — 从宿主启动 UE／基站日志关联与候选原因检验，无需录入问题单或写入图谱。主 Skill 与确定性辅助脚本已实现，真实接入等待填写唯一的[绑定文件](non-problem-analysis/references/access-bindings.json)。见[工作区登记包](../examples/non-problem-analysis/README.zh-CN.md)，未加入发布插件。
+
+- [`test-knowledge-orchestrator`](test-knowledge-orchestrator/SKILL.md) — 规划测试知识查询，按资源绑定直接执行或委派有明确边界的检索子任务并核验证据；附绑定解析器、仓库访问及查询委派参考。
+
+该 Skill 在当前仓库维护，未加入发布插件；OpenCode 可单独安装，详见[检视与试用指南](../docs/zh/guides/test-knowledge-orchestrator-review.md)。外部检索尚未验证。设计背景见[执行边界](../docs/zh/architecture/test-knowledge-orchestrator.md)及[工作区登记包](../examples/knowledge-map/README.zh-CN.md)。
+
 ## 前置要求
 
 一个 Agent 可访问的 UModel 服务。最快路径是用内置 demo workspace：

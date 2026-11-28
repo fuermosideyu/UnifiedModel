@@ -43,12 +43,15 @@ English: [UModel Documentation](../en/README.md)
 - [多域 Quickstart 示例包](../../examples/quickstart-multidomain/README.zh-CN.md) - 一个 workspace 里连接五个 domain；`make quickstart` 默认样例。
 - [故障排查 Demo](../../examples/incident-investigation/README.zh-CN.md) - 场景驱动、AI Agent 辅助的根因分析：跨业务、平台、运行时三个 domain 排查支付网关 SLO 违约，演示 runbook 引导的诊断路径。
 - [服务定位 Demo](../../examples/service-localization/README.zh-CN.md) - AI Agent 辅助的瓶颈定位：沿产品 → 服务 → 数据 → 基础设施四层请求栈逐跳取数定位。
+- [非问题分析模型验证](../../examples/non-problem-analysis/README.zh-CN.md) - 迁移可复用知识与能力模型、验证模拟查询并配置宿主分析 Skill。
 
 ## 架构
 
 - [架构总览](architecture/overview.md) - 系统视图、分层、公共契约和 guardrails。
 - [运行时流程](architecture/runtime-flow.md) - 启动、导入、写入、查询、Agent 和持久化流程。
 - [Query 与 Agent 架构](architecture/query-and-agent.md) - Query Service 与 AgentGateway 边界。
+- [测试知识检索编排设计](architecture/test-knowledge-orchestrator.md) - 共享访问集合、逐资源绑定、内置代码仓访问与按需子 Agent 执行；外部接入待配置。
+- [非问题分析设计](architecture/non-problem-analysis.md) - UE／基站分别查询、四层日志关联、基于证据的候选检验，无需问题单实体。
 - [扩展点](architecture/extension-points.md) - 模型包、Schema、Provider、Query、API、SDK 和 UI 扩展。
 - [Web UI 架构](ui-architecture.md)
 

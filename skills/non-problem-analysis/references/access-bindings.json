@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "umodel": {"url": "http://localhost:8080", "workspace": "non-problem-analysis", "domain": "non_problem"},
+  "ue_log_query": {"kind": "skill", "status": "placeholder", "name": "", "contract_ref": ""},
+  "base_station_log_query": {"kind": "skill", "status": "placeholder", "name": "", "contract_ref": ""},
+  "wiki_search": {"kind": "mcp", "status": "placeholder", "server": "", "tool": "", "contract_ref": ""},
+  "wiki_read": {"kind": "mcp", "status": "placeholder", "server": "", "tool": "", "contract_ref": ""},
+  "analysis_repository": {"kind": "repository", "status": "placeholder", "url": "", "ref": "", "index_path": ""}
+}

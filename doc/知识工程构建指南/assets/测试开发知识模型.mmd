@@ -1,0 +1,28 @@
+%%{init: {"theme":"base","htmlLabels":false,"fontFamily":"Microsoft YaHei, sans-serif","themeVariables":{"fontSize":"18px","primaryTextColor":"#26384a","lineColor":"#75879a","edgeLabelBackground":"#ffffff"},"flowchart":{"nodeSpacing":34,"rankSpacing":65,"curve":"linear","padding":16}}}%%
+flowchart LR
+accTitle: 测试开发知识模型
+accDescr: 用例脚本实现用例并调用 AW；调用规则和调试案例关联脚本及 AW，AW 关联消息及 AT、NV、MML 定义。
+    Rules["AW 调用规则库"]
+    Debug["调试案例库"]
+    Script["用例脚本"]
+    AW["AW"]
+    Case["用例"]
+    Feature["特性"]
+    Docs["方案与开发文档库"]
+    Config["AT／NV／MML"]
+    Message["消息"]
+    Script -->|实现| Case
+    Script -->|静态调用| AW
+    Case -->|验证| Feature
+    Feature -->|方案依据| Docs
+    Rules -->|约束编排| Script
+    Rules -->|约束调用| AW
+    Debug -->|适用于| AW
+    AW -->|引用配置／命令| Config
+    AW -->|收发或解析| Message
+    classDef object fill:#eaf2ff,stroke:#6e91be,color:#26384a,stroke-width:1.5px
+    classDef knowledge fill:#edf8f5,stroke:#76a89e,color:#26384a,stroke-width:1.5px
+    classDef source fill:#fff8eb,stroke:#b79b64,color:#26384a,stroke-width:1.5px
+    class Script,AW,Case,Feature,Config,Message object
+    class Rules,Debug knowledge
+    class Docs source

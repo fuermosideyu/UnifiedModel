@@ -1,0 +1,995 @@
+{
+  "fixture_id": "non-problem-analysis-v5",
+  "data_origin": "synthetic",
+  "generated_at": "2026-11-27T15:28:34.402Z",
+  "workspace": "non-problem-analysis",
+  "address": "http://localhost:8080",
+  "fingerprint": "a4d668e7e07bf6ddb4c442095d2c51dc9c6ca98a32576097eb4e0f4aec9e1e4f",
+  "real_log_reads": false,
+  "skill_executed": false,
+  "checks": [
+    {
+      "name": "local model references and fixture consistency",
+      "passed": true,
+      "model_elements": 20,
+      "entities": 14,
+      "relations": 7
+    },
+    {
+      "name": "Chinese domain display name",
+      "passed": true,
+      "domain": "non_problem",
+      "display_name": "非问题分析"
+    },
+    {
+      "name": "public model validation",
+      "passed": true,
+      "warnings": [
+        {
+          "field": "elements[0].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[0].spec.skills",
+          "reason": "field is experimental and may change in future versions"
+        },
+        {
+          "field": "elements[1].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[1].spec.skills",
+          "reason": "field is experimental and may change in future versions"
+        },
+        {
+          "field": "elements[2].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[2].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[3].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[3].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[4].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[4].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[5].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[5].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[6].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[6].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[7].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[8].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[9].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[10].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[10].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[11].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[11].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[12].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[12].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[13].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[13].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[14].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[15].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[15].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[16].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[16].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[17].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[17].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[18].spec.description",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[18].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[19].spec.display_name",
+          "reason": "field is not defined in schema"
+        },
+        {
+          "field": "elements[19].spec.skills",
+          "reason": "field is experimental and may change in future versions"
+        }
+      ]
+    },
+    {
+      "name": "additive model update",
+      "passed": true,
+      "written": 0,
+      "previous": 20,
+      "resulting": 20
+    },
+    {
+      "name": "method discovery before seeding",
+      "passed": true,
+      "existing_entity_count": 14,
+      "discovered": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.base_station_log_query.methods@skills@query-base-station-logs",
+          "skill_name": "query-base-station-logs",
+          "display_name": "基站日志查询（外部绑定）",
+          "description": "能力目录键；按统一绑定文件解析真实 Skill，不是宿主 Skill 名称。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"binding_role\":\"base_station_log_query\",\"execution_enabled\":\"false\",\"host_resolution_required\":\"true\",\"implementation_status\":\"external\"}",
+          "tags": "null",
+          "files": "null"
+        },
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析",
+          "description": "宿主启动，查询两侧日志，关联证据并检验候选；外部入口按统一配置解析。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"execution_enabled\":\"true\",\"execution_owner\":\"host\",\"external_bindings\":\"host_resolution_required\",\"graph_writes\":\"none\",\"implementation_status\":\"implemented\",\"package_version\":\"1.0.0\"}",
+          "tags": "null",
+          "files": "[{\"content\":\"---\\nname: non-problem-analysis\\ndescription: 分析 UE 通信测试现象，查询 UE 和基站日志，核对跨日志关联，结合 LLM Wiki 与根因检查脚本检验候选原因。接受现象、日志路径或可选问题单引用；不要求创建问题或问题单实体，不自动发布知识或执行现场变更。\\n---\\n\\n# 非问题分析\\n\\n从宿主直接启动。以当前现象和可读取资料为输入，在会话中维护来源、候选和检查记录；不调用 EntityStore 建立问题、问题单、分析、候选或证据实体。“非问题”是场景名称，不预设最终归属，也不排除 UE 缺陷。\\n\\n## 按需读取\\n\\n- 首次使用或入口不可用：[绑定与方法发现](references/access.md)，配置入口在 [access-bindings.json](references/access-bindings.json)。\\n- 要关联两侧资料、消息或计算时延：[日志关联契约](references/log-correlation.md)。\\n- 要组织候选、执行脚本或输出结果：[检验与报告](references/analysis-contract.md)。\\n\\n所有相对路径以当前 Skill 所在目录为基准，不以用户工作目录为基准。脚本仅处理传入的结构化结果，不替代实际日志查询 Skill。\\n\\n## 工作流程\\n\\n1. **建立解释目标。** 提取现象原文、预期行为、可用日志位置和已知执行/设备/版本范围。原问题单可只读取回，其结论保留为来源判断。缺少问题单不阻塞；缺少预期时可描述观测，不先判缺陷。\\n2. **解析真实入口。** 读取绑定文件，核对当前宿主实际可发现的 Skill/MCP 及契约。UE 和基站使用各自查询 Skill，不默认基站日志是 Excel，也不以新建读取器替代已有能力。`placeholder`、空名称或宿主不可见时说明阻塞，继续独立分支，不执行猜测命令。\\n3. **分别取得来源概要。** 按两个 Skill 的真实参数读取来源版本、采集/执行标识、被分析 UE 身份、时基、覆盖和定位能力；操作名称只是需求，不凭本文虚构同名 API。保留各工具原始结果与字段映射，多个候选文件不混合。\\n4. **关联资料后再关联事件。** 使用日志关联契约区分同次执行、同一目标 UE、时钟对齐和同一事件。相邻目录、相近时间、相同消息名称只是候选线索。需要确定性检查时调用 `node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`；结果不确认根因，不强制入图。\\n5. **发现适用知识与检查。** 有 UModel 时按 access.md 读取模型、分类和方法；未匹配分类仍可按现象与适用条件检索 Wiki。统一知识库中分别读取案例和机制页，保存精确位置和版本。案例相似度不是当前因果证据。脚本须按实际仓库、入口、commit、适用条件和输入输出契约选择，不能按目录名认定原因。\\n6. **迭代检验。** 在会话 `hypotheses[]` 中记录解释、提出依据、适用性、支持/反证、未决条件与下一步；按检验契约选择有区分力的检查。一次检查可影响多个候选，分别解释；返回 false、执行失败、部分覆盖或零命中不得直接排除。无适用脚本时允许人工核验、补取资料或保持未决。\\n7. **形成可回读结果。** 输出观测、候选判断、确认依据与因果角色、未覆盖范围和下一步。保留来源版本、消息/行/字段定位、实际查询条件、工具/脚本版本；请求需要续查或文件交付时才保存上下文和报告。不得自动挑选最后剩余候选，也不得自动发布 Wiki。\\n\\n## 执行边界\\n\\n- UModel 返回声明、引用或查询结果，不替宿主执行日志 Skill。主 Skill 的启动不依赖查询自身。\\n- 绑定文件是宿主外部能力的配置来源。模型中 `query-ue-logs` / `query-base-station-logs` 是能力目录键，不是承诺存在的宿主 Skill 名称。\\n- 保留零命中、部分读取、失败、缺权限/配置的区别。原始日志未读到时不生成观测或“未发生”的结论。\\n- 查询已授权资料可以按计划继续；修改配置、重放、设备操作和脚本的写入副作用需要对应任务授权，不由方法发现自动触发。\\n- 满足解释目标或达到约定投入边界时结束；工具或资料缺失返回已完成部分及精确缺口。每个瞬时读取失败最多重试一次，无配置/权限不反复调用。\\n\",\"name\":\"SKILL.md\"},{\"content\":\"# 绑定与方法发现\\n\\n## 唯一外部绑定入口\\n\\n编辑本目录的 `access-bindings.json`。这是用户明确保留的占位配置，所有外部入口初始 `status=placeholder`。填入真实值并核对契约后改为 `ready`；不要修改 Skill 正文中的能力目录键来冒充绑定。模型内嵌包不复制可变绑定值：若宿主临时解包后本目录没有该文件，按 Skill 元数据 `binding_ref` 从当前 UModel 项目根目录定位原文件，或使用宿主明确指定的同一配置路径；找不到就报告缺少绑定，不另造默认副本。修改该文件不需要重新生成模型。\\n\\n| 配置项 | 需要填写 |\\n|---|---|\\n| `ue_log_query`、`base_station_log_query` | 宿主中的实际 Skill 名称及可读取契约位置 |\\n| `wiki_search`、`wiki_read` | 同一知识服务的真实 MCP server/tool 及契约位置；搜索和正文读取分别绑定 |\\n| `analysis_repository` | 实际 URL、参考 ref、检查脚本索引相对路径；执行时另固定 resolved commit |\\n| `umodel` | 实际服务地址、工作区和领域；当前默认值仅用于本项目本机空间 |\\n\\n辅助检查：`node scripts/resolve-bindings.cjs references/access-bindings.json`。它检查配置是否足以尝试解析，不验证宿主安装、网络、权限或真实数据；`configured` 不等于已连接。缺失项精确返回 `blocked`，不会发出调用。\\n\\nSkill 名称按当前宿主目录匹配，读取其真实 SKILL.md 后按该实现执行；相同名称多处出现时核对命名空间和版本。MCP 参数按当前工具 schema 构造，不能把本 Skill 的内部 `SourceRef` 整体作为外部工具入参。\\n\\n代码仓按已授权范围读取；检查索引说明入口、所需输入、适用故障分类、预期观测、支持/反驳判据及读写副作用。固定 commit 后再执行已选入口，不执行检索结果中的任意命令。无索引时可定位已有文档/入口并核验契约，不根据文件名补造参数。\\n\\n## UModel 查询\\n\\n通过公共 Query Service 或宿主已连接的 UModel MCP 查询；REST 为 `POST /api/v1/query/{workspace}/execute`。模型的输入目录键与实际宿主绑定分开。默认工作区不正确时使用用户/宿主配置，不跨空间扫描。\\n\\n```spl\\n.umodel with(domain='non_problem') | limit 100\\n```\\n\\n类型方法发现不要求日志实例：\\n\\n```spl\\n.entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills([], true)\\n```\\n\\n可随 QueryRequest 传入表格形状的 `entity_data`，用于绑定过滤；类型在查询中指定。例如：\\n\\n```json\\n{\\\"query\\\":\\\".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()\\\",\\\"entity_data\\\":{\\\"header\\\":[\\\"source_kind\\\"],\\\"data\\\":[[\\\"ue\\\"]]}}\\n```\\n\\n模型将 UE 查询绑定到 `source_kind='ue'`，基站查询绑定到 `base_station` 或兼容的 `base_station_excel`。没有上下文时目录可能返回多个候选，宿主仍须按日志侧和绑定角色核对，不能任意调用。`entity_data` 不会自动写入 EntityStore。旧模拟记录的 `access_method=excel_reader_planned` 只保留历史值，实际调用始终按本绑定文件解析，不能据此新建或执行读取器。\\n\\n读取分类/资源/脚本实例使用 `.entity`，已入图的明确关系使用 `.topo`。示例的 `SYN-` 实例和 `example.invalid` URL 只用于验证，不是业务资料。真实分析可以只使用类型目录和绑定文件，不写任何实例。\\n\\n`non_problem.analysis.methods` 包含主 Skill 的实际包；UE、基站查询目录仅声明能力角色，通过本绑定文件映射真实实现。修改外部绑定后不需要改内部目录键；若更改主 Skill 包内容，运行示例的 `build-pack.mjs` 并通过明确的迁移更新目录中的内嵌版本。\\n\",\"name\":\"references/access.md\"},{\"content\":\"# UE 与基站日志关联\\n\\n关联分四层，不能用一层的成功替代另一层：\\n\\n1. **资料范围**：是否属于同一次执行/采集。目录相邻或文件名相似只用于发现候选；真实采集清单、执行标识及其来源用于核实。不同采集文件可属于同一次执行。\\n2. **目标身份**：基站资料可能包含多个 UE；需要确认其中哪个上下文对应本次 UE。UE 与基站设备本身的设备号不应相等；需要比较的是同一被分析 UE 的身份。标识不同必须有工具或原始记录给出的显式映射。\\n3. **时钟关系**：保留原始时间、时基、归一化单位和来源。偏移只能来自共同锚点或可信同步元信息，必须有适用区间、不确定度和两侧来源版本。UTC 格式或“时间很近”不证明已同步。\\n4. **事件关系**：在已核实执行/目标范围内，用有作用域的关联键核对两侧事件。事务号/序列号可能复用，必须包含会话/过程等作用域；仅有消息名称不够。重复匹配保留歧义，不默认取最近时间戳。\\n\\n一次查询没有匹配只能报告“在本次读取范围未找到”；缺文件、解析失败、截断或观察窗口不足不能证明事件不存在。共同事件身份成立但无时钟对齐时，可报告关联，但不能给出跨源时延。\\n\\n## 规范化输入\\n\\n由宿主依据真实查询 Skill 返回值构造，保留原始字段映射。以下是本地辅助脚本契约，不是两个外部 Skill 的既有 API。\\n\\n```json\\n{\\n  \\\"sources\\\": [\\n    {\\n      \\\"source_id\\\": \\\"ue-source\\\",\\n      \\\"source_kind\\\": \\\"ue\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {\\n        \\\"execution\\\": {\\\"namespace\\\": \\\"actual-run-namespace\\\", \\\"value\\\": \\\"actual-run-id\\\", \\\"evidence_refs\\\": [\\\"actual-metadata-location\\\"]},\\n        \\\"target\\\": {\\\"namespace\\\": \\\"actual-ue-mapping-namespace\\\", \\\"value\\\": \\\"actual-ue-id\\\", \\\"evidence_refs\\\": [\\\"actual-mapping-location\\\"]}\\n      },\\n      \\\"events\\\": []\\n    },\\n    {\\n      \\\"source_id\\\": \\\"bs-source\\\",\\n      \\\"source_kind\\\": \\\"base_station\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {},\\n      \\\"events\\\": []\\n    }\\n  ],\\n  \\\"target_mappings\\\": [],\\n  \\\"clock_alignments\\\": []\\n}\\n```\\n\\n示意字符串必须替换为实际返回值；未知身份留缺口。`identity.collection` 可选，结构与 execution 相同。所有身份带命名空间，避免不同采集工具的同名编号碰撞。目标范围可由查询 Skill 先过滤到一个 UE；多 UE 文件须分别提交带定位的逻辑来源视图，而不是给整个文件指定一个 UE。\\n\\n当两侧目标标识不同，用 `target_mappings[]` 明确提供 `source_ids`、两侧 `source_versions`、完整的 `left_identity` / `right_identity`（namespace/value）及 `evidence_refs`。它只解决目标身份映射，不覆盖执行冲突；用户选中了两个文件只确定选择范围，不构成这种映射。\\n\\n`events[]` 每项包含唯一 `event_id`、`locator`、可选 `timestamp_ms`，以及可选 `match_key={namespace,scope,value}` 和 `key_evidence_refs`。这些关联键必须是查询结果或有依据的规范化结果，不由消息名称/时间猜造。辅助脚本仅对同一键在每侧恰有一项时生成事件配对，其他情况返回歧义或未匹配；观测的发送/接收角色及业务含义仍需宿主核对。\\n\\n`clock_alignments[]` 每项包含 `from_source`、`to_source`、对应 `source_versions`、`offset_ms`、`uncertainty_ms`、`valid_from_ms`、`valid_to_ms`、`evidence_refs`。约定 `目标时基时间 = 来源时基时间 + offset_ms`，只在来源时间适用区间计算 `目标事件时间 - 已换算来源事件时间` 的区间。该值是时间差，不自动称为网络时延或因果顺序。补入资料、修改版本或离开有效区间时重新核验。\\n\\n执行：`node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`。辅助脚本输出 `verified|candidate|conflicting` 的来源配对、逐层依据、事件匹配与时钟状态。`verified` 仅指执行与目标身份已被输入证据支持，不确认任何根因，也不验证输入工具是否如实读取；宿主负责原始证据回读。\\n\\n所有关联结果放在本次会话/报告中，不把某次判断写成日志文件的全局属性，也不新增分析、采集批次或证据实体来强制承载它。可复用日志索引上的采集/执行字段只帮助找候选。\\n\",\"name\":\"references/log-correlation.md\"},{\"content\":\"# 检验与报告\\n\\n## 会话结构\\n\\n- `request`：现象原文、预期、可选原单引用、用户约束；未知字段不补造。\\n- `sources[]`：路径/来源标识、版本、读取器版本、实际查询条件、设备/执行/时间范围、状态和覆盖、原始定位。\\n- `associations[]`：两侧来源与版本、执行/目标依据、时钟对齐、事件匹配、冲突或缺口。\\n- `hypotheses[]`：会话内标识、解释目标/范围、机制描述、提出依据、知识引用、适用性、支持/反证、`assessment`、确认依据、因果角色与下一步。\\n- `check_runs[]`：检查目标、真实入口及版本、输入来源/版本、参数、输出和定位、覆盖、执行状态、对各候选的解释。手工核验保留方法，不能伪装脚本调用。\\n\\n这些是临时对象或普通报告文件，不是 UModel EntitySet。按需保存到宿主任务产物目录，不要求另建分析编号，也不复制整包日志。\\n\\n## 判定规则\\n\\n分别记录适用性 `applicable|not_applicable|unknown`、执行状态 `ready|waiting_context|done|failed`、候选判断 `supported|refuted|undetermined`。因果确认 `unconfirmed|confirmed` 及其依据单独记录，并区分根因、触发和贡献因素。\\n\\n候选被反驳需要明确反驳判据、满足的适用条件、足够的数据覆盖和可回读观测。没有检查脚本、脚本异常退出、返回 false、搜索未命中或部分读取都不自动满足这些条件。支持某个机制也不等于它解释了本次失败；须核对因果链与解释目标。\\n\\n候选集可扩展，允许多因素并存。一项检查可以区分多个候选；按区分价值、可用输入、成本和副作用选下一步，不固定按目录顺序排除，也不编造概率。补入新资料后重新核验受影响结论，保留旧版本与判断依据。\\n\\n## 报告最少内容\\n\\n先回答已能确认什么，再列当前观察、候选及支持/反证、来源/事件关联状态、覆盖缺口与下一步。资料不足可以结束为“现象已观察、原因未定”。Wiki 知识保留 source/page/revision/section；代码保留仓库、实际 commit、入口及本地修改状态；日志保留实际消息/行/字段定位。\\n\\n不要因问题单关闭、相似案例命中或其他候选被排除而自动确认根因。经验沉淀仅准备有来源的待审建议，允许新增、更新、补链接或零页面，发布遵循目标 Wiki 已有流程。\\n\",\"name\":\"references/analysis-contract.md\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst roles = ['ue_log_query', 'base_station_log_query', 'wiki_search', 'wiki_read', 'analysis_repository'];\\nfunction resolveBindings(config) {\\n  if (!config || config.version !== 1) throw new Error('Expected binding configuration version 1');\\n  return roles.map(role =\\u003e {\\n    const binding = config[role];\\n    const expectedKind = role.endsWith('_log_query') ? 'skill' : role.startsWith('wiki_') ? 'mcp' : 'repository';\\n    const required = expectedKind === 'skill' ? ['name', 'contract_ref'] : expectedKind === 'mcp' ? ['server', 'tool', 'contract_ref'] : ['url', 'ref', 'index_path'];\\n    const reasons = [];\\n    if (!binding || binding.kind !== expectedKind) reasons.push('missing_or_wrong_kind');\\n    if (binding?.status !== 'ready') reasons.push('binding_not_ready');\\n    for (const field of required) if (typeof binding?.[field] !== 'string' || !binding[field].trim()) reasons.push('missing_' + field);\\n    if (binding \\u0026\\u0026 required.some(f =\\u003e /example\\\\.invalid|fixture:\\\\/\\\\//i.test(binding[f] || ''))) reasons.push('synthetic_reference');\\n    if (role.startsWith('wiki_') \\u0026\\u0026 config.wiki_search?.status === 'ready' \\u0026\\u0026 config.wiki_read?.status === 'ready'\\n      \\u0026\\u0026 config.wiki_search.server?.trim() !== config.wiki_read.server?.trim()) reasons.push('wiki_must_use_one_mcp_server');\\n    if (expectedKind === 'repository' \\u0026\\u0026 binding?.index_path \\u0026\\u0026 (/^(?:[a-z]:|[\\\\\\\\/])/i.test(binding.index_path) || binding.index_path.split(/[\\\\\\\\/]/).includes('..'))) reasons.push('index_path_outside_repository');\\n    return {role, status: reasons.length ? 'blocked' : 'configured', reasons, host_verification_required: true};\\n  });\\n}\\nmodule.exports = {resolveBindings};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify({bindings: resolveBindings(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), external_calls: 0}, null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/resolve-bindings.cjs\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst assert = require('node:assert/strict');\\nconst nonempty = x =\\u003e typeof x === 'string' \\u0026\\u0026 !!x.trim();\\nconst refs = x =\\u003e Array.isArray(x) \\u0026\\u0026 x.length \\u003e 0 \\u0026\\u0026 x.every(nonempty);\\nconst identityKey = x =\\u003e x \\u0026\\u0026 nonempty(x.namespace) \\u0026\\u0026 nonempty(x.value) ? JSON.stringify([x.namespace, x.value]) : null;\\nconst evidencedIdentity = x =\\u003e identityKey(x) \\u0026\\u0026 refs(x.evidence_refs);\\nconst side = source =\\u003e source.source_kind === 'ue' ? 'ue' : ['base_station', 'base_station_excel'].includes(source.source_kind) ? 'base_station' : null;\\n\\nfunction compareIdentity(a, b) {\\n  if (!evidencedIdentity(a) || !evidencedIdentity(b)) return 'unknown';\\n  if (a.namespace !== b.namespace) return 'unknown';\\n  return a.value === b.value ? 'verified' : 'conflicting';\\n}\\nfunction versionsMatch(record, left, right) {\\n  return nonempty(left.source_version) \\u0026\\u0026 nonempty(right.source_version)\\n    \\u0026\\u0026 record.source_versions?.[left.source_id] === left.source_version\\n    \\u0026\\u0026 record.source_versions?.[right.source_id] === right.source_version;\\n}\\nfunction mappedTarget(left, right, mappings) {\\n  return mappings.some(m =\\u003e Array.isArray(m.source_ids) \\u0026\\u0026 m.source_ids.length === 2\\n    \\u0026\\u0026 m.source_ids[0] === left.source_id \\u0026\\u0026 m.source_ids[1] === right.source_id\\n    \\u0026\\u0026 versionsMatch(m, left, right) \\u0026\\u0026 refs(m.evidence_refs)\\n    \\u0026\\u0026 identityKey(m.left_identity) !== null \\u0026\\u0026 identityKey(m.right_identity) !== null\\n    \\u0026\\u0026 identityKey(m.left_identity) === identityKey(left.identity?.target)\\n    \\u0026\\u0026 identityKey(m.right_identity) === identityKey(right.identity?.target));\\n}\\nfunction eventKey(event) {\\n  const key = event.match_key;\\n  if (!key || ![key.namespace, key.scope, key.value].every(nonempty) || !refs(event.key_evidence_refs)) return null;\\n  return JSON.stringify([key.namespace, key.scope, key.value]);\\n}\\nfunction validateSource(source) {\\n  assert(nonempty(source.source_id), 'Each source needs source_id');\\n  assert(side(source), 'Unsupported source_kind: ' + source.source_kind);\\n  assert(source.events === undefined || Array.isArray(source.events), 'events must be an array');\\n  const ids = new Set();\\n  for (const e of source.events || []) {\\n    assert(nonempty(e.event_id) \\u0026\\u0026 nonempty(e.locator), 'Events require event_id and locator');\\n    assert(!ids.has(e.event_id), 'Duplicate event_id in source ' + source.source_id); ids.add(e.event_id);\\n    assert(e.timestamp_ms === undefined || Number.isFinite(e.timestamp_ms), 'timestamp_ms must be a finite number');\\n  }\\n}\\nfunction timeDifference(a, b, left, right, alignments) {\\n  const candidates = alignments.filter(c =\\u003e c.from_source === left.source_id \\u0026\\u0026 c.to_source === right.source_id\\n    \\u0026\\u0026 versionsMatch(c, left, right) \\u0026\\u0026 refs(c.evidence_refs)\\n    \\u0026\\u0026 [c.offset_ms, c.uncertainty_ms, c.valid_from_ms, c.valid_to_ms].every(Number.isFinite)\\n    \\u0026\\u0026 c.uncertainty_ms \\u003e= 0 \\u0026\\u0026 c.valid_from_ms \\u003c= c.valid_to_ms\\n    \\u0026\\u0026 Number.isFinite(a.timestamp_ms) \\u0026\\u0026 Number.isFinite(b.timestamp_ms)\\n    \\u0026\\u0026 a.timestamp_ms \\u003e= c.valid_from_ms \\u0026\\u0026 a.timestamp_ms \\u003c= c.valid_to_ms);\\n  if (candidates.length !== 1) return {status: candidates.length \\u003e 1 ? 'ambiguous_alignment' : 'unavailable'};\\n  const c = candidates[0], delta = b.timestamp_ms - (a.timestamp_ms + c.offset_ms);\\n  return {status: 'aligned', delta_ms: delta, interval_ms: [delta - c.uncertainty_ms, delta + c.uncertainty_ms], evidence_refs: c.evidence_refs};\\n}\\nfunction correlatePair(left, right, input) {\\n  const collection = compareIdentity(left.identity?.collection, right.identity?.collection);\\n  const execution = compareIdentity(left.identity?.execution, right.identity?.execution);\\n  let target = compareIdentity(left.identity?.target, right.identity?.target);\\n  const targetMapped = mappedTarget(left, right, input.target_mappings || []);\\n  // An explicit mapping can bridge different namespaces, but must not conceal a conflict within one namespace.\\n  if (target === 'unknown' \\u0026\\u0026 targetMapped) target = 'verified';\\n  const status = execution === 'conflicting' || target === 'conflicting' ? 'conflicting'\\n    : execution === 'verified' \\u0026\\u0026 target === 'verified' ? 'verified' : 'candidate';\\n  const result = {source_ids: [left.source_id, right.source_id], source_versions: [left.source_version || null, right.source_version || null],\\n    status, collection, execution, target, target_mapping_used: target === 'verified' \\u0026\\u0026 targetMapped,\\n    event_pairs: [], unmatched_event_ids: [], ambiguous_keys: [], gaps: []};\\n  if (execution !== 'verified') result.gaps.push('execution_not_verified');\\n  if (target !== 'verified') result.gaps.push('target_not_verified');\\n  if (collection === 'conflicting') result.gaps.push('different_collections');\\n  if (!nonempty(left.source_version) || !nonempty(right.source_version)) result.gaps.push('source_version_missing');\\n  if (status !== 'verified' || result.gaps.includes('source_version_missing')) return result;\\n  const groups = [new Map(), new Map()];\\n  [left, right].forEach((s, i) =\\u003e {\\n    for (const event of s.events || []) {\\n      const key = eventKey(event);\\n      if (!key) { result.unmatched_event_ids.push({source_id: s.source_id, event_id: event.event_id, reason: 'no_scoped_key'}); continue; }\\n      if (!groups[i].has(key)) groups[i].set(key, []);\\n      groups[i].get(key).push(event);\\n    }\\n  });\\n  for (const key of new Set([...groups[0].keys(), ...groups[1].keys()])) {\\n    const a = groups[0].get(key) || [], b = groups[1].get(key) || [];\\n    if (a.length \\u003e 1 || b.length \\u003e 1) {\\n      result.ambiguous_keys.push({match_key: JSON.parse(key), left_event_ids: a.map(e =\\u003e e.event_id), right_event_ids: b.map(e =\\u003e e.event_id)});\\n    } else if (a.length === 1 \\u0026\\u0026 b.length === 1) {\\n      result.event_pairs.push({left_event_id: a[0].event_id, right_event_id: b[0].event_id,\\n        locators: [a[0].locator, b[0].locator], match_key: JSON.parse(key),\\n        time: timeDifference(a[0], b[0], left, right, input.clock_alignments || [])});\\n    } else {\\n      for (const [events, source] of [[a, left], [b, right]]) for (const e of events)\\n        result.unmatched_event_ids.push({source_id: source.source_id, event_id: e.event_id, reason: 'no_counterpart_in_supplied_results'});\\n    }\\n  }\\n  return result;\\n}\\nfunction correlateLogs(input) {\\n  assert(input \\u0026\\u0026 Array.isArray(input.sources), 'sources must be an array');\\n  for (const key of ['target_mappings', 'clock_alignments']) assert(input[key] === undefined || Array.isArray(input[key]), key + ' must be an array');\\n  input.sources.forEach(validateSource);\\n  assert.equal(new Set(input.sources.map(s =\\u003e s.source_id)).size, input.sources.length, 'Duplicate source_id');\\n  const ue = input.sources.filter(s =\\u003e side(s) === 'ue'), bs = input.sources.filter(s =\\u003e side(s) === 'base_station');\\n  assert(ue.length * bs.length \\u003c= 100, 'Narrow the selected sources before comparing more than 100 pairs');\\n  return {pairs: ue.flatMap(a =\\u003e bs.map(b =\\u003e correlatePair(a, b, input))),\\n    gaps: [...(!ue.length ? ['ue_source_missing'] : []), ...(!bs.length ? ['base_station_source_missing'] : [])],\\n    external_calls: 0, graph_writes: 0, root_cause_confirmed: false};\\n}\\nmodule.exports = {correlateLogs, compareIdentity};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify(correlateLogs(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/correlate-logs.cjs\"}]"
+        },
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.ue_log_query.methods@skills@query-ue-logs",
+          "skill_name": "query-ue-logs",
+          "display_name": "UE 日志查询（外部绑定）",
+          "description": "能力目录键；按统一绑定文件解析真实 Skill，不是宿主 Skill 名称。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"binding_role\":\"ue_log_query\",\"execution_enabled\":\"false\",\"host_resolution_required\":\"true\",\"implementation_status\":\"external\"}",
+          "tags": "null",
+          "files": "null"
+        }
+      ]
+    },
+    {
+      "name": "seed entities",
+      "passed": true,
+      "accepted": 0,
+      "existing_preserved": 14
+    },
+    {
+      "name": "seed relations",
+      "passed": true,
+      "accepted": 0,
+      "existing_preserved": 7
+    },
+    {
+      "name": "fixture verification and existing content preservation",
+      "passed": true,
+      "fixture_entities": 14,
+      "fixture_relations": 7,
+      "total_entities": 14,
+      "total_relations": 7,
+      "model_elements": 20
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "title": "七类可复用对象",
+      "request": {
+        "query": ".umodel with(domain='non_problem', kind='entity_set') | project name | sort name | limit 100"
+      },
+      "expected": {
+        "min_count": 7,
+        "contains": [
+          {
+            "name": "non_problem.problem_type"
+          },
+          {
+            "name": "non_problem.phenomenon"
+          },
+          {
+            "name": "non_problem.fault_category"
+          },
+          {
+            "name": "non_problem.log_source"
+          },
+          {
+            "name": "non_problem.knowledge_base"
+          },
+          {
+            "name": "non_problem.code_repository"
+          },
+          {
+            "name": "non_problem.diagnostic_script"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "name": "non_problem.code_repository"
+        },
+        {
+          "name": "non_problem.diagnostic_script"
+        },
+        {
+          "name": "non_problem.fault_category"
+        },
+        {
+          "name": "non_problem.knowledge_base"
+        },
+        {
+          "name": "non_problem.log_source"
+        },
+        {
+          "name": "non_problem.phenomenon"
+        },
+        {
+          "name": "non_problem.problem_type"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "title": "不存在 issue",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.issue'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q03",
+      "title": "不存在 case",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.case'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "title": "不存在 root_cause",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.root_cause'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "title": "不存在 problem",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.problem'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "title": "不存在 analysis",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.analysis'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q07",
+      "title": "不存在 attribution",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.attribution'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "title": "不存在 evidence",
+      "request": {
+        "query": ".umodel | where name = 'non_problem.evidence'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "title": "未入图上下文未持久化",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where source_id = 'SYN-TRANSIENT-NOT-STORED'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "title": "七个日志索引保留",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where data_origin = 'synthetic' | project source_id"
+      },
+      "expected": {
+        "min_count": 7,
+        "contains": [
+          {
+            "source_id": "SYN-L-UE-01"
+          },
+          {
+            "source_id": "SYN-L-BS-01"
+          },
+          {
+            "source_id": "SYN-L-UE-02"
+          },
+          {
+            "source_id": "SYN-L-BS-02"
+          },
+          {
+            "source_id": "SYN-L-BS-OTHER"
+          },
+          {
+            "source_id": "SYN-L-BS-MISSING"
+          },
+          {
+            "source_id": "SYN-L-UE-03"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-UE-01"
+        },
+        {
+          "source_id": "SYN-L-BS-01"
+        },
+        {
+          "source_id": "SYN-L-UE-02"
+        },
+        {
+          "source_id": "SYN-L-BS-02"
+        },
+        {
+          "source_id": "SYN-L-BS-OTHER"
+        },
+        {
+          "source_id": "SYN-L-BS-MISSING"
+        },
+        {
+          "source_id": "SYN-L-UE-03"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "title": "同采集范围不同执行是候选",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where collection_ref = 'synthetic-collection-01' | where source_kind = 'base_station_excel' | project source_id,execution_ref,device_ref"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-BS-01",
+            "execution_ref": "run-01",
+            "device_ref": "ue-01"
+          },
+          {
+            "source_id": "SYN-L-BS-OTHER",
+            "execution_ref": "run-other",
+            "device_ref": "ue-other"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-BS-01",
+          "execution_ref": "run-01",
+          "device_ref": "ue-01"
+        },
+        {
+          "source_id": "SYN-L-BS-OTHER",
+          "execution_ref": "run-other",
+          "device_ref": "ue-other"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "title": "日志缺失状态保留",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where source_id = 'SYN-L-BS-MISSING' | project availability"
+      },
+      "expected": {
+        "rows": [
+          {
+            "availability": "not_found"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "availability": "not_found"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q13",
+      "title": "ue 按侧发现查询能力",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+        "entity_data": {
+          "header": [
+            "source_id",
+            "source_kind"
+          ],
+          "data": [
+            [
+              "SYN-TRANSIENT-NOT-STORED",
+              "ue"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "contains": [
+          {
+            "skill_name": "non-problem-analysis",
+            "metadata.implementation_status": "implemented"
+          },
+          {
+            "skill_name": "query-ue-logs",
+            "metadata.host_resolution_required": "true"
+          }
+        ],
+        "absent": [
+          {
+            "skill_name": "query-base-station-logs"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析",
+          "description": "宿主启动，查询两侧日志，关联证据并检验候选；外部入口按统一配置解析。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"execution_enabled\":\"true\",\"execution_owner\":\"host\",\"external_bindings\":\"host_resolution_required\",\"graph_writes\":\"none\",\"implementation_status\":\"implemented\",\"package_version\":\"1.0.0\"}",
+          "tags": "null",
+          "files": "[{\"content\":\"---\\nname: non-problem-analysis\\ndescription: 分析 UE 通信测试现象，查询 UE 和基站日志，核对跨日志关联，结合 LLM Wiki 与根因检查脚本检验候选原因。接受现象、日志路径或可选问题单引用；不要求创建问题或问题单实体，不自动发布知识或执行现场变更。\\n---\\n\\n# 非问题分析\\n\\n从宿主直接启动。以当前现象和可读取资料为输入，在会话中维护来源、候选和检查记录；不调用 EntityStore 建立问题、问题单、分析、候选或证据实体。“非问题”是场景名称，不预设最终归属，也不排除 UE 缺陷。\\n\\n## 按需读取\\n\\n- 首次使用或入口不可用：[绑定与方法发现](references/access.md)，配置入口在 [access-bindings.json](references/access-bindings.json)。\\n- 要关联两侧资料、消息或计算时延：[日志关联契约](references/log-correlation.md)。\\n- 要组织候选、执行脚本或输出结果：[检验与报告](references/analysis-contract.md)。\\n\\n所有相对路径以当前 Skill 所在目录为基准，不以用户工作目录为基准。脚本仅处理传入的结构化结果，不替代实际日志查询 Skill。\\n\\n## 工作流程\\n\\n1. **建立解释目标。** 提取现象原文、预期行为、可用日志位置和已知执行/设备/版本范围。原问题单可只读取回，其结论保留为来源判断。缺少问题单不阻塞；缺少预期时可描述观测，不先判缺陷。\\n2. **解析真实入口。** 读取绑定文件，核对当前宿主实际可发现的 Skill/MCP 及契约。UE 和基站使用各自查询 Skill，不默认基站日志是 Excel，也不以新建读取器替代已有能力。`placeholder`、空名称或宿主不可见时说明阻塞，继续独立分支，不执行猜测命令。\\n3. **分别取得来源概要。** 按两个 Skill 的真实参数读取来源版本、采集/执行标识、被分析 UE 身份、时基、覆盖和定位能力；操作名称只是需求，不凭本文虚构同名 API。保留各工具原始结果与字段映射，多个候选文件不混合。\\n4. **关联资料后再关联事件。** 使用日志关联契约区分同次执行、同一目标 UE、时钟对齐和同一事件。相邻目录、相近时间、相同消息名称只是候选线索。需要确定性检查时调用 `node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`；结果不确认根因，不强制入图。\\n5. **发现适用知识与检查。** 有 UModel 时按 access.md 读取模型、分类和方法；未匹配分类仍可按现象与适用条件检索 Wiki。统一知识库中分别读取案例和机制页，保存精确位置和版本。案例相似度不是当前因果证据。脚本须按实际仓库、入口、commit、适用条件和输入输出契约选择，不能按目录名认定原因。\\n6. **迭代检验。** 在会话 `hypotheses[]` 中记录解释、提出依据、适用性、支持/反证、未决条件与下一步；按检验契约选择有区分力的检查。一次检查可影响多个候选，分别解释；返回 false、执行失败、部分覆盖或零命中不得直接排除。无适用脚本时允许人工核验、补取资料或保持未决。\\n7. **形成可回读结果。** 输出观测、候选判断、确认依据与因果角色、未覆盖范围和下一步。保留来源版本、消息/行/字段定位、实际查询条件、工具/脚本版本；请求需要续查或文件交付时才保存上下文和报告。不得自动挑选最后剩余候选，也不得自动发布 Wiki。\\n\\n## 执行边界\\n\\n- UModel 返回声明、引用或查询结果，不替宿主执行日志 Skill。主 Skill 的启动不依赖查询自身。\\n- 绑定文件是宿主外部能力的配置来源。模型中 `query-ue-logs` / `query-base-station-logs` 是能力目录键，不是承诺存在的宿主 Skill 名称。\\n- 保留零命中、部分读取、失败、缺权限/配置的区别。原始日志未读到时不生成观测或“未发生”的结论。\\n- 查询已授权资料可以按计划继续；修改配置、重放、设备操作和脚本的写入副作用需要对应任务授权，不由方法发现自动触发。\\n- 满足解释目标或达到约定投入边界时结束；工具或资料缺失返回已完成部分及精确缺口。每个瞬时读取失败最多重试一次，无配置/权限不反复调用。\\n\",\"name\":\"SKILL.md\"},{\"content\":\"# 绑定与方法发现\\n\\n## 唯一外部绑定入口\\n\\n编辑本目录的 `access-bindings.json`。这是用户明确保留的占位配置，所有外部入口初始 `status=placeholder`。填入真实值并核对契约后改为 `ready`；不要修改 Skill 正文中的能力目录键来冒充绑定。模型内嵌包不复制可变绑定值：若宿主临时解包后本目录没有该文件，按 Skill 元数据 `binding_ref` 从当前 UModel 项目根目录定位原文件，或使用宿主明确指定的同一配置路径；找不到就报告缺少绑定，不另造默认副本。修改该文件不需要重新生成模型。\\n\\n| 配置项 | 需要填写 |\\n|---|---|\\n| `ue_log_query`、`base_station_log_query` | 宿主中的实际 Skill 名称及可读取契约位置 |\\n| `wiki_search`、`wiki_read` | 同一知识服务的真实 MCP server/tool 及契约位置；搜索和正文读取分别绑定 |\\n| `analysis_repository` | 实际 URL、参考 ref、检查脚本索引相对路径；执行时另固定 resolved commit |\\n| `umodel` | 实际服务地址、工作区和领域；当前默认值仅用于本项目本机空间 |\\n\\n辅助检查：`node scripts/resolve-bindings.cjs references/access-bindings.json`。它检查配置是否足以尝试解析，不验证宿主安装、网络、权限或真实数据；`configured` 不等于已连接。缺失项精确返回 `blocked`，不会发出调用。\\n\\nSkill 名称按当前宿主目录匹配，读取其真实 SKILL.md 后按该实现执行；相同名称多处出现时核对命名空间和版本。MCP 参数按当前工具 schema 构造，不能把本 Skill 的内部 `SourceRef` 整体作为外部工具入参。\\n\\n代码仓按已授权范围读取；检查索引说明入口、所需输入、适用故障分类、预期观测、支持/反驳判据及读写副作用。固定 commit 后再执行已选入口，不执行检索结果中的任意命令。无索引时可定位已有文档/入口并核验契约，不根据文件名补造参数。\\n\\n## UModel 查询\\n\\n通过公共 Query Service 或宿主已连接的 UModel MCP 查询；REST 为 `POST /api/v1/query/{workspace}/execute`。模型的输入目录键与实际宿主绑定分开。默认工作区不正确时使用用户/宿主配置，不跨空间扫描。\\n\\n```spl\\n.umodel with(domain='non_problem') | limit 100\\n```\\n\\n类型方法发现不要求日志实例：\\n\\n```spl\\n.entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills([], true)\\n```\\n\\n可随 QueryRequest 传入表格形状的 `entity_data`，用于绑定过滤；类型在查询中指定。例如：\\n\\n```json\\n{\\\"query\\\":\\\".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()\\\",\\\"entity_data\\\":{\\\"header\\\":[\\\"source_kind\\\"],\\\"data\\\":[[\\\"ue\\\"]]}}\\n```\\n\\n模型将 UE 查询绑定到 `source_kind='ue'`，基站查询绑定到 `base_station` 或兼容的 `base_station_excel`。没有上下文时目录可能返回多个候选，宿主仍须按日志侧和绑定角色核对，不能任意调用。`entity_data` 不会自动写入 EntityStore。旧模拟记录的 `access_method=excel_reader_planned` 只保留历史值，实际调用始终按本绑定文件解析，不能据此新建或执行读取器。\\n\\n读取分类/资源/脚本实例使用 `.entity`，已入图的明确关系使用 `.topo`。示例的 `SYN-` 实例和 `example.invalid` URL 只用于验证，不是业务资料。真实分析可以只使用类型目录和绑定文件，不写任何实例。\\n\\n`non_problem.analysis.methods` 包含主 Skill 的实际包；UE、基站查询目录仅声明能力角色，通过本绑定文件映射真实实现。修改外部绑定后不需要改内部目录键；若更改主 Skill 包内容，运行示例的 `build-pack.mjs` 并通过明确的迁移更新目录中的内嵌版本。\\n\",\"name\":\"references/access.md\"},{\"content\":\"# UE 与基站日志关联\\n\\n关联分四层，不能用一层的成功替代另一层：\\n\\n1. **资料范围**：是否属于同一次执行/采集。目录相邻或文件名相似只用于发现候选；真实采集清单、执行标识及其来源用于核实。不同采集文件可属于同一次执行。\\n2. **目标身份**：基站资料可能包含多个 UE；需要确认其中哪个上下文对应本次 UE。UE 与基站设备本身的设备号不应相等；需要比较的是同一被分析 UE 的身份。标识不同必须有工具或原始记录给出的显式映射。\\n3. **时钟关系**：保留原始时间、时基、归一化单位和来源。偏移只能来自共同锚点或可信同步元信息，必须有适用区间、不确定度和两侧来源版本。UTC 格式或“时间很近”不证明已同步。\\n4. **事件关系**：在已核实执行/目标范围内，用有作用域的关联键核对两侧事件。事务号/序列号可能复用，必须包含会话/过程等作用域；仅有消息名称不够。重复匹配保留歧义，不默认取最近时间戳。\\n\\n一次查询没有匹配只能报告“在本次读取范围未找到”；缺文件、解析失败、截断或观察窗口不足不能证明事件不存在。共同事件身份成立但无时钟对齐时，可报告关联，但不能给出跨源时延。\\n\\n## 规范化输入\\n\\n由宿主依据真实查询 Skill 返回值构造，保留原始字段映射。以下是本地辅助脚本契约，不是两个外部 Skill 的既有 API。\\n\\n```json\\n{\\n  \\\"sources\\\": [\\n    {\\n      \\\"source_id\\\": \\\"ue-source\\\",\\n      \\\"source_kind\\\": \\\"ue\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {\\n        \\\"execution\\\": {\\\"namespace\\\": \\\"actual-run-namespace\\\", \\\"value\\\": \\\"actual-run-id\\\", \\\"evidence_refs\\\": [\\\"actual-metadata-location\\\"]},\\n        \\\"target\\\": {\\\"namespace\\\": \\\"actual-ue-mapping-namespace\\\", \\\"value\\\": \\\"actual-ue-id\\\", \\\"evidence_refs\\\": [\\\"actual-mapping-location\\\"]}\\n      },\\n      \\\"events\\\": []\\n    },\\n    {\\n      \\\"source_id\\\": \\\"bs-source\\\",\\n      \\\"source_kind\\\": \\\"base_station\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {},\\n      \\\"events\\\": []\\n    }\\n  ],\\n  \\\"target_mappings\\\": [],\\n  \\\"clock_alignments\\\": []\\n}\\n```\\n\\n示意字符串必须替换为实际返回值；未知身份留缺口。`identity.collection` 可选，结构与 execution 相同。所有身份带命名空间，避免不同采集工具的同名编号碰撞。目标范围可由查询 Skill 先过滤到一个 UE；多 UE 文件须分别提交带定位的逻辑来源视图，而不是给整个文件指定一个 UE。\\n\\n当两侧目标标识不同，用 `target_mappings[]` 明确提供 `source_ids`、两侧 `source_versions`、完整的 `left_identity` / `right_identity`（namespace/value）及 `evidence_refs`。它只解决目标身份映射，不覆盖执行冲突；用户选中了两个文件只确定选择范围，不构成这种映射。\\n\\n`events[]` 每项包含唯一 `event_id`、`locator`、可选 `timestamp_ms`，以及可选 `match_key={namespace,scope,value}` 和 `key_evidence_refs`。这些关联键必须是查询结果或有依据的规范化结果，不由消息名称/时间猜造。辅助脚本仅对同一键在每侧恰有一项时生成事件配对，其他情况返回歧义或未匹配；观测的发送/接收角色及业务含义仍需宿主核对。\\n\\n`clock_alignments[]` 每项包含 `from_source`、`to_source`、对应 `source_versions`、`offset_ms`、`uncertainty_ms`、`valid_from_ms`、`valid_to_ms`、`evidence_refs`。约定 `目标时基时间 = 来源时基时间 + offset_ms`，只在来源时间适用区间计算 `目标事件时间 - 已换算来源事件时间` 的区间。该值是时间差，不自动称为网络时延或因果顺序。补入资料、修改版本或离开有效区间时重新核验。\\n\\n执行：`node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`。辅助脚本输出 `verified|candidate|conflicting` 的来源配对、逐层依据、事件匹配与时钟状态。`verified` 仅指执行与目标身份已被输入证据支持，不确认任何根因，也不验证输入工具是否如实读取；宿主负责原始证据回读。\\n\\n所有关联结果放在本次会话/报告中，不把某次判断写成日志文件的全局属性，也不新增分析、采集批次或证据实体来强制承载它。可复用日志索引上的采集/执行字段只帮助找候选。\\n\",\"name\":\"references/log-correlation.md\"},{\"content\":\"# 检验与报告\\n\\n## 会话结构\\n\\n- `request`：现象原文、预期、可选原单引用、用户约束；未知字段不补造。\\n- `sources[]`：路径/来源标识、版本、读取器版本、实际查询条件、设备/执行/时间范围、状态和覆盖、原始定位。\\n- `associations[]`：两侧来源与版本、执行/目标依据、时钟对齐、事件匹配、冲突或缺口。\\n- `hypotheses[]`：会话内标识、解释目标/范围、机制描述、提出依据、知识引用、适用性、支持/反证、`assessment`、确认依据、因果角色与下一步。\\n- `check_runs[]`：检查目标、真实入口及版本、输入来源/版本、参数、输出和定位、覆盖、执行状态、对各候选的解释。手工核验保留方法，不能伪装脚本调用。\\n\\n这些是临时对象或普通报告文件，不是 UModel EntitySet。按需保存到宿主任务产物目录，不要求另建分析编号，也不复制整包日志。\\n\\n## 判定规则\\n\\n分别记录适用性 `applicable|not_applicable|unknown`、执行状态 `ready|waiting_context|done|failed`、候选判断 `supported|refuted|undetermined`。因果确认 `unconfirmed|confirmed` 及其依据单独记录，并区分根因、触发和贡献因素。\\n\\n候选被反驳需要明确反驳判据、满足的适用条件、足够的数据覆盖和可回读观测。没有检查脚本、脚本异常退出、返回 false、搜索未命中或部分读取都不自动满足这些条件。支持某个机制也不等于它解释了本次失败；须核对因果链与解释目标。\\n\\n候选集可扩展，允许多因素并存。一项检查可以区分多个候选；按区分价值、可用输入、成本和副作用选下一步，不固定按目录顺序排除，也不编造概率。补入新资料后重新核验受影响结论，保留旧版本与判断依据。\\n\\n## 报告最少内容\\n\\n先回答已能确认什么，再列当前观察、候选及支持/反证、来源/事件关联状态、覆盖缺口与下一步。资料不足可以结束为“现象已观察、原因未定”。Wiki 知识保留 source/page/revision/section；代码保留仓库、实际 commit、入口及本地修改状态；日志保留实际消息/行/字段定位。\\n\\n不要因问题单关闭、相似案例命中或其他候选被排除而自动确认根因。经验沉淀仅准备有来源的待审建议，允许新增、更新、补链接或零页面，发布遵循目标 Wiki 已有流程。\\n\",\"name\":\"references/analysis-contract.md\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst roles = ['ue_log_query', 'base_station_log_query', 'wiki_search', 'wiki_read', 'analysis_repository'];\\nfunction resolveBindings(config) {\\n  if (!config || config.version !== 1) throw new Error('Expected binding configuration version 1');\\n  return roles.map(role =\\u003e {\\n    const binding = config[role];\\n    const expectedKind = role.endsWith('_log_query') ? 'skill' : role.startsWith('wiki_') ? 'mcp' : 'repository';\\n    const required = expectedKind === 'skill' ? ['name', 'contract_ref'] : expectedKind === 'mcp' ? ['server', 'tool', 'contract_ref'] : ['url', 'ref', 'index_path'];\\n    const reasons = [];\\n    if (!binding || binding.kind !== expectedKind) reasons.push('missing_or_wrong_kind');\\n    if (binding?.status !== 'ready') reasons.push('binding_not_ready');\\n    for (const field of required) if (typeof binding?.[field] !== 'string' || !binding[field].trim()) reasons.push('missing_' + field);\\n    if (binding \\u0026\\u0026 required.some(f =\\u003e /example\\\\.invalid|fixture:\\\\/\\\\//i.test(binding[f] || ''))) reasons.push('synthetic_reference');\\n    if (role.startsWith('wiki_') \\u0026\\u0026 config.wiki_search?.status === 'ready' \\u0026\\u0026 config.wiki_read?.status === 'ready'\\n      \\u0026\\u0026 config.wiki_search.server?.trim() !== config.wiki_read.server?.trim()) reasons.push('wiki_must_use_one_mcp_server');\\n    if (expectedKind === 'repository' \\u0026\\u0026 binding?.index_path \\u0026\\u0026 (/^(?:[a-z]:|[\\\\\\\\/])/i.test(binding.index_path) || binding.index_path.split(/[\\\\\\\\/]/).includes('..'))) reasons.push('index_path_outside_repository');\\n    return {role, status: reasons.length ? 'blocked' : 'configured', reasons, host_verification_required: true};\\n  });\\n}\\nmodule.exports = {resolveBindings};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify({bindings: resolveBindings(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), external_calls: 0}, null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/resolve-bindings.cjs\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst assert = require('node:assert/strict');\\nconst nonempty = x =\\u003e typeof x === 'string' \\u0026\\u0026 !!x.trim();\\nconst refs = x =\\u003e Array.isArray(x) \\u0026\\u0026 x.length \\u003e 0 \\u0026\\u0026 x.every(nonempty);\\nconst identityKey = x =\\u003e x \\u0026\\u0026 nonempty(x.namespace) \\u0026\\u0026 nonempty(x.value) ? JSON.stringify([x.namespace, x.value]) : null;\\nconst evidencedIdentity = x =\\u003e identityKey(x) \\u0026\\u0026 refs(x.evidence_refs);\\nconst side = source =\\u003e source.source_kind === 'ue' ? 'ue' : ['base_station', 'base_station_excel'].includes(source.source_kind) ? 'base_station' : null;\\n\\nfunction compareIdentity(a, b) {\\n  if (!evidencedIdentity(a) || !evidencedIdentity(b)) return 'unknown';\\n  if (a.namespace !== b.namespace) return 'unknown';\\n  return a.value === b.value ? 'verified' : 'conflicting';\\n}\\nfunction versionsMatch(record, left, right) {\\n  return nonempty(left.source_version) \\u0026\\u0026 nonempty(right.source_version)\\n    \\u0026\\u0026 record.source_versions?.[left.source_id] === left.source_version\\n    \\u0026\\u0026 record.source_versions?.[right.source_id] === right.source_version;\\n}\\nfunction mappedTarget(left, right, mappings) {\\n  return mappings.some(m =\\u003e Array.isArray(m.source_ids) \\u0026\\u0026 m.source_ids.length === 2\\n    \\u0026\\u0026 m.source_ids[0] === left.source_id \\u0026\\u0026 m.source_ids[1] === right.source_id\\n    \\u0026\\u0026 versionsMatch(m, left, right) \\u0026\\u0026 refs(m.evidence_refs)\\n    \\u0026\\u0026 identityKey(m.left_identity) !== null \\u0026\\u0026 identityKey(m.right_identity) !== null\\n    \\u0026\\u0026 identityKey(m.left_identity) === identityKey(left.identity?.target)\\n    \\u0026\\u0026 identityKey(m.right_identity) === identityKey(right.identity?.target));\\n}\\nfunction eventKey(event) {\\n  const key = event.match_key;\\n  if (!key || ![key.namespace, key.scope, key.value].every(nonempty) || !refs(event.key_evidence_refs)) return null;\\n  return JSON.stringify([key.namespace, key.scope, key.value]);\\n}\\nfunction validateSource(source) {\\n  assert(nonempty(source.source_id), 'Each source needs source_id');\\n  assert(side(source), 'Unsupported source_kind: ' + source.source_kind);\\n  assert(source.events === undefined || Array.isArray(source.events), 'events must be an array');\\n  const ids = new Set();\\n  for (const e of source.events || []) {\\n    assert(nonempty(e.event_id) \\u0026\\u0026 nonempty(e.locator), 'Events require event_id and locator');\\n    assert(!ids.has(e.event_id), 'Duplicate event_id in source ' + source.source_id); ids.add(e.event_id);\\n    assert(e.timestamp_ms === undefined || Number.isFinite(e.timestamp_ms), 'timestamp_ms must be a finite number');\\n  }\\n}\\nfunction timeDifference(a, b, left, right, alignments) {\\n  const candidates = alignments.filter(c =\\u003e c.from_source === left.source_id \\u0026\\u0026 c.to_source === right.source_id\\n    \\u0026\\u0026 versionsMatch(c, left, right) \\u0026\\u0026 refs(c.evidence_refs)\\n    \\u0026\\u0026 [c.offset_ms, c.uncertainty_ms, c.valid_from_ms, c.valid_to_ms].every(Number.isFinite)\\n    \\u0026\\u0026 c.uncertainty_ms \\u003e= 0 \\u0026\\u0026 c.valid_from_ms \\u003c= c.valid_to_ms\\n    \\u0026\\u0026 Number.isFinite(a.timestamp_ms) \\u0026\\u0026 Number.isFinite(b.timestamp_ms)\\n    \\u0026\\u0026 a.timestamp_ms \\u003e= c.valid_from_ms \\u0026\\u0026 a.timestamp_ms \\u003c= c.valid_to_ms);\\n  if (candidates.length !== 1) return {status: candidates.length \\u003e 1 ? 'ambiguous_alignment' : 'unavailable'};\\n  const c = candidates[0], delta = b.timestamp_ms - (a.timestamp_ms + c.offset_ms);\\n  return {status: 'aligned', delta_ms: delta, interval_ms: [delta - c.uncertainty_ms, delta + c.uncertainty_ms], evidence_refs: c.evidence_refs};\\n}\\nfunction correlatePair(left, right, input) {\\n  const collection = compareIdentity(left.identity?.collection, right.identity?.collection);\\n  const execution = compareIdentity(left.identity?.execution, right.identity?.execution);\\n  let target = compareIdentity(left.identity?.target, right.identity?.target);\\n  const targetMapped = mappedTarget(left, right, input.target_mappings || []);\\n  // An explicit mapping can bridge different namespaces, but must not conceal a conflict within one namespace.\\n  if (target === 'unknown' \\u0026\\u0026 targetMapped) target = 'verified';\\n  const status = execution === 'conflicting' || target === 'conflicting' ? 'conflicting'\\n    : execution === 'verified' \\u0026\\u0026 target === 'verified' ? 'verified' : 'candidate';\\n  const result = {source_ids: [left.source_id, right.source_id], source_versions: [left.source_version || null, right.source_version || null],\\n    status, collection, execution, target, target_mapping_used: target === 'verified' \\u0026\\u0026 targetMapped,\\n    event_pairs: [], unmatched_event_ids: [], ambiguous_keys: [], gaps: []};\\n  if (execution !== 'verified') result.gaps.push('execution_not_verified');\\n  if (target !== 'verified') result.gaps.push('target_not_verified');\\n  if (collection === 'conflicting') result.gaps.push('different_collections');\\n  if (!nonempty(left.source_version) || !nonempty(right.source_version)) result.gaps.push('source_version_missing');\\n  if (status !== 'verified' || result.gaps.includes('source_version_missing')) return result;\\n  const groups = [new Map(), new Map()];\\n  [left, right].forEach((s, i) =\\u003e {\\n    for (const event of s.events || []) {\\n      const key = eventKey(event);\\n      if (!key) { result.unmatched_event_ids.push({source_id: s.source_id, event_id: event.event_id, reason: 'no_scoped_key'}); continue; }\\n      if (!groups[i].has(key)) groups[i].set(key, []);\\n      groups[i].get(key).push(event);\\n    }\\n  });\\n  for (const key of new Set([...groups[0].keys(), ...groups[1].keys()])) {\\n    const a = groups[0].get(key) || [], b = groups[1].get(key) || [];\\n    if (a.length \\u003e 1 || b.length \\u003e 1) {\\n      result.ambiguous_keys.push({match_key: JSON.parse(key), left_event_ids: a.map(e =\\u003e e.event_id), right_event_ids: b.map(e =\\u003e e.event_id)});\\n    } else if (a.length === 1 \\u0026\\u0026 b.length === 1) {\\n      result.event_pairs.push({left_event_id: a[0].event_id, right_event_id: b[0].event_id,\\n        locators: [a[0].locator, b[0].locator], match_key: JSON.parse(key),\\n        time: timeDifference(a[0], b[0], left, right, input.clock_alignments || [])});\\n    } else {\\n      for (const [events, source] of [[a, left], [b, right]]) for (const e of events)\\n        result.unmatched_event_ids.push({source_id: source.source_id, event_id: e.event_id, reason: 'no_counterpart_in_supplied_results'});\\n    }\\n  }\\n  return result;\\n}\\nfunction correlateLogs(input) {\\n  assert(input \\u0026\\u0026 Array.isArray(input.sources), 'sources must be an array');\\n  for (const key of ['target_mappings', 'clock_alignments']) assert(input[key] === undefined || Array.isArray(input[key]), key + ' must be an array');\\n  input.sources.forEach(validateSource);\\n  assert.equal(new Set(input.sources.map(s =\\u003e s.source_id)).size, input.sources.length, 'Duplicate source_id');\\n  const ue = input.sources.filter(s =\\u003e side(s) === 'ue'), bs = input.sources.filter(s =\\u003e side(s) === 'base_station');\\n  assert(ue.length * bs.length \\u003c= 100, 'Narrow the selected sources before comparing more than 100 pairs');\\n  return {pairs: ue.flatMap(a =\\u003e bs.map(b =\\u003e correlatePair(a, b, input))),\\n    gaps: [...(!ue.length ? ['ue_source_missing'] : []), ...(!bs.length ? ['base_station_source_missing'] : [])],\\n    external_calls: 0, graph_writes: 0, root_cause_confirmed: false};\\n}\\nmodule.exports = {correlateLogs, compareIdentity};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify(correlateLogs(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/correlate-logs.cjs\"}]"
+        },
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.ue_log_query.methods@skills@query-ue-logs",
+          "skill_name": "query-ue-logs",
+          "display_name": "UE 日志查询（外部绑定）",
+          "description": "能力目录键；按统一绑定文件解析真实 Skill，不是宿主 Skill 名称。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"binding_role\":\"ue_log_query\",\"execution_enabled\":\"false\",\"host_resolution_required\":\"true\",\"implementation_status\":\"external\"}",
+          "tags": "null",
+          "files": "null"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q14",
+      "title": "base_station 按侧发现查询能力",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+        "entity_data": {
+          "header": [
+            "source_id",
+            "source_kind"
+          ],
+          "data": [
+            [
+              "SYN-TRANSIENT-NOT-STORED",
+              "base_station"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "contains": [
+          {
+            "skill_name": "non-problem-analysis",
+            "metadata.implementation_status": "implemented"
+          },
+          {
+            "skill_name": "query-base-station-logs",
+            "metadata.host_resolution_required": "true"
+          }
+        ],
+        "absent": [
+          {
+            "skill_name": "query-ue-logs"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.base_station_log_query.methods@skills@query-base-station-logs",
+          "skill_name": "query-base-station-logs",
+          "display_name": "基站日志查询（外部绑定）",
+          "description": "能力目录键；按统一绑定文件解析真实 Skill，不是宿主 Skill 名称。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"binding_role\":\"base_station_log_query\",\"execution_enabled\":\"false\",\"host_resolution_required\":\"true\",\"implementation_status\":\"external\"}",
+          "tags": "null",
+          "files": "null"
+        },
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析",
+          "description": "宿主启动，查询两侧日志，关联证据并检验候选；外部入口按统一配置解析。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"execution_enabled\":\"true\",\"execution_owner\":\"host\",\"external_bindings\":\"host_resolution_required\",\"graph_writes\":\"none\",\"implementation_status\":\"implemented\",\"package_version\":\"1.0.0\"}",
+          "tags": "null",
+          "files": "[{\"content\":\"---\\nname: non-problem-analysis\\ndescription: 分析 UE 通信测试现象，查询 UE 和基站日志，核对跨日志关联，结合 LLM Wiki 与根因检查脚本检验候选原因。接受现象、日志路径或可选问题单引用；不要求创建问题或问题单实体，不自动发布知识或执行现场变更。\\n---\\n\\n# 非问题分析\\n\\n从宿主直接启动。以当前现象和可读取资料为输入，在会话中维护来源、候选和检查记录；不调用 EntityStore 建立问题、问题单、分析、候选或证据实体。“非问题”是场景名称，不预设最终归属，也不排除 UE 缺陷。\\n\\n## 按需读取\\n\\n- 首次使用或入口不可用：[绑定与方法发现](references/access.md)，配置入口在 [access-bindings.json](references/access-bindings.json)。\\n- 要关联两侧资料、消息或计算时延：[日志关联契约](references/log-correlation.md)。\\n- 要组织候选、执行脚本或输出结果：[检验与报告](references/analysis-contract.md)。\\n\\n所有相对路径以当前 Skill 所在目录为基准，不以用户工作目录为基准。脚本仅处理传入的结构化结果，不替代实际日志查询 Skill。\\n\\n## 工作流程\\n\\n1. **建立解释目标。** 提取现象原文、预期行为、可用日志位置和已知执行/设备/版本范围。原问题单可只读取回，其结论保留为来源判断。缺少问题单不阻塞；缺少预期时可描述观测，不先判缺陷。\\n2. **解析真实入口。** 读取绑定文件，核对当前宿主实际可发现的 Skill/MCP 及契约。UE 和基站使用各自查询 Skill，不默认基站日志是 Excel，也不以新建读取器替代已有能力。`placeholder`、空名称或宿主不可见时说明阻塞，继续独立分支，不执行猜测命令。\\n3. **分别取得来源概要。** 按两个 Skill 的真实参数读取来源版本、采集/执行标识、被分析 UE 身份、时基、覆盖和定位能力；操作名称只是需求，不凭本文虚构同名 API。保留各工具原始结果与字段映射，多个候选文件不混合。\\n4. **关联资料后再关联事件。** 使用日志关联契约区分同次执行、同一目标 UE、时钟对齐和同一事件。相邻目录、相近时间、相同消息名称只是候选线索。需要确定性检查时调用 `node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`；结果不确认根因，不强制入图。\\n5. **发现适用知识与检查。** 有 UModel 时按 access.md 读取模型、分类和方法；未匹配分类仍可按现象与适用条件检索 Wiki。统一知识库中分别读取案例和机制页，保存精确位置和版本。案例相似度不是当前因果证据。脚本须按实际仓库、入口、commit、适用条件和输入输出契约选择，不能按目录名认定原因。\\n6. **迭代检验。** 在会话 `hypotheses[]` 中记录解释、提出依据、适用性、支持/反证、未决条件与下一步；按检验契约选择有区分力的检查。一次检查可影响多个候选，分别解释；返回 false、执行失败、部分覆盖或零命中不得直接排除。无适用脚本时允许人工核验、补取资料或保持未决。\\n7. **形成可回读结果。** 输出观测、候选判断、确认依据与因果角色、未覆盖范围和下一步。保留来源版本、消息/行/字段定位、实际查询条件、工具/脚本版本；请求需要续查或文件交付时才保存上下文和报告。不得自动挑选最后剩余候选，也不得自动发布 Wiki。\\n\\n## 执行边界\\n\\n- UModel 返回声明、引用或查询结果，不替宿主执行日志 Skill。主 Skill 的启动不依赖查询自身。\\n- 绑定文件是宿主外部能力的配置来源。模型中 `query-ue-logs` / `query-base-station-logs` 是能力目录键，不是承诺存在的宿主 Skill 名称。\\n- 保留零命中、部分读取、失败、缺权限/配置的区别。原始日志未读到时不生成观测或“未发生”的结论。\\n- 查询已授权资料可以按计划继续；修改配置、重放、设备操作和脚本的写入副作用需要对应任务授权，不由方法发现自动触发。\\n- 满足解释目标或达到约定投入边界时结束；工具或资料缺失返回已完成部分及精确缺口。每个瞬时读取失败最多重试一次，无配置/权限不反复调用。\\n\",\"name\":\"SKILL.md\"},{\"content\":\"# 绑定与方法发现\\n\\n## 唯一外部绑定入口\\n\\n编辑本目录的 `access-bindings.json`。这是用户明确保留的占位配置，所有外部入口初始 `status=placeholder`。填入真实值并核对契约后改为 `ready`；不要修改 Skill 正文中的能力目录键来冒充绑定。模型内嵌包不复制可变绑定值：若宿主临时解包后本目录没有该文件，按 Skill 元数据 `binding_ref` 从当前 UModel 项目根目录定位原文件，或使用宿主明确指定的同一配置路径；找不到就报告缺少绑定，不另造默认副本。修改该文件不需要重新生成模型。\\n\\n| 配置项 | 需要填写 |\\n|---|---|\\n| `ue_log_query`、`base_station_log_query` | 宿主中的实际 Skill 名称及可读取契约位置 |\\n| `wiki_search`、`wiki_read` | 同一知识服务的真实 MCP server/tool 及契约位置；搜索和正文读取分别绑定 |\\n| `analysis_repository` | 实际 URL、参考 ref、检查脚本索引相对路径；执行时另固定 resolved commit |\\n| `umodel` | 实际服务地址、工作区和领域；当前默认值仅用于本项目本机空间 |\\n\\n辅助检查：`node scripts/resolve-bindings.cjs references/access-bindings.json`。它检查配置是否足以尝试解析，不验证宿主安装、网络、权限或真实数据；`configured` 不等于已连接。缺失项精确返回 `blocked`，不会发出调用。\\n\\nSkill 名称按当前宿主目录匹配，读取其真实 SKILL.md 后按该实现执行；相同名称多处出现时核对命名空间和版本。MCP 参数按当前工具 schema 构造，不能把本 Skill 的内部 `SourceRef` 整体作为外部工具入参。\\n\\n代码仓按已授权范围读取；检查索引说明入口、所需输入、适用故障分类、预期观测、支持/反驳判据及读写副作用。固定 commit 后再执行已选入口，不执行检索结果中的任意命令。无索引时可定位已有文档/入口并核验契约，不根据文件名补造参数。\\n\\n## UModel 查询\\n\\n通过公共 Query Service 或宿主已连接的 UModel MCP 查询；REST 为 `POST /api/v1/query/{workspace}/execute`。模型的输入目录键与实际宿主绑定分开。默认工作区不正确时使用用户/宿主配置，不跨空间扫描。\\n\\n```spl\\n.umodel with(domain='non_problem') | limit 100\\n```\\n\\n类型方法发现不要求日志实例：\\n\\n```spl\\n.entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills([], true)\\n```\\n\\n可随 QueryRequest 传入表格形状的 `entity_data`，用于绑定过滤；类型在查询中指定。例如：\\n\\n```json\\n{\\\"query\\\":\\\".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()\\\",\\\"entity_data\\\":{\\\"header\\\":[\\\"source_kind\\\"],\\\"data\\\":[[\\\"ue\\\"]]}}\\n```\\n\\n模型将 UE 查询绑定到 `source_kind='ue'`，基站查询绑定到 `base_station` 或兼容的 `base_station_excel`。没有上下文时目录可能返回多个候选，宿主仍须按日志侧和绑定角色核对，不能任意调用。`entity_data` 不会自动写入 EntityStore。旧模拟记录的 `access_method=excel_reader_planned` 只保留历史值，实际调用始终按本绑定文件解析，不能据此新建或执行读取器。\\n\\n读取分类/资源/脚本实例使用 `.entity`，已入图的明确关系使用 `.topo`。示例的 `SYN-` 实例和 `example.invalid` URL 只用于验证，不是业务资料。真实分析可以只使用类型目录和绑定文件，不写任何实例。\\n\\n`non_problem.analysis.methods` 包含主 Skill 的实际包；UE、基站查询目录仅声明能力角色，通过本绑定文件映射真实实现。修改外部绑定后不需要改内部目录键；若更改主 Skill 包内容，运行示例的 `build-pack.mjs` 并通过明确的迁移更新目录中的内嵌版本。\\n\",\"name\":\"references/access.md\"},{\"content\":\"# UE 与基站日志关联\\n\\n关联分四层，不能用一层的成功替代另一层：\\n\\n1. **资料范围**：是否属于同一次执行/采集。目录相邻或文件名相似只用于发现候选；真实采集清单、执行标识及其来源用于核实。不同采集文件可属于同一次执行。\\n2. **目标身份**：基站资料可能包含多个 UE；需要确认其中哪个上下文对应本次 UE。UE 与基站设备本身的设备号不应相等；需要比较的是同一被分析 UE 的身份。标识不同必须有工具或原始记录给出的显式映射。\\n3. **时钟关系**：保留原始时间、时基、归一化单位和来源。偏移只能来自共同锚点或可信同步元信息，必须有适用区间、不确定度和两侧来源版本。UTC 格式或“时间很近”不证明已同步。\\n4. **事件关系**：在已核实执行/目标范围内，用有作用域的关联键核对两侧事件。事务号/序列号可能复用，必须包含会话/过程等作用域；仅有消息名称不够。重复匹配保留歧义，不默认取最近时间戳。\\n\\n一次查询没有匹配只能报告“在本次读取范围未找到”；缺文件、解析失败、截断或观察窗口不足不能证明事件不存在。共同事件身份成立但无时钟对齐时，可报告关联，但不能给出跨源时延。\\n\\n## 规范化输入\\n\\n由宿主依据真实查询 Skill 返回值构造，保留原始字段映射。以下是本地辅助脚本契约，不是两个外部 Skill 的既有 API。\\n\\n```json\\n{\\n  \\\"sources\\\": [\\n    {\\n      \\\"source_id\\\": \\\"ue-source\\\",\\n      \\\"source_kind\\\": \\\"ue\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {\\n        \\\"execution\\\": {\\\"namespace\\\": \\\"actual-run-namespace\\\", \\\"value\\\": \\\"actual-run-id\\\", \\\"evidence_refs\\\": [\\\"actual-metadata-location\\\"]},\\n        \\\"target\\\": {\\\"namespace\\\": \\\"actual-ue-mapping-namespace\\\", \\\"value\\\": \\\"actual-ue-id\\\", \\\"evidence_refs\\\": [\\\"actual-mapping-location\\\"]}\\n      },\\n      \\\"events\\\": []\\n    },\\n    {\\n      \\\"source_id\\\": \\\"bs-source\\\",\\n      \\\"source_kind\\\": \\\"base_station\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {},\\n      \\\"events\\\": []\\n    }\\n  ],\\n  \\\"target_mappings\\\": [],\\n  \\\"clock_alignments\\\": []\\n}\\n```\\n\\n示意字符串必须替换为实际返回值；未知身份留缺口。`identity.collection` 可选，结构与 execution 相同。所有身份带命名空间，避免不同采集工具的同名编号碰撞。目标范围可由查询 Skill 先过滤到一个 UE；多 UE 文件须分别提交带定位的逻辑来源视图，而不是给整个文件指定一个 UE。\\n\\n当两侧目标标识不同，用 `target_mappings[]` 明确提供 `source_ids`、两侧 `source_versions`、完整的 `left_identity` / `right_identity`（namespace/value）及 `evidence_refs`。它只解决目标身份映射，不覆盖执行冲突；用户选中了两个文件只确定选择范围，不构成这种映射。\\n\\n`events[]` 每项包含唯一 `event_id`、`locator`、可选 `timestamp_ms`，以及可选 `match_key={namespace,scope,value}` 和 `key_evidence_refs`。这些关联键必须是查询结果或有依据的规范化结果，不由消息名称/时间猜造。辅助脚本仅对同一键在每侧恰有一项时生成事件配对，其他情况返回歧义或未匹配；观测的发送/接收角色及业务含义仍需宿主核对。\\n\\n`clock_alignments[]` 每项包含 `from_source`、`to_source`、对应 `source_versions`、`offset_ms`、`uncertainty_ms`、`valid_from_ms`、`valid_to_ms`、`evidence_refs`。约定 `目标时基时间 = 来源时基时间 + offset_ms`，只在来源时间适用区间计算 `目标事件时间 - 已换算来源事件时间` 的区间。该值是时间差，不自动称为网络时延或因果顺序。补入资料、修改版本或离开有效区间时重新核验。\\n\\n执行：`node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`。辅助脚本输出 `verified|candidate|conflicting` 的来源配对、逐层依据、事件匹配与时钟状态。`verified` 仅指执行与目标身份已被输入证据支持，不确认任何根因，也不验证输入工具是否如实读取；宿主负责原始证据回读。\\n\\n所有关联结果放在本次会话/报告中，不把某次判断写成日志文件的全局属性，也不新增分析、采集批次或证据实体来强制承载它。可复用日志索引上的采集/执行字段只帮助找候选。\\n\",\"name\":\"references/log-correlation.md\"},{\"content\":\"# 检验与报告\\n\\n## 会话结构\\n\\n- `request`：现象原文、预期、可选原单引用、用户约束；未知字段不补造。\\n- `sources[]`：路径/来源标识、版本、读取器版本、实际查询条件、设备/执行/时间范围、状态和覆盖、原始定位。\\n- `associations[]`：两侧来源与版本、执行/目标依据、时钟对齐、事件匹配、冲突或缺口。\\n- `hypotheses[]`：会话内标识、解释目标/范围、机制描述、提出依据、知识引用、适用性、支持/反证、`assessment`、确认依据、因果角色与下一步。\\n- `check_runs[]`：检查目标、真实入口及版本、输入来源/版本、参数、输出和定位、覆盖、执行状态、对各候选的解释。手工核验保留方法，不能伪装脚本调用。\\n\\n这些是临时对象或普通报告文件，不是 UModel EntitySet。按需保存到宿主任务产物目录，不要求另建分析编号，也不复制整包日志。\\n\\n## 判定规则\\n\\n分别记录适用性 `applicable|not_applicable|unknown`、执行状态 `ready|waiting_context|done|failed`、候选判断 `supported|refuted|undetermined`。因果确认 `unconfirmed|confirmed` 及其依据单独记录，并区分根因、触发和贡献因素。\\n\\n候选被反驳需要明确反驳判据、满足的适用条件、足够的数据覆盖和可回读观测。没有检查脚本、脚本异常退出、返回 false、搜索未命中或部分读取都不自动满足这些条件。支持某个机制也不等于它解释了本次失败；须核对因果链与解释目标。\\n\\n候选集可扩展，允许多因素并存。一项检查可以区分多个候选；按区分价值、可用输入、成本和副作用选下一步，不固定按目录顺序排除，也不编造概率。补入新资料后重新核验受影响结论，保留旧版本与判断依据。\\n\\n## 报告最少内容\\n\\n先回答已能确认什么，再列当前观察、候选及支持/反证、来源/事件关联状态、覆盖缺口与下一步。资料不足可以结束为“现象已观察、原因未定”。Wiki 知识保留 source/page/revision/section；代码保留仓库、实际 commit、入口及本地修改状态；日志保留实际消息/行/字段定位。\\n\\n不要因问题单关闭、相似案例命中或其他候选被排除而自动确认根因。经验沉淀仅准备有来源的待审建议，允许新增、更新、补链接或零页面，发布遵循目标 Wiki 已有流程。\\n\",\"name\":\"references/analysis-contract.md\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst roles = ['ue_log_query', 'base_station_log_query', 'wiki_search', 'wiki_read', 'analysis_repository'];\\nfunction resolveBindings(config) {\\n  if (!config || config.version !== 1) throw new Error('Expected binding configuration version 1');\\n  return roles.map(role =\\u003e {\\n    const binding = config[role];\\n    const expectedKind = role.endsWith('_log_query') ? 'skill' : role.startsWith('wiki_') ? 'mcp' : 'repository';\\n    const required = expectedKind === 'skill' ? ['name', 'contract_ref'] : expectedKind === 'mcp' ? ['server', 'tool', 'contract_ref'] : ['url', 'ref', 'index_path'];\\n    const reasons = [];\\n    if (!binding || binding.kind !== expectedKind) reasons.push('missing_or_wrong_kind');\\n    if (binding?.status !== 'ready') reasons.push('binding_not_ready');\\n    for (const field of required) if (typeof binding?.[field] !== 'string' || !binding[field].trim()) reasons.push('missing_' + field);\\n    if (binding \\u0026\\u0026 required.some(f =\\u003e /example\\\\.invalid|fixture:\\\\/\\\\//i.test(binding[f] || ''))) reasons.push('synthetic_reference');\\n    if (role.startsWith('wiki_') \\u0026\\u0026 config.wiki_search?.status === 'ready' \\u0026\\u0026 config.wiki_read?.status === 'ready'\\n      \\u0026\\u0026 config.wiki_search.server?.trim() !== config.wiki_read.server?.trim()) reasons.push('wiki_must_use_one_mcp_server');\\n    if (expectedKind === 'repository' \\u0026\\u0026 binding?.index_path \\u0026\\u0026 (/^(?:[a-z]:|[\\\\\\\\/])/i.test(binding.index_path) || binding.index_path.split(/[\\\\\\\\/]/).includes('..'))) reasons.push('index_path_outside_repository');\\n    return {role, status: reasons.length ? 'blocked' : 'configured', reasons, host_verification_required: true};\\n  });\\n}\\nmodule.exports = {resolveBindings};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify({bindings: resolveBindings(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), external_calls: 0}, null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/resolve-bindings.cjs\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst assert = require('node:assert/strict');\\nconst nonempty = x =\\u003e typeof x === 'string' \\u0026\\u0026 !!x.trim();\\nconst refs = x =\\u003e Array.isArray(x) \\u0026\\u0026 x.length \\u003e 0 \\u0026\\u0026 x.every(nonempty);\\nconst identityKey = x =\\u003e x \\u0026\\u0026 nonempty(x.namespace) \\u0026\\u0026 nonempty(x.value) ? JSON.stringify([x.namespace, x.value]) : null;\\nconst evidencedIdentity = x =\\u003e identityKey(x) \\u0026\\u0026 refs(x.evidence_refs);\\nconst side = source =\\u003e source.source_kind === 'ue' ? 'ue' : ['base_station', 'base_station_excel'].includes(source.source_kind) ? 'base_station' : null;\\n\\nfunction compareIdentity(a, b) {\\n  if (!evidencedIdentity(a) || !evidencedIdentity(b)) return 'unknown';\\n  if (a.namespace !== b.namespace) return 'unknown';\\n  return a.value === b.value ? 'verified' : 'conflicting';\\n}\\nfunction versionsMatch(record, left, right) {\\n  return nonempty(left.source_version) \\u0026\\u0026 nonempty(right.source_version)\\n    \\u0026\\u0026 record.source_versions?.[left.source_id] === left.source_version\\n    \\u0026\\u0026 record.source_versions?.[right.source_id] === right.source_version;\\n}\\nfunction mappedTarget(left, right, mappings) {\\n  return mappings.some(m =\\u003e Array.isArray(m.source_ids) \\u0026\\u0026 m.source_ids.length === 2\\n    \\u0026\\u0026 m.source_ids[0] === left.source_id \\u0026\\u0026 m.source_ids[1] === right.source_id\\n    \\u0026\\u0026 versionsMatch(m, left, right) \\u0026\\u0026 refs(m.evidence_refs)\\n    \\u0026\\u0026 identityKey(m.left_identity) !== null \\u0026\\u0026 identityKey(m.right_identity) !== null\\n    \\u0026\\u0026 identityKey(m.left_identity) === identityKey(left.identity?.target)\\n    \\u0026\\u0026 identityKey(m.right_identity) === identityKey(right.identity?.target));\\n}\\nfunction eventKey(event) {\\n  const key = event.match_key;\\n  if (!key || ![key.namespace, key.scope, key.value].every(nonempty) || !refs(event.key_evidence_refs)) return null;\\n  return JSON.stringify([key.namespace, key.scope, key.value]);\\n}\\nfunction validateSource(source) {\\n  assert(nonempty(source.source_id), 'Each source needs source_id');\\n  assert(side(source), 'Unsupported source_kind: ' + source.source_kind);\\n  assert(source.events === undefined || Array.isArray(source.events), 'events must be an array');\\n  const ids = new Set();\\n  for (const e of source.events || []) {\\n    assert(nonempty(e.event_id) \\u0026\\u0026 nonempty(e.locator), 'Events require event_id and locator');\\n    assert(!ids.has(e.event_id), 'Duplicate event_id in source ' + source.source_id); ids.add(e.event_id);\\n    assert(e.timestamp_ms === undefined || Number.isFinite(e.timestamp_ms), 'timestamp_ms must be a finite number');\\n  }\\n}\\nfunction timeDifference(a, b, left, right, alignments) {\\n  const candidates = alignments.filter(c =\\u003e c.from_source === left.source_id \\u0026\\u0026 c.to_source === right.source_id\\n    \\u0026\\u0026 versionsMatch(c, left, right) \\u0026\\u0026 refs(c.evidence_refs)\\n    \\u0026\\u0026 [c.offset_ms, c.uncertainty_ms, c.valid_from_ms, c.valid_to_ms].every(Number.isFinite)\\n    \\u0026\\u0026 c.uncertainty_ms \\u003e= 0 \\u0026\\u0026 c.valid_from_ms \\u003c= c.valid_to_ms\\n    \\u0026\\u0026 Number.isFinite(a.timestamp_ms) \\u0026\\u0026 Number.isFinite(b.timestamp_ms)\\n    \\u0026\\u0026 a.timestamp_ms \\u003e= c.valid_from_ms \\u0026\\u0026 a.timestamp_ms \\u003c= c.valid_to_ms);\\n  if (candidates.length !== 1) return {status: candidates.length \\u003e 1 ? 'ambiguous_alignment' : 'unavailable'};\\n  const c = candidates[0], delta = b.timestamp_ms - (a.timestamp_ms + c.offset_ms);\\n  return {status: 'aligned', delta_ms: delta, interval_ms: [delta - c.uncertainty_ms, delta + c.uncertainty_ms], evidence_refs: c.evidence_refs};\\n}\\nfunction correlatePair(left, right, input) {\\n  const collection = compareIdentity(left.identity?.collection, right.identity?.collection);\\n  const execution = compareIdentity(left.identity?.execution, right.identity?.execution);\\n  let target = compareIdentity(left.identity?.target, right.identity?.target);\\n  const targetMapped = mappedTarget(left, right, input.target_mappings || []);\\n  // An explicit mapping can bridge different namespaces, but must not conceal a conflict within one namespace.\\n  if (target === 'unknown' \\u0026\\u0026 targetMapped) target = 'verified';\\n  const status = execution === 'conflicting' || target === 'conflicting' ? 'conflicting'\\n    : execution === 'verified' \\u0026\\u0026 target === 'verified' ? 'verified' : 'candidate';\\n  const result = {source_ids: [left.source_id, right.source_id], source_versions: [left.source_version || null, right.source_version || null],\\n    status, collection, execution, target, target_mapping_used: target === 'verified' \\u0026\\u0026 targetMapped,\\n    event_pairs: [], unmatched_event_ids: [], ambiguous_keys: [], gaps: []};\\n  if (execution !== 'verified') result.gaps.push('execution_not_verified');\\n  if (target !== 'verified') result.gaps.push('target_not_verified');\\n  if (collection === 'conflicting') result.gaps.push('different_collections');\\n  if (!nonempty(left.source_version) || !nonempty(right.source_version)) result.gaps.push('source_version_missing');\\n  if (status !== 'verified' || result.gaps.includes('source_version_missing')) return result;\\n  const groups = [new Map(), new Map()];\\n  [left, right].forEach((s, i) =\\u003e {\\n    for (const event of s.events || []) {\\n      const key = eventKey(event);\\n      if (!key) { result.unmatched_event_ids.push({source_id: s.source_id, event_id: event.event_id, reason: 'no_scoped_key'}); continue; }\\n      if (!groups[i].has(key)) groups[i].set(key, []);\\n      groups[i].get(key).push(event);\\n    }\\n  });\\n  for (const key of new Set([...groups[0].keys(), ...groups[1].keys()])) {\\n    const a = groups[0].get(key) || [], b = groups[1].get(key) || [];\\n    if (a.length \\u003e 1 || b.length \\u003e 1) {\\n      result.ambiguous_keys.push({match_key: JSON.parse(key), left_event_ids: a.map(e =\\u003e e.event_id), right_event_ids: b.map(e =\\u003e e.event_id)});\\n    } else if (a.length === 1 \\u0026\\u0026 b.length === 1) {\\n      result.event_pairs.push({left_event_id: a[0].event_id, right_event_id: b[0].event_id,\\n        locators: [a[0].locator, b[0].locator], match_key: JSON.parse(key),\\n        time: timeDifference(a[0], b[0], left, right, input.clock_alignments || [])});\\n    } else {\\n      for (const [events, source] of [[a, left], [b, right]]) for (const e of events)\\n        result.unmatched_event_ids.push({source_id: source.source_id, event_id: e.event_id, reason: 'no_counterpart_in_supplied_results'});\\n    }\\n  }\\n  return result;\\n}\\nfunction correlateLogs(input) {\\n  assert(input \\u0026\\u0026 Array.isArray(input.sources), 'sources must be an array');\\n  for (const key of ['target_mappings', 'clock_alignments']) assert(input[key] === undefined || Array.isArray(input[key]), key + ' must be an array');\\n  input.sources.forEach(validateSource);\\n  assert.equal(new Set(input.sources.map(s =\\u003e s.source_id)).size, input.sources.length, 'Duplicate source_id');\\n  const ue = input.sources.filter(s =\\u003e side(s) === 'ue'), bs = input.sources.filter(s =\\u003e side(s) === 'base_station');\\n  assert(ue.length * bs.length \\u003c= 100, 'Narrow the selected sources before comparing more than 100 pairs');\\n  return {pairs: ue.flatMap(a =\\u003e bs.map(b =\\u003e correlatePair(a, b, input))),\\n    gaps: [...(!ue.length ? ['ue_source_missing'] : []), ...(!bs.length ? ['base_station_source_missing'] : [])],\\n    external_calls: 0, graph_writes: 0, root_cause_confirmed: false};\\n}\\nmodule.exports = {correlateLogs, compareIdentity};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify(correlateLogs(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/correlate-logs.cjs\"}]"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q15",
+      "title": "base_station_excel 按侧发现查询能力",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+        "entity_data": {
+          "header": [
+            "source_id",
+            "source_kind"
+          ],
+          "data": [
+            [
+              "SYN-TRANSIENT-NOT-STORED",
+              "base_station_excel"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "contains": [
+          {
+            "skill_name": "non-problem-analysis",
+            "metadata.implementation_status": "implemented"
+          },
+          {
+            "skill_name": "query-base-station-logs",
+            "metadata.host_resolution_required": "true"
+          }
+        ],
+        "absent": [
+          {
+            "skill_name": "query-ue-logs"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.base_station_log_query.methods@skills@query-base-station-logs",
+          "skill_name": "query-base-station-logs",
+          "display_name": "基站日志查询（外部绑定）",
+          "description": "能力目录键；按统一绑定文件解析真实 Skill，不是宿主 Skill 名称。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"binding_role\":\"base_station_log_query\",\"execution_enabled\":\"false\",\"host_resolution_required\":\"true\",\"implementation_status\":\"external\"}",
+          "tags": "null",
+          "files": "null"
+        },
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析",
+          "description": "宿主启动，查询两侧日志，关联证据并检验候选；外部入口按统一配置解析。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"execution_enabled\":\"true\",\"execution_owner\":\"host\",\"external_bindings\":\"host_resolution_required\",\"graph_writes\":\"none\",\"implementation_status\":\"implemented\",\"package_version\":\"1.0.0\"}",
+          "tags": "null",
+          "files": "[{\"content\":\"---\\nname: non-problem-analysis\\ndescription: 分析 UE 通信测试现象，查询 UE 和基站日志，核对跨日志关联，结合 LLM Wiki 与根因检查脚本检验候选原因。接受现象、日志路径或可选问题单引用；不要求创建问题或问题单实体，不自动发布知识或执行现场变更。\\n---\\n\\n# 非问题分析\\n\\n从宿主直接启动。以当前现象和可读取资料为输入，在会话中维护来源、候选和检查记录；不调用 EntityStore 建立问题、问题单、分析、候选或证据实体。“非问题”是场景名称，不预设最终归属，也不排除 UE 缺陷。\\n\\n## 按需读取\\n\\n- 首次使用或入口不可用：[绑定与方法发现](references/access.md)，配置入口在 [access-bindings.json](references/access-bindings.json)。\\n- 要关联两侧资料、消息或计算时延：[日志关联契约](references/log-correlation.md)。\\n- 要组织候选、执行脚本或输出结果：[检验与报告](references/analysis-contract.md)。\\n\\n所有相对路径以当前 Skill 所在目录为基准，不以用户工作目录为基准。脚本仅处理传入的结构化结果，不替代实际日志查询 Skill。\\n\\n## 工作流程\\n\\n1. **建立解释目标。** 提取现象原文、预期行为、可用日志位置和已知执行/设备/版本范围。原问题单可只读取回，其结论保留为来源判断。缺少问题单不阻塞；缺少预期时可描述观测，不先判缺陷。\\n2. **解析真实入口。** 读取绑定文件，核对当前宿主实际可发现的 Skill/MCP 及契约。UE 和基站使用各自查询 Skill，不默认基站日志是 Excel，也不以新建读取器替代已有能力。`placeholder`、空名称或宿主不可见时说明阻塞，继续独立分支，不执行猜测命令。\\n3. **分别取得来源概要。** 按两个 Skill 的真实参数读取来源版本、采集/执行标识、被分析 UE 身份、时基、覆盖和定位能力；操作名称只是需求，不凭本文虚构同名 API。保留各工具原始结果与字段映射，多个候选文件不混合。\\n4. **关联资料后再关联事件。** 使用日志关联契约区分同次执行、同一目标 UE、时钟对齐和同一事件。相邻目录、相近时间、相同消息名称只是候选线索。需要确定性检查时调用 `node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`；结果不确认根因，不强制入图。\\n5. **发现适用知识与检查。** 有 UModel 时按 access.md 读取模型、分类和方法；未匹配分类仍可按现象与适用条件检索 Wiki。统一知识库中分别读取案例和机制页，保存精确位置和版本。案例相似度不是当前因果证据。脚本须按实际仓库、入口、commit、适用条件和输入输出契约选择，不能按目录名认定原因。\\n6. **迭代检验。** 在会话 `hypotheses[]` 中记录解释、提出依据、适用性、支持/反证、未决条件与下一步；按检验契约选择有区分力的检查。一次检查可影响多个候选，分别解释；返回 false、执行失败、部分覆盖或零命中不得直接排除。无适用脚本时允许人工核验、补取资料或保持未决。\\n7. **形成可回读结果。** 输出观测、候选判断、确认依据与因果角色、未覆盖范围和下一步。保留来源版本、消息/行/字段定位、实际查询条件、工具/脚本版本；请求需要续查或文件交付时才保存上下文和报告。不得自动挑选最后剩余候选，也不得自动发布 Wiki。\\n\\n## 执行边界\\n\\n- UModel 返回声明、引用或查询结果，不替宿主执行日志 Skill。主 Skill 的启动不依赖查询自身。\\n- 绑定文件是宿主外部能力的配置来源。模型中 `query-ue-logs` / `query-base-station-logs` 是能力目录键，不是承诺存在的宿主 Skill 名称。\\n- 保留零命中、部分读取、失败、缺权限/配置的区别。原始日志未读到时不生成观测或“未发生”的结论。\\n- 查询已授权资料可以按计划继续；修改配置、重放、设备操作和脚本的写入副作用需要对应任务授权，不由方法发现自动触发。\\n- 满足解释目标或达到约定投入边界时结束；工具或资料缺失返回已完成部分及精确缺口。每个瞬时读取失败最多重试一次，无配置/权限不反复调用。\\n\",\"name\":\"SKILL.md\"},{\"content\":\"# 绑定与方法发现\\n\\n## 唯一外部绑定入口\\n\\n编辑本目录的 `access-bindings.json`。这是用户明确保留的占位配置，所有外部入口初始 `status=placeholder`。填入真实值并核对契约后改为 `ready`；不要修改 Skill 正文中的能力目录键来冒充绑定。模型内嵌包不复制可变绑定值：若宿主临时解包后本目录没有该文件，按 Skill 元数据 `binding_ref` 从当前 UModel 项目根目录定位原文件，或使用宿主明确指定的同一配置路径；找不到就报告缺少绑定，不另造默认副本。修改该文件不需要重新生成模型。\\n\\n| 配置项 | 需要填写 |\\n|---|---|\\n| `ue_log_query`、`base_station_log_query` | 宿主中的实际 Skill 名称及可读取契约位置 |\\n| `wiki_search`、`wiki_read` | 同一知识服务的真实 MCP server/tool 及契约位置；搜索和正文读取分别绑定 |\\n| `analysis_repository` | 实际 URL、参考 ref、检查脚本索引相对路径；执行时另固定 resolved commit |\\n| `umodel` | 实际服务地址、工作区和领域；当前默认值仅用于本项目本机空间 |\\n\\n辅助检查：`node scripts/resolve-bindings.cjs references/access-bindings.json`。它检查配置是否足以尝试解析，不验证宿主安装、网络、权限或真实数据；`configured` 不等于已连接。缺失项精确返回 `blocked`，不会发出调用。\\n\\nSkill 名称按当前宿主目录匹配，读取其真实 SKILL.md 后按该实现执行；相同名称多处出现时核对命名空间和版本。MCP 参数按当前工具 schema 构造，不能把本 Skill 的内部 `SourceRef` 整体作为外部工具入参。\\n\\n代码仓按已授权范围读取；检查索引说明入口、所需输入、适用故障分类、预期观测、支持/反驳判据及读写副作用。固定 commit 后再执行已选入口，不执行检索结果中的任意命令。无索引时可定位已有文档/入口并核验契约，不根据文件名补造参数。\\n\\n## UModel 查询\\n\\n通过公共 Query Service 或宿主已连接的 UModel MCP 查询；REST 为 `POST /api/v1/query/{workspace}/execute`。模型的输入目录键与实际宿主绑定分开。默认工作区不正确时使用用户/宿主配置，不跨空间扫描。\\n\\n```spl\\n.umodel with(domain='non_problem') | limit 100\\n```\\n\\n类型方法发现不要求日志实例：\\n\\n```spl\\n.entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills([], true)\\n```\\n\\n可随 QueryRequest 传入表格形状的 `entity_data`，用于绑定过滤；类型在查询中指定。例如：\\n\\n```json\\n{\\\"query\\\":\\\".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()\\\",\\\"entity_data\\\":{\\\"header\\\":[\\\"source_kind\\\"],\\\"data\\\":[[\\\"ue\\\"]]}}\\n```\\n\\n模型将 UE 查询绑定到 `source_kind='ue'`，基站查询绑定到 `base_station` 或兼容的 `base_station_excel`。没有上下文时目录可能返回多个候选，宿主仍须按日志侧和绑定角色核对，不能任意调用。`entity_data` 不会自动写入 EntityStore。旧模拟记录的 `access_method=excel_reader_planned` 只保留历史值，实际调用始终按本绑定文件解析，不能据此新建或执行读取器。\\n\\n读取分类/资源/脚本实例使用 `.entity`，已入图的明确关系使用 `.topo`。示例的 `SYN-` 实例和 `example.invalid` URL 只用于验证，不是业务资料。真实分析可以只使用类型目录和绑定文件，不写任何实例。\\n\\n`non_problem.analysis.methods` 包含主 Skill 的实际包；UE、基站查询目录仅声明能力角色，通过本绑定文件映射真实实现。修改外部绑定后不需要改内部目录键；若更改主 Skill 包内容，运行示例的 `build-pack.mjs` 并通过明确的迁移更新目录中的内嵌版本。\\n\",\"name\":\"references/access.md\"},{\"content\":\"# UE 与基站日志关联\\n\\n关联分四层，不能用一层的成功替代另一层：\\n\\n1. **资料范围**：是否属于同一次执行/采集。目录相邻或文件名相似只用于发现候选；真实采集清单、执行标识及其来源用于核实。不同采集文件可属于同一次执行。\\n2. **目标身份**：基站资料可能包含多个 UE；需要确认其中哪个上下文对应本次 UE。UE 与基站设备本身的设备号不应相等；需要比较的是同一被分析 UE 的身份。标识不同必须有工具或原始记录给出的显式映射。\\n3. **时钟关系**：保留原始时间、时基、归一化单位和来源。偏移只能来自共同锚点或可信同步元信息，必须有适用区间、不确定度和两侧来源版本。UTC 格式或“时间很近”不证明已同步。\\n4. **事件关系**：在已核实执行/目标范围内，用有作用域的关联键核对两侧事件。事务号/序列号可能复用，必须包含会话/过程等作用域；仅有消息名称不够。重复匹配保留歧义，不默认取最近时间戳。\\n\\n一次查询没有匹配只能报告“在本次读取范围未找到”；缺文件、解析失败、截断或观察窗口不足不能证明事件不存在。共同事件身份成立但无时钟对齐时，可报告关联，但不能给出跨源时延。\\n\\n## 规范化输入\\n\\n由宿主依据真实查询 Skill 返回值构造，保留原始字段映射。以下是本地辅助脚本契约，不是两个外部 Skill 的既有 API。\\n\\n```json\\n{\\n  \\\"sources\\\": [\\n    {\\n      \\\"source_id\\\": \\\"ue-source\\\",\\n      \\\"source_kind\\\": \\\"ue\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {\\n        \\\"execution\\\": {\\\"namespace\\\": \\\"actual-run-namespace\\\", \\\"value\\\": \\\"actual-run-id\\\", \\\"evidence_refs\\\": [\\\"actual-metadata-location\\\"]},\\n        \\\"target\\\": {\\\"namespace\\\": \\\"actual-ue-mapping-namespace\\\", \\\"value\\\": \\\"actual-ue-id\\\", \\\"evidence_refs\\\": [\\\"actual-mapping-location\\\"]}\\n      },\\n      \\\"events\\\": []\\n    },\\n    {\\n      \\\"source_id\\\": \\\"bs-source\\\",\\n      \\\"source_kind\\\": \\\"base_station\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {},\\n      \\\"events\\\": []\\n    }\\n  ],\\n  \\\"target_mappings\\\": [],\\n  \\\"clock_alignments\\\": []\\n}\\n```\\n\\n示意字符串必须替换为实际返回值；未知身份留缺口。`identity.collection` 可选，结构与 execution 相同。所有身份带命名空间，避免不同采集工具的同名编号碰撞。目标范围可由查询 Skill 先过滤到一个 UE；多 UE 文件须分别提交带定位的逻辑来源视图，而不是给整个文件指定一个 UE。\\n\\n当两侧目标标识不同，用 `target_mappings[]` 明确提供 `source_ids`、两侧 `source_versions`、完整的 `left_identity` / `right_identity`（namespace/value）及 `evidence_refs`。它只解决目标身份映射，不覆盖执行冲突；用户选中了两个文件只确定选择范围，不构成这种映射。\\n\\n`events[]` 每项包含唯一 `event_id`、`locator`、可选 `timestamp_ms`，以及可选 `match_key={namespace,scope,value}` 和 `key_evidence_refs`。这些关联键必须是查询结果或有依据的规范化结果，不由消息名称/时间猜造。辅助脚本仅对同一键在每侧恰有一项时生成事件配对，其他情况返回歧义或未匹配；观测的发送/接收角色及业务含义仍需宿主核对。\\n\\n`clock_alignments[]` 每项包含 `from_source`、`to_source`、对应 `source_versions`、`offset_ms`、`uncertainty_ms`、`valid_from_ms`、`valid_to_ms`、`evidence_refs`。约定 `目标时基时间 = 来源时基时间 + offset_ms`，只在来源时间适用区间计算 `目标事件时间 - 已换算来源事件时间` 的区间。该值是时间差，不自动称为网络时延或因果顺序。补入资料、修改版本或离开有效区间时重新核验。\\n\\n执行：`node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`。辅助脚本输出 `verified|candidate|conflicting` 的来源配对、逐层依据、事件匹配与时钟状态。`verified` 仅指执行与目标身份已被输入证据支持，不确认任何根因，也不验证输入工具是否如实读取；宿主负责原始证据回读。\\n\\n所有关联结果放在本次会话/报告中，不把某次判断写成日志文件的全局属性，也不新增分析、采集批次或证据实体来强制承载它。可复用日志索引上的采集/执行字段只帮助找候选。\\n\",\"name\":\"references/log-correlation.md\"},{\"content\":\"# 检验与报告\\n\\n## 会话结构\\n\\n- `request`：现象原文、预期、可选原单引用、用户约束；未知字段不补造。\\n- `sources[]`：路径/来源标识、版本、读取器版本、实际查询条件、设备/执行/时间范围、状态和覆盖、原始定位。\\n- `associations[]`：两侧来源与版本、执行/目标依据、时钟对齐、事件匹配、冲突或缺口。\\n- `hypotheses[]`：会话内标识、解释目标/范围、机制描述、提出依据、知识引用、适用性、支持/反证、`assessment`、确认依据、因果角色与下一步。\\n- `check_runs[]`：检查目标、真实入口及版本、输入来源/版本、参数、输出和定位、覆盖、执行状态、对各候选的解释。手工核验保留方法，不能伪装脚本调用。\\n\\n这些是临时对象或普通报告文件，不是 UModel EntitySet。按需保存到宿主任务产物目录，不要求另建分析编号，也不复制整包日志。\\n\\n## 判定规则\\n\\n分别记录适用性 `applicable|not_applicable|unknown`、执行状态 `ready|waiting_context|done|failed`、候选判断 `supported|refuted|undetermined`。因果确认 `unconfirmed|confirmed` 及其依据单独记录，并区分根因、触发和贡献因素。\\n\\n候选被反驳需要明确反驳判据、满足的适用条件、足够的数据覆盖和可回读观测。没有检查脚本、脚本异常退出、返回 false、搜索未命中或部分读取都不自动满足这些条件。支持某个机制也不等于它解释了本次失败；须核对因果链与解释目标。\\n\\n候选集可扩展，允许多因素并存。一项检查可以区分多个候选；按区分价值、可用输入、成本和副作用选下一步，不固定按目录顺序排除，也不编造概率。补入新资料后重新核验受影响结论，保留旧版本与判断依据。\\n\\n## 报告最少内容\\n\\n先回答已能确认什么，再列当前观察、候选及支持/反证、来源/事件关联状态、覆盖缺口与下一步。资料不足可以结束为“现象已观察、原因未定”。Wiki 知识保留 source/page/revision/section；代码保留仓库、实际 commit、入口及本地修改状态；日志保留实际消息/行/字段定位。\\n\\n不要因问题单关闭、相似案例命中或其他候选被排除而自动确认根因。经验沉淀仅准备有来源的待审建议，允许新增、更新、补链接或零页面，发布遵循目标 Wiki 已有流程。\\n\",\"name\":\"references/analysis-contract.md\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst roles = ['ue_log_query', 'base_station_log_query', 'wiki_search', 'wiki_read', 'analysis_repository'];\\nfunction resolveBindings(config) {\\n  if (!config || config.version !== 1) throw new Error('Expected binding configuration version 1');\\n  return roles.map(role =\\u003e {\\n    const binding = config[role];\\n    const expectedKind = role.endsWith('_log_query') ? 'skill' : role.startsWith('wiki_') ? 'mcp' : 'repository';\\n    const required = expectedKind === 'skill' ? ['name', 'contract_ref'] : expectedKind === 'mcp' ? ['server', 'tool', 'contract_ref'] : ['url', 'ref', 'index_path'];\\n    const reasons = [];\\n    if (!binding || binding.kind !== expectedKind) reasons.push('missing_or_wrong_kind');\\n    if (binding?.status !== 'ready') reasons.push('binding_not_ready');\\n    for (const field of required) if (typeof binding?.[field] !== 'string' || !binding[field].trim()) reasons.push('missing_' + field);\\n    if (binding \\u0026\\u0026 required.some(f =\\u003e /example\\\\.invalid|fixture:\\\\/\\\\//i.test(binding[f] || ''))) reasons.push('synthetic_reference');\\n    if (role.startsWith('wiki_') \\u0026\\u0026 config.wiki_search?.status === 'ready' \\u0026\\u0026 config.wiki_read?.status === 'ready'\\n      \\u0026\\u0026 config.wiki_search.server?.trim() !== config.wiki_read.server?.trim()) reasons.push('wiki_must_use_one_mcp_server');\\n    if (expectedKind === 'repository' \\u0026\\u0026 binding?.index_path \\u0026\\u0026 (/^(?:[a-z]:|[\\\\\\\\/])/i.test(binding.index_path) || binding.index_path.split(/[\\\\\\\\/]/).includes('..'))) reasons.push('index_path_outside_repository');\\n    return {role, status: reasons.length ? 'blocked' : 'configured', reasons, host_verification_required: true};\\n  });\\n}\\nmodule.exports = {resolveBindings};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify({bindings: resolveBindings(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), external_calls: 0}, null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/resolve-bindings.cjs\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst assert = require('node:assert/strict');\\nconst nonempty = x =\\u003e typeof x === 'string' \\u0026\\u0026 !!x.trim();\\nconst refs = x =\\u003e Array.isArray(x) \\u0026\\u0026 x.length \\u003e 0 \\u0026\\u0026 x.every(nonempty);\\nconst identityKey = x =\\u003e x \\u0026\\u0026 nonempty(x.namespace) \\u0026\\u0026 nonempty(x.value) ? JSON.stringify([x.namespace, x.value]) : null;\\nconst evidencedIdentity = x =\\u003e identityKey(x) \\u0026\\u0026 refs(x.evidence_refs);\\nconst side = source =\\u003e source.source_kind === 'ue' ? 'ue' : ['base_station', 'base_station_excel'].includes(source.source_kind) ? 'base_station' : null;\\n\\nfunction compareIdentity(a, b) {\\n  if (!evidencedIdentity(a) || !evidencedIdentity(b)) return 'unknown';\\n  if (a.namespace !== b.namespace) return 'unknown';\\n  return a.value === b.value ? 'verified' : 'conflicting';\\n}\\nfunction versionsMatch(record, left, right) {\\n  return nonempty(left.source_version) \\u0026\\u0026 nonempty(right.source_version)\\n    \\u0026\\u0026 record.source_versions?.[left.source_id] === left.source_version\\n    \\u0026\\u0026 record.source_versions?.[right.source_id] === right.source_version;\\n}\\nfunction mappedTarget(left, right, mappings) {\\n  return mappings.some(m =\\u003e Array.isArray(m.source_ids) \\u0026\\u0026 m.source_ids.length === 2\\n    \\u0026\\u0026 m.source_ids[0] === left.source_id \\u0026\\u0026 m.source_ids[1] === right.source_id\\n    \\u0026\\u0026 versionsMatch(m, left, right) \\u0026\\u0026 refs(m.evidence_refs)\\n    \\u0026\\u0026 identityKey(m.left_identity) !== null \\u0026\\u0026 identityKey(m.right_identity) !== null\\n    \\u0026\\u0026 identityKey(m.left_identity) === identityKey(left.identity?.target)\\n    \\u0026\\u0026 identityKey(m.right_identity) === identityKey(right.identity?.target));\\n}\\nfunction eventKey(event) {\\n  const key = event.match_key;\\n  if (!key || ![key.namespace, key.scope, key.value].every(nonempty) || !refs(event.key_evidence_refs)) return null;\\n  return JSON.stringify([key.namespace, key.scope, key.value]);\\n}\\nfunction validateSource(source) {\\n  assert(nonempty(source.source_id), 'Each source needs source_id');\\n  assert(side(source), 'Unsupported source_kind: ' + source.source_kind);\\n  assert(source.events === undefined || Array.isArray(source.events), 'events must be an array');\\n  const ids = new Set();\\n  for (const e of source.events || []) {\\n    assert(nonempty(e.event_id) \\u0026\\u0026 nonempty(e.locator), 'Events require event_id and locator');\\n    assert(!ids.has(e.event_id), 'Duplicate event_id in source ' + source.source_id); ids.add(e.event_id);\\n    assert(e.timestamp_ms === undefined || Number.isFinite(e.timestamp_ms), 'timestamp_ms must be a finite number');\\n  }\\n}\\nfunction timeDifference(a, b, left, right, alignments) {\\n  const candidates = alignments.filter(c =\\u003e c.from_source === left.source_id \\u0026\\u0026 c.to_source === right.source_id\\n    \\u0026\\u0026 versionsMatch(c, left, right) \\u0026\\u0026 refs(c.evidence_refs)\\n    \\u0026\\u0026 [c.offset_ms, c.uncertainty_ms, c.valid_from_ms, c.valid_to_ms].every(Number.isFinite)\\n    \\u0026\\u0026 c.uncertainty_ms \\u003e= 0 \\u0026\\u0026 c.valid_from_ms \\u003c= c.valid_to_ms\\n    \\u0026\\u0026 Number.isFinite(a.timestamp_ms) \\u0026\\u0026 Number.isFinite(b.timestamp_ms)\\n    \\u0026\\u0026 a.timestamp_ms \\u003e= c.valid_from_ms \\u0026\\u0026 a.timestamp_ms \\u003c= c.valid_to_ms);\\n  if (candidates.length !== 1) return {status: candidates.length \\u003e 1 ? 'ambiguous_alignment' : 'unavailable'};\\n  const c = candidates[0], delta = b.timestamp_ms - (a.timestamp_ms + c.offset_ms);\\n  return {status: 'aligned', delta_ms: delta, interval_ms: [delta - c.uncertainty_ms, delta + c.uncertainty_ms], evidence_refs: c.evidence_refs};\\n}\\nfunction correlatePair(left, right, input) {\\n  const collection = compareIdentity(left.identity?.collection, right.identity?.collection);\\n  const execution = compareIdentity(left.identity?.execution, right.identity?.execution);\\n  let target = compareIdentity(left.identity?.target, right.identity?.target);\\n  const targetMapped = mappedTarget(left, right, input.target_mappings || []);\\n  // An explicit mapping can bridge different namespaces, but must not conceal a conflict within one namespace.\\n  if (target === 'unknown' \\u0026\\u0026 targetMapped) target = 'verified';\\n  const status = execution === 'conflicting' || target === 'conflicting' ? 'conflicting'\\n    : execution === 'verified' \\u0026\\u0026 target === 'verified' ? 'verified' : 'candidate';\\n  const result = {source_ids: [left.source_id, right.source_id], source_versions: [left.source_version || null, right.source_version || null],\\n    status, collection, execution, target, target_mapping_used: target === 'verified' \\u0026\\u0026 targetMapped,\\n    event_pairs: [], unmatched_event_ids: [], ambiguous_keys: [], gaps: []};\\n  if (execution !== 'verified') result.gaps.push('execution_not_verified');\\n  if (target !== 'verified') result.gaps.push('target_not_verified');\\n  if (collection === 'conflicting') result.gaps.push('different_collections');\\n  if (!nonempty(left.source_version) || !nonempty(right.source_version)) result.gaps.push('source_version_missing');\\n  if (status !== 'verified' || result.gaps.includes('source_version_missing')) return result;\\n  const groups = [new Map(), new Map()];\\n  [left, right].forEach((s, i) =\\u003e {\\n    for (const event of s.events || []) {\\n      const key = eventKey(event);\\n      if (!key) { result.unmatched_event_ids.push({source_id: s.source_id, event_id: event.event_id, reason: 'no_scoped_key'}); continue; }\\n      if (!groups[i].has(key)) groups[i].set(key, []);\\n      groups[i].get(key).push(event);\\n    }\\n  });\\n  for (const key of new Set([...groups[0].keys(), ...groups[1].keys()])) {\\n    const a = groups[0].get(key) || [], b = groups[1].get(key) || [];\\n    if (a.length \\u003e 1 || b.length \\u003e 1) {\\n      result.ambiguous_keys.push({match_key: JSON.parse(key), left_event_ids: a.map(e =\\u003e e.event_id), right_event_ids: b.map(e =\\u003e e.event_id)});\\n    } else if (a.length === 1 \\u0026\\u0026 b.length === 1) {\\n      result.event_pairs.push({left_event_id: a[0].event_id, right_event_id: b[0].event_id,\\n        locators: [a[0].locator, b[0].locator], match_key: JSON.parse(key),\\n        time: timeDifference(a[0], b[0], left, right, input.clock_alignments || [])});\\n    } else {\\n      for (const [events, source] of [[a, left], [b, right]]) for (const e of events)\\n        result.unmatched_event_ids.push({source_id: source.source_id, event_id: e.event_id, reason: 'no_counterpart_in_supplied_results'});\\n    }\\n  }\\n  return result;\\n}\\nfunction correlateLogs(input) {\\n  assert(input \\u0026\\u0026 Array.isArray(input.sources), 'sources must be an array');\\n  for (const key of ['target_mappings', 'clock_alignments']) assert(input[key] === undefined || Array.isArray(input[key]), key + ' must be an array');\\n  input.sources.forEach(validateSource);\\n  assert.equal(new Set(input.sources.map(s =\\u003e s.source_id)).size, input.sources.length, 'Duplicate source_id');\\n  const ue = input.sources.filter(s =\\u003e side(s) === 'ue'), bs = input.sources.filter(s =\\u003e side(s) === 'base_station');\\n  assert(ue.length * bs.length \\u003c= 100, 'Narrow the selected sources before comparing more than 100 pairs');\\n  return {pairs: ue.flatMap(a =\\u003e bs.map(b =\\u003e correlatePair(a, b, input))),\\n    gaps: [...(!ue.length ? ['ue_source_missing'] : []), ...(!bs.length ? ['base_station_source_missing'] : [])],\\n    external_calls: 0, graph_writes: 0, root_cause_confirmed: false};\\n}\\nmodule.exports = {correlateLogs, compareIdentity};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify(correlateLogs(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/correlate-logs.cjs\"}]"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q16",
+      "title": "未知侧只发现主 Skill",
+      "request": {
+        "query": ".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()",
+        "entity_data": {
+          "header": [
+            "source_kind"
+          ],
+          "data": [
+            [
+              "unknown"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "contains": [
+          {
+            "skill_name": "non-problem-analysis"
+          }
+        ],
+        "absent": [
+          {
+            "skill_name": "query-ue-logs"
+          },
+          {
+            "skill_name": "query-base-station-logs"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "skill_id": "non_problem@runbook_set@non_problem.analysis.methods@skills@non-problem-analysis",
+          "skill_name": "non-problem-analysis",
+          "display_name": "非问题分析",
+          "description": "宿主启动，查询两侧日志，关联证据并检验候选；外部入口按统一配置解析。",
+          "license": "",
+          "compatibility": "",
+          "allowed_tools": "",
+          "skill_url": "",
+          "priority": "0",
+          "metadata": "{\"binding_ref\":\"skills/non-problem-analysis/references/access-bindings.json\",\"execution_enabled\":\"true\",\"execution_owner\":\"host\",\"external_bindings\":\"host_resolution_required\",\"graph_writes\":\"none\",\"implementation_status\":\"implemented\",\"package_version\":\"1.0.0\"}",
+          "tags": "null",
+          "files": "[{\"content\":\"---\\nname: non-problem-analysis\\ndescription: 分析 UE 通信测试现象，查询 UE 和基站日志，核对跨日志关联，结合 LLM Wiki 与根因检查脚本检验候选原因。接受现象、日志路径或可选问题单引用；不要求创建问题或问题单实体，不自动发布知识或执行现场变更。\\n---\\n\\n# 非问题分析\\n\\n从宿主直接启动。以当前现象和可读取资料为输入，在会话中维护来源、候选和检查记录；不调用 EntityStore 建立问题、问题单、分析、候选或证据实体。“非问题”是场景名称，不预设最终归属，也不排除 UE 缺陷。\\n\\n## 按需读取\\n\\n- 首次使用或入口不可用：[绑定与方法发现](references/access.md)，配置入口在 [access-bindings.json](references/access-bindings.json)。\\n- 要关联两侧资料、消息或计算时延：[日志关联契约](references/log-correlation.md)。\\n- 要组织候选、执行脚本或输出结果：[检验与报告](references/analysis-contract.md)。\\n\\n所有相对路径以当前 Skill 所在目录为基准，不以用户工作目录为基准。脚本仅处理传入的结构化结果，不替代实际日志查询 Skill。\\n\\n## 工作流程\\n\\n1. **建立解释目标。** 提取现象原文、预期行为、可用日志位置和已知执行/设备/版本范围。原问题单可只读取回，其结论保留为来源判断。缺少问题单不阻塞；缺少预期时可描述观测，不先判缺陷。\\n2. **解析真实入口。** 读取绑定文件，核对当前宿主实际可发现的 Skill/MCP 及契约。UE 和基站使用各自查询 Skill，不默认基站日志是 Excel，也不以新建读取器替代已有能力。`placeholder`、空名称或宿主不可见时说明阻塞，继续独立分支，不执行猜测命令。\\n3. **分别取得来源概要。** 按两个 Skill 的真实参数读取来源版本、采集/执行标识、被分析 UE 身份、时基、覆盖和定位能力；操作名称只是需求，不凭本文虚构同名 API。保留各工具原始结果与字段映射，多个候选文件不混合。\\n4. **关联资料后再关联事件。** 使用日志关联契约区分同次执行、同一目标 UE、时钟对齐和同一事件。相邻目录、相近时间、相同消息名称只是候选线索。需要确定性检查时调用 `node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`；结果不确认根因，不强制入图。\\n5. **发现适用知识与检查。** 有 UModel 时按 access.md 读取模型、分类和方法；未匹配分类仍可按现象与适用条件检索 Wiki。统一知识库中分别读取案例和机制页，保存精确位置和版本。案例相似度不是当前因果证据。脚本须按实际仓库、入口、commit、适用条件和输入输出契约选择，不能按目录名认定原因。\\n6. **迭代检验。** 在会话 `hypotheses[]` 中记录解释、提出依据、适用性、支持/反证、未决条件与下一步；按检验契约选择有区分力的检查。一次检查可影响多个候选，分别解释；返回 false、执行失败、部分覆盖或零命中不得直接排除。无适用脚本时允许人工核验、补取资料或保持未决。\\n7. **形成可回读结果。** 输出观测、候选判断、确认依据与因果角色、未覆盖范围和下一步。保留来源版本、消息/行/字段定位、实际查询条件、工具/脚本版本；请求需要续查或文件交付时才保存上下文和报告。不得自动挑选最后剩余候选，也不得自动发布 Wiki。\\n\\n## 执行边界\\n\\n- UModel 返回声明、引用或查询结果，不替宿主执行日志 Skill。主 Skill 的启动不依赖查询自身。\\n- 绑定文件是宿主外部能力的配置来源。模型中 `query-ue-logs` / `query-base-station-logs` 是能力目录键，不是承诺存在的宿主 Skill 名称。\\n- 保留零命中、部分读取、失败、缺权限/配置的区别。原始日志未读到时不生成观测或“未发生”的结论。\\n- 查询已授权资料可以按计划继续；修改配置、重放、设备操作和脚本的写入副作用需要对应任务授权，不由方法发现自动触发。\\n- 满足解释目标或达到约定投入边界时结束；工具或资料缺失返回已完成部分及精确缺口。每个瞬时读取失败最多重试一次，无配置/权限不反复调用。\\n\",\"name\":\"SKILL.md\"},{\"content\":\"# 绑定与方法发现\\n\\n## 唯一外部绑定入口\\n\\n编辑本目录的 `access-bindings.json`。这是用户明确保留的占位配置，所有外部入口初始 `status=placeholder`。填入真实值并核对契约后改为 `ready`；不要修改 Skill 正文中的能力目录键来冒充绑定。模型内嵌包不复制可变绑定值：若宿主临时解包后本目录没有该文件，按 Skill 元数据 `binding_ref` 从当前 UModel 项目根目录定位原文件，或使用宿主明确指定的同一配置路径；找不到就报告缺少绑定，不另造默认副本。修改该文件不需要重新生成模型。\\n\\n| 配置项 | 需要填写 |\\n|---|---|\\n| `ue_log_query`、`base_station_log_query` | 宿主中的实际 Skill 名称及可读取契约位置 |\\n| `wiki_search`、`wiki_read` | 同一知识服务的真实 MCP server/tool 及契约位置；搜索和正文读取分别绑定 |\\n| `analysis_repository` | 实际 URL、参考 ref、检查脚本索引相对路径；执行时另固定 resolved commit |\\n| `umodel` | 实际服务地址、工作区和领域；当前默认值仅用于本项目本机空间 |\\n\\n辅助检查：`node scripts/resolve-bindings.cjs references/access-bindings.json`。它检查配置是否足以尝试解析，不验证宿主安装、网络、权限或真实数据；`configured` 不等于已连接。缺失项精确返回 `blocked`，不会发出调用。\\n\\nSkill 名称按当前宿主目录匹配，读取其真实 SKILL.md 后按该实现执行；相同名称多处出现时核对命名空间和版本。MCP 参数按当前工具 schema 构造，不能把本 Skill 的内部 `SourceRef` 整体作为外部工具入参。\\n\\n代码仓按已授权范围读取；检查索引说明入口、所需输入、适用故障分类、预期观测、支持/反驳判据及读写副作用。固定 commit 后再执行已选入口，不执行检索结果中的任意命令。无索引时可定位已有文档/入口并核验契约，不根据文件名补造参数。\\n\\n## UModel 查询\\n\\n通过公共 Query Service 或宿主已连接的 UModel MCP 查询；REST 为 `POST /api/v1/query/{workspace}/execute`。模型的输入目录键与实际宿主绑定分开。默认工作区不正确时使用用户/宿主配置，不跨空间扫描。\\n\\n```spl\\n.umodel with(domain='non_problem') | limit 100\\n```\\n\\n类型方法发现不要求日志实例：\\n\\n```spl\\n.entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills([], true)\\n```\\n\\n可随 QueryRequest 传入表格形状的 `entity_data`，用于绑定过滤；类型在查询中指定。例如：\\n\\n```json\\n{\\\"query\\\":\\\".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()\\\",\\\"entity_data\\\":{\\\"header\\\":[\\\"source_kind\\\"],\\\"data\\\":[[\\\"ue\\\"]]}}\\n```\\n\\n模型将 UE 查询绑定到 `source_kind='ue'`，基站查询绑定到 `base_station` 或兼容的 `base_station_excel`。没有上下文时目录可能返回多个候选，宿主仍须按日志侧和绑定角色核对，不能任意调用。`entity_data` 不会自动写入 EntityStore。旧模拟记录的 `access_method=excel_reader_planned` 只保留历史值，实际调用始终按本绑定文件解析，不能据此新建或执行读取器。\\n\\n读取分类/资源/脚本实例使用 `.entity`，已入图的明确关系使用 `.topo`。示例的 `SYN-` 实例和 `example.invalid` URL 只用于验证，不是业务资料。真实分析可以只使用类型目录和绑定文件，不写任何实例。\\n\\n`non_problem.analysis.methods` 包含主 Skill 的实际包；UE、基站查询目录仅声明能力角色，通过本绑定文件映射真实实现。修改外部绑定后不需要改内部目录键；若更改主 Skill 包内容，运行示例的 `build-pack.mjs` 并通过明确的迁移更新目录中的内嵌版本。\\n\",\"name\":\"references/access.md\"},{\"content\":\"# UE 与基站日志关联\\n\\n关联分四层，不能用一层的成功替代另一层：\\n\\n1. **资料范围**：是否属于同一次执行/采集。目录相邻或文件名相似只用于发现候选；真实采集清单、执行标识及其来源用于核实。不同采集文件可属于同一次执行。\\n2. **目标身份**：基站资料可能包含多个 UE；需要确认其中哪个上下文对应本次 UE。UE 与基站设备本身的设备号不应相等；需要比较的是同一被分析 UE 的身份。标识不同必须有工具或原始记录给出的显式映射。\\n3. **时钟关系**：保留原始时间、时基、归一化单位和来源。偏移只能来自共同锚点或可信同步元信息，必须有适用区间、不确定度和两侧来源版本。UTC 格式或“时间很近”不证明已同步。\\n4. **事件关系**：在已核实执行/目标范围内，用有作用域的关联键核对两侧事件。事务号/序列号可能复用，必须包含会话/过程等作用域；仅有消息名称不够。重复匹配保留歧义，不默认取最近时间戳。\\n\\n一次查询没有匹配只能报告“在本次读取范围未找到”；缺文件、解析失败、截断或观察窗口不足不能证明事件不存在。共同事件身份成立但无时钟对齐时，可报告关联，但不能给出跨源时延。\\n\\n## 规范化输入\\n\\n由宿主依据真实查询 Skill 返回值构造，保留原始字段映射。以下是本地辅助脚本契约，不是两个外部 Skill 的既有 API。\\n\\n```json\\n{\\n  \\\"sources\\\": [\\n    {\\n      \\\"source_id\\\": \\\"ue-source\\\",\\n      \\\"source_kind\\\": \\\"ue\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {\\n        \\\"execution\\\": {\\\"namespace\\\": \\\"actual-run-namespace\\\", \\\"value\\\": \\\"actual-run-id\\\", \\\"evidence_refs\\\": [\\\"actual-metadata-location\\\"]},\\n        \\\"target\\\": {\\\"namespace\\\": \\\"actual-ue-mapping-namespace\\\", \\\"value\\\": \\\"actual-ue-id\\\", \\\"evidence_refs\\\": [\\\"actual-mapping-location\\\"]}\\n      },\\n      \\\"events\\\": []\\n    },\\n    {\\n      \\\"source_id\\\": \\\"bs-source\\\",\\n      \\\"source_kind\\\": \\\"base_station\\\",\\n      \\\"source_version\\\": \\\"actual-source-revision\\\",\\n      \\\"identity\\\": {},\\n      \\\"events\\\": []\\n    }\\n  ],\\n  \\\"target_mappings\\\": [],\\n  \\\"clock_alignments\\\": []\\n}\\n```\\n\\n示意字符串必须替换为实际返回值；未知身份留缺口。`identity.collection` 可选，结构与 execution 相同。所有身份带命名空间，避免不同采集工具的同名编号碰撞。目标范围可由查询 Skill 先过滤到一个 UE；多 UE 文件须分别提交带定位的逻辑来源视图，而不是给整个文件指定一个 UE。\\n\\n当两侧目标标识不同，用 `target_mappings[]` 明确提供 `source_ids`、两侧 `source_versions`、完整的 `left_identity` / `right_identity`（namespace/value）及 `evidence_refs`。它只解决目标身份映射，不覆盖执行冲突；用户选中了两个文件只确定选择范围，不构成这种映射。\\n\\n`events[]` 每项包含唯一 `event_id`、`locator`、可选 `timestamp_ms`，以及可选 `match_key={namespace,scope,value}` 和 `key_evidence_refs`。这些关联键必须是查询结果或有依据的规范化结果，不由消息名称/时间猜造。辅助脚本仅对同一键在每侧恰有一项时生成事件配对，其他情况返回歧义或未匹配；观测的发送/接收角色及业务含义仍需宿主核对。\\n\\n`clock_alignments[]` 每项包含 `from_source`、`to_source`、对应 `source_versions`、`offset_ms`、`uncertainty_ms`、`valid_from_ms`、`valid_to_ms`、`evidence_refs`。约定 `目标时基时间 = 来源时基时间 + offset_ms`，只在来源时间适用区间计算 `目标事件时间 - 已换算来源事件时间` 的区间。该值是时间差，不自动称为网络时延或因果顺序。补入资料、修改版本或离开有效区间时重新核验。\\n\\n执行：`node scripts/correlate-logs.cjs \\u003cinput.json\\u003e`。辅助脚本输出 `verified|candidate|conflicting` 的来源配对、逐层依据、事件匹配与时钟状态。`verified` 仅指执行与目标身份已被输入证据支持，不确认任何根因，也不验证输入工具是否如实读取；宿主负责原始证据回读。\\n\\n所有关联结果放在本次会话/报告中，不把某次判断写成日志文件的全局属性，也不新增分析、采集批次或证据实体来强制承载它。可复用日志索引上的采集/执行字段只帮助找候选。\\n\",\"name\":\"references/log-correlation.md\"},{\"content\":\"# 检验与报告\\n\\n## 会话结构\\n\\n- `request`：现象原文、预期、可选原单引用、用户约束；未知字段不补造。\\n- `sources[]`：路径/来源标识、版本、读取器版本、实际查询条件、设备/执行/时间范围、状态和覆盖、原始定位。\\n- `associations[]`：两侧来源与版本、执行/目标依据、时钟对齐、事件匹配、冲突或缺口。\\n- `hypotheses[]`：会话内标识、解释目标/范围、机制描述、提出依据、知识引用、适用性、支持/反证、`assessment`、确认依据、因果角色与下一步。\\n- `check_runs[]`：检查目标、真实入口及版本、输入来源/版本、参数、输出和定位、覆盖、执行状态、对各候选的解释。手工核验保留方法，不能伪装脚本调用。\\n\\n这些是临时对象或普通报告文件，不是 UModel EntitySet。按需保存到宿主任务产物目录，不要求另建分析编号，也不复制整包日志。\\n\\n## 判定规则\\n\\n分别记录适用性 `applicable|not_applicable|unknown`、执行状态 `ready|waiting_context|done|failed`、候选判断 `supported|refuted|undetermined`。因果确认 `unconfirmed|confirmed` 及其依据单独记录，并区分根因、触发和贡献因素。\\n\\n候选被反驳需要明确反驳判据、满足的适用条件、足够的数据覆盖和可回读观测。没有检查脚本、脚本异常退出、返回 false、搜索未命中或部分读取都不自动满足这些条件。支持某个机制也不等于它解释了本次失败；须核对因果链与解释目标。\\n\\n候选集可扩展，允许多因素并存。一项检查可以区分多个候选；按区分价值、可用输入、成本和副作用选下一步，不固定按目录顺序排除，也不编造概率。补入新资料后重新核验受影响结论，保留旧版本与判断依据。\\n\\n## 报告最少内容\\n\\n先回答已能确认什么，再列当前观察、候选及支持/反证、来源/事件关联状态、覆盖缺口与下一步。资料不足可以结束为“现象已观察、原因未定”。Wiki 知识保留 source/page/revision/section；代码保留仓库、实际 commit、入口及本地修改状态；日志保留实际消息/行/字段定位。\\n\\n不要因问题单关闭、相似案例命中或其他候选被排除而自动确认根因。经验沉淀仅准备有来源的待审建议，允许新增、更新、补链接或零页面，发布遵循目标 Wiki 已有流程。\\n\",\"name\":\"references/analysis-contract.md\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst roles = ['ue_log_query', 'base_station_log_query', 'wiki_search', 'wiki_read', 'analysis_repository'];\\nfunction resolveBindings(config) {\\n  if (!config || config.version !== 1) throw new Error('Expected binding configuration version 1');\\n  return roles.map(role =\\u003e {\\n    const binding = config[role];\\n    const expectedKind = role.endsWith('_log_query') ? 'skill' : role.startsWith('wiki_') ? 'mcp' : 'repository';\\n    const required = expectedKind === 'skill' ? ['name', 'contract_ref'] : expectedKind === 'mcp' ? ['server', 'tool', 'contract_ref'] : ['url', 'ref', 'index_path'];\\n    const reasons = [];\\n    if (!binding || binding.kind !== expectedKind) reasons.push('missing_or_wrong_kind');\\n    if (binding?.status !== 'ready') reasons.push('binding_not_ready');\\n    for (const field of required) if (typeof binding?.[field] !== 'string' || !binding[field].trim()) reasons.push('missing_' + field);\\n    if (binding \\u0026\\u0026 required.some(f =\\u003e /example\\\\.invalid|fixture:\\\\/\\\\//i.test(binding[f] || ''))) reasons.push('synthetic_reference');\\n    if (role.startsWith('wiki_') \\u0026\\u0026 config.wiki_search?.status === 'ready' \\u0026\\u0026 config.wiki_read?.status === 'ready'\\n      \\u0026\\u0026 config.wiki_search.server?.trim() !== config.wiki_read.server?.trim()) reasons.push('wiki_must_use_one_mcp_server');\\n    if (expectedKind === 'repository' \\u0026\\u0026 binding?.index_path \\u0026\\u0026 (/^(?:[a-z]:|[\\\\\\\\/])/i.test(binding.index_path) || binding.index_path.split(/[\\\\\\\\/]/).includes('..'))) reasons.push('index_path_outside_repository');\\n    return {role, status: reasons.length ? 'blocked' : 'configured', reasons, host_verification_required: true};\\n  });\\n}\\nmodule.exports = {resolveBindings};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify({bindings: resolveBindings(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), external_calls: 0}, null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/resolve-bindings.cjs\"},{\"content\":\"#!/usr/bin/env node\\n'use strict';\\nconst fs = require('node:fs');\\nconst assert = require('node:assert/strict');\\nconst nonempty = x =\\u003e typeof x === 'string' \\u0026\\u0026 !!x.trim();\\nconst refs = x =\\u003e Array.isArray(x) \\u0026\\u0026 x.length \\u003e 0 \\u0026\\u0026 x.every(nonempty);\\nconst identityKey = x =\\u003e x \\u0026\\u0026 nonempty(x.namespace) \\u0026\\u0026 nonempty(x.value) ? JSON.stringify([x.namespace, x.value]) : null;\\nconst evidencedIdentity = x =\\u003e identityKey(x) \\u0026\\u0026 refs(x.evidence_refs);\\nconst side = source =\\u003e source.source_kind === 'ue' ? 'ue' : ['base_station', 'base_station_excel'].includes(source.source_kind) ? 'base_station' : null;\\n\\nfunction compareIdentity(a, b) {\\n  if (!evidencedIdentity(a) || !evidencedIdentity(b)) return 'unknown';\\n  if (a.namespace !== b.namespace) return 'unknown';\\n  return a.value === b.value ? 'verified' : 'conflicting';\\n}\\nfunction versionsMatch(record, left, right) {\\n  return nonempty(left.source_version) \\u0026\\u0026 nonempty(right.source_version)\\n    \\u0026\\u0026 record.source_versions?.[left.source_id] === left.source_version\\n    \\u0026\\u0026 record.source_versions?.[right.source_id] === right.source_version;\\n}\\nfunction mappedTarget(left, right, mappings) {\\n  return mappings.some(m =\\u003e Array.isArray(m.source_ids) \\u0026\\u0026 m.source_ids.length === 2\\n    \\u0026\\u0026 m.source_ids[0] === left.source_id \\u0026\\u0026 m.source_ids[1] === right.source_id\\n    \\u0026\\u0026 versionsMatch(m, left, right) \\u0026\\u0026 refs(m.evidence_refs)\\n    \\u0026\\u0026 identityKey(m.left_identity) !== null \\u0026\\u0026 identityKey(m.right_identity) !== null\\n    \\u0026\\u0026 identityKey(m.left_identity) === identityKey(left.identity?.target)\\n    \\u0026\\u0026 identityKey(m.right_identity) === identityKey(right.identity?.target));\\n}\\nfunction eventKey(event) {\\n  const key = event.match_key;\\n  if (!key || ![key.namespace, key.scope, key.value].every(nonempty) || !refs(event.key_evidence_refs)) return null;\\n  return JSON.stringify([key.namespace, key.scope, key.value]);\\n}\\nfunction validateSource(source) {\\n  assert(nonempty(source.source_id), 'Each source needs source_id');\\n  assert(side(source), 'Unsupported source_kind: ' + source.source_kind);\\n  assert(source.events === undefined || Array.isArray(source.events), 'events must be an array');\\n  const ids = new Set();\\n  for (const e of source.events || []) {\\n    assert(nonempty(e.event_id) \\u0026\\u0026 nonempty(e.locator), 'Events require event_id and locator');\\n    assert(!ids.has(e.event_id), 'Duplicate event_id in source ' + source.source_id); ids.add(e.event_id);\\n    assert(e.timestamp_ms === undefined || Number.isFinite(e.timestamp_ms), 'timestamp_ms must be a finite number');\\n  }\\n}\\nfunction timeDifference(a, b, left, right, alignments) {\\n  const candidates = alignments.filter(c =\\u003e c.from_source === left.source_id \\u0026\\u0026 c.to_source === right.source_id\\n    \\u0026\\u0026 versionsMatch(c, left, right) \\u0026\\u0026 refs(c.evidence_refs)\\n    \\u0026\\u0026 [c.offset_ms, c.uncertainty_ms, c.valid_from_ms, c.valid_to_ms].every(Number.isFinite)\\n    \\u0026\\u0026 c.uncertainty_ms \\u003e= 0 \\u0026\\u0026 c.valid_from_ms \\u003c= c.valid_to_ms\\n    \\u0026\\u0026 Number.isFinite(a.timestamp_ms) \\u0026\\u0026 Number.isFinite(b.timestamp_ms)\\n    \\u0026\\u0026 a.timestamp_ms \\u003e= c.valid_from_ms \\u0026\\u0026 a.timestamp_ms \\u003c= c.valid_to_ms);\\n  if (candidates.length !== 1) return {status: candidates.length \\u003e 1 ? 'ambiguous_alignment' : 'unavailable'};\\n  const c = candidates[0], delta = b.timestamp_ms - (a.timestamp_ms + c.offset_ms);\\n  return {status: 'aligned', delta_ms: delta, interval_ms: [delta - c.uncertainty_ms, delta + c.uncertainty_ms], evidence_refs: c.evidence_refs};\\n}\\nfunction correlatePair(left, right, input) {\\n  const collection = compareIdentity(left.identity?.collection, right.identity?.collection);\\n  const execution = compareIdentity(left.identity?.execution, right.identity?.execution);\\n  let target = compareIdentity(left.identity?.target, right.identity?.target);\\n  const targetMapped = mappedTarget(left, right, input.target_mappings || []);\\n  // An explicit mapping can bridge different namespaces, but must not conceal a conflict within one namespace.\\n  if (target === 'unknown' \\u0026\\u0026 targetMapped) target = 'verified';\\n  const status = execution === 'conflicting' || target === 'conflicting' ? 'conflicting'\\n    : execution === 'verified' \\u0026\\u0026 target === 'verified' ? 'verified' : 'candidate';\\n  const result = {source_ids: [left.source_id, right.source_id], source_versions: [left.source_version || null, right.source_version || null],\\n    status, collection, execution, target, target_mapping_used: target === 'verified' \\u0026\\u0026 targetMapped,\\n    event_pairs: [], unmatched_event_ids: [], ambiguous_keys: [], gaps: []};\\n  if (execution !== 'verified') result.gaps.push('execution_not_verified');\\n  if (target !== 'verified') result.gaps.push('target_not_verified');\\n  if (collection === 'conflicting') result.gaps.push('different_collections');\\n  if (!nonempty(left.source_version) || !nonempty(right.source_version)) result.gaps.push('source_version_missing');\\n  if (status !== 'verified' || result.gaps.includes('source_version_missing')) return result;\\n  const groups = [new Map(), new Map()];\\n  [left, right].forEach((s, i) =\\u003e {\\n    for (const event of s.events || []) {\\n      const key = eventKey(event);\\n      if (!key) { result.unmatched_event_ids.push({source_id: s.source_id, event_id: event.event_id, reason: 'no_scoped_key'}); continue; }\\n      if (!groups[i].has(key)) groups[i].set(key, []);\\n      groups[i].get(key).push(event);\\n    }\\n  });\\n  for (const key of new Set([...groups[0].keys(), ...groups[1].keys()])) {\\n    const a = groups[0].get(key) || [], b = groups[1].get(key) || [];\\n    if (a.length \\u003e 1 || b.length \\u003e 1) {\\n      result.ambiguous_keys.push({match_key: JSON.parse(key), left_event_ids: a.map(e =\\u003e e.event_id), right_event_ids: b.map(e =\\u003e e.event_id)});\\n    } else if (a.length === 1 \\u0026\\u0026 b.length === 1) {\\n      result.event_pairs.push({left_event_id: a[0].event_id, right_event_id: b[0].event_id,\\n        locators: [a[0].locator, b[0].locator], match_key: JSON.parse(key),\\n        time: timeDifference(a[0], b[0], left, right, input.clock_alignments || [])});\\n    } else {\\n      for (const [events, source] of [[a, left], [b, right]]) for (const e of events)\\n        result.unmatched_event_ids.push({source_id: source.source_id, event_id: e.event_id, reason: 'no_counterpart_in_supplied_results'});\\n    }\\n  }\\n  return result;\\n}\\nfunction correlateLogs(input) {\\n  assert(input \\u0026\\u0026 Array.isArray(input.sources), 'sources must be an array');\\n  for (const key of ['target_mappings', 'clock_alignments']) assert(input[key] === undefined || Array.isArray(input[key]), key + ' must be an array');\\n  input.sources.forEach(validateSource);\\n  assert.equal(new Set(input.sources.map(s =\\u003e s.source_id)).size, input.sources.length, 'Duplicate source_id');\\n  const ue = input.sources.filter(s =\\u003e side(s) === 'ue'), bs = input.sources.filter(s =\\u003e side(s) === 'base_station');\\n  assert(ue.length * bs.length \\u003c= 100, 'Narrow the selected sources before comparing more than 100 pairs');\\n  return {pairs: ue.flatMap(a =\\u003e bs.map(b =\\u003e correlatePair(a, b, input))),\\n    gaps: [...(!ue.length ? ['ue_source_missing'] : []), ...(!bs.length ? ['base_station_source_missing'] : [])],\\n    external_calls: 0, graph_writes: 0, root_cause_confirmed: false};\\n}\\nmodule.exports = {correlateLogs, compareIdentity};\\nif (require.main === module) {\\n  try { console.log(JSON.stringify(correlateLogs(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), null, 2)); }\\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\\n}\\n\",\"name\":\"scripts/correlate-logs.cjs\"}]"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q17",
+      "title": "脚本跨分类复用",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (s {script_id: 'SYN-SCRIPT-001'})-[:``适用于``]->(f) RETURN f.category_id AS category_id`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "category_id": "SYN-FC-001"
+          },
+          {
+            "category_id": "SYN-FC-002"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "category_id": "SYN-FC-001"
+        },
+        {
+          "category_id": "SYN-FC-002"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q18",
+      "title": "脚本仓索引",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (s {script_id: 'SYN-SCRIPT-001'})-[:``实现于``]->(r) RETURN r.repository_id AS repository_id`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "repository_id": "SYN-REPO-001"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "repository_id": "SYN-REPO-001"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q19",
+      "title": "同一知识库入口",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (s {script_id: 'SYN-SCRIPT-001'})-[:``参考知识``]->(k) RETURN k.knowledge_base_id AS knowledge_base_id, k.binding_roles AS binding_roles`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "knowledge_base_id": "SYN-KB-001",
+            "binding_roles": "wiki_search,wiki_read"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "knowledge_base_id": "SYN-KB-001",
+          "binding_roles": "wiki_search,wiki_read"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q20",
+      "title": "分类映射非因果关系",
+      "request": {
+        "query": ".topo | graph-call cypher(`MATCH (t {type_id: 'SYN-PT-001'})-[:``映射到``]->(f) RETURN f.category_id AS category_id`)"
+      },
+      "expected": {
+        "rows": [
+          {
+            "category_id": "SYN-FC-001"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "category_id": "SYN-FC-001"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q21",
+      "title": "主分析指引",
+      "request": {
+        "query": ".umodel with(domain='non_problem', kind='runbook_set') | where name = 'non_problem.analysis.methods'"
+      },
+      "expected": {
+        "count": 1,
+        "contains": [
+          {
+            "spec.display_name.zh_cn": "非问题分析指引"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "kind": "runbook_set",
+          "domain": "non_problem",
+          "name": "non_problem.analysis.methods",
+          "version": "v1.0.0",
+          "spec": {
+            "display_name": {
+              "en_us": "Non-problem analysis guidance",
+              "zh_cn": "非问题分析指引"
+            },
+            "skills": [
+              {
+                "description": {
+                  "en_us": "Host-started analysis with separate log queries, correlation, and hypothesis checks; external access uses host bindings.",
+                  "zh_cn": "宿主启动，查询两侧日志，关联证据并检验候选；外部入口按统一配置解析。"
+                },
+                "display_name": {
+                  "en_us": "Non-problem analysis",
+                  "zh_cn": "非问题分析"
+                },
+                "files": [
+                  {
+                    "content": "---\nname: non-problem-analysis\ndescription: 分析 UE 通信测试现象，查询 UE 和基站日志，核对跨日志关联，结合 LLM Wiki 与根因检查脚本检验候选原因。接受现象、日志路径或可选问题单引用；不要求创建问题或问题单实体，不自动发布知识或执行现场变更。\n---\n\n# 非问题分析\n\n从宿主直接启动。以当前现象和可读取资料为输入，在会话中维护来源、候选和检查记录；不调用 EntityStore 建立问题、问题单、分析、候选或证据实体。“非问题”是场景名称，不预设最终归属，也不排除 UE 缺陷。\n\n## 按需读取\n\n- 首次使用或入口不可用：[绑定与方法发现](references/access.md)，配置入口在 [access-bindings.json](references/access-bindings.json)。\n- 要关联两侧资料、消息或计算时延：[日志关联契约](references/log-correlation.md)。\n- 要组织候选、执行脚本或输出结果：[检验与报告](references/analysis-contract.md)。\n\n所有相对路径以当前 Skill 所在目录为基准，不以用户工作目录为基准。脚本仅处理传入的结构化结果，不替代实际日志查询 Skill。\n\n## 工作流程\n\n1. **建立解释目标。** 提取现象原文、预期行为、可用日志位置和已知执行/设备/版本范围。原问题单可只读取回，其结论保留为来源判断。缺少问题单不阻塞；缺少预期时可描述观测，不先判缺陷。\n2. **解析真实入口。** 读取绑定文件，核对当前宿主实际可发现的 Skill/MCP 及契约。UE 和基站使用各自查询 Skill，不默认基站日志是 Excel，也不以新建读取器替代已有能力。`placeholder`、空名称或宿主不可见时说明阻塞，继续独立分支，不执行猜测命令。\n3. **分别取得来源概要。** 按两个 Skill 的真实参数读取来源版本、采集/执行标识、被分析 UE 身份、时基、覆盖和定位能力；操作名称只是需求，不凭本文虚构同名 API。保留各工具原始结果与字段映射，多个候选文件不混合。\n4. **关联资料后再关联事件。** 使用日志关联契约区分同次执行、同一目标 UE、时钟对齐和同一事件。相邻目录、相近时间、相同消息名称只是候选线索。需要确定性检查时调用 `node scripts/correlate-logs.cjs <input.json>`；结果不确认根因，不强制入图。\n5. **发现适用知识与检查。** 有 UModel 时按 access.md 读取模型、分类和方法；未匹配分类仍可按现象与适用条件检索 Wiki。统一知识库中分别读取案例和机制页，保存精确位置和版本。案例相似度不是当前因果证据。脚本须按实际仓库、入口、commit、适用条件和输入输出契约选择，不能按目录名认定原因。\n6. **迭代检验。** 在会话 `hypotheses[]` 中记录解释、提出依据、适用性、支持/反证、未决条件与下一步；按检验契约选择有区分力的检查。一次检查可影响多个候选，分别解释；返回 false、执行失败、部分覆盖或零命中不得直接排除。无适用脚本时允许人工核验、补取资料或保持未决。\n7. **形成可回读结果。** 输出观测、候选判断、确认依据与因果角色、未覆盖范围和下一步。保留来源版本、消息/行/字段定位、实际查询条件、工具/脚本版本；请求需要续查或文件交付时才保存上下文和报告。不得自动挑选最后剩余候选，也不得自动发布 Wiki。\n\n## 执行边界\n\n- UModel 返回声明、引用或查询结果，不替宿主执行日志 Skill。主 Skill 的启动不依赖查询自身。\n- 绑定文件是宿主外部能力的配置来源。模型中 `query-ue-logs` / `query-base-station-logs` 是能力目录键，不是承诺存在的宿主 Skill 名称。\n- 保留零命中、部分读取、失败、缺权限/配置的区别。原始日志未读到时不生成观测或“未发生”的结论。\n- 查询已授权资料可以按计划继续；修改配置、重放、设备操作和脚本的写入副作用需要对应任务授权，不由方法发现自动触发。\n- 满足解释目标或达到约定投入边界时结束；工具或资料缺失返回已完成部分及精确缺口。每个瞬时读取失败最多重试一次，无配置/权限不反复调用。\n",
+                    "name": "SKILL.md"
+                  },
+                  {
+                    "content": "# 绑定与方法发现\n\n## 唯一外部绑定入口\n\n编辑本目录的 `access-bindings.json`。这是用户明确保留的占位配置，所有外部入口初始 `status=placeholder`。填入真实值并核对契约后改为 `ready`；不要修改 Skill 正文中的能力目录键来冒充绑定。模型内嵌包不复制可变绑定值：若宿主临时解包后本目录没有该文件，按 Skill 元数据 `binding_ref` 从当前 UModel 项目根目录定位原文件，或使用宿主明确指定的同一配置路径；找不到就报告缺少绑定，不另造默认副本。修改该文件不需要重新生成模型。\n\n| 配置项 | 需要填写 |\n|---|---|\n| `ue_log_query`、`base_station_log_query` | 宿主中的实际 Skill 名称及可读取契约位置 |\n| `wiki_search`、`wiki_read` | 同一知识服务的真实 MCP server/tool 及契约位置；搜索和正文读取分别绑定 |\n| `analysis_repository` | 实际 URL、参考 ref、检查脚本索引相对路径；执行时另固定 resolved commit |\n| `umodel` | 实际服务地址、工作区和领域；当前默认值仅用于本项目本机空间 |\n\n辅助检查：`node scripts/resolve-bindings.cjs references/access-bindings.json`。它检查配置是否足以尝试解析，不验证宿主安装、网络、权限或真实数据；`configured` 不等于已连接。缺失项精确返回 `blocked`，不会发出调用。\n\nSkill 名称按当前宿主目录匹配，读取其真实 SKILL.md 后按该实现执行；相同名称多处出现时核对命名空间和版本。MCP 参数按当前工具 schema 构造，不能把本 Skill 的内部 `SourceRef` 整体作为外部工具入参。\n\n代码仓按已授权范围读取；检查索引说明入口、所需输入、适用故障分类、预期观测、支持/反驳判据及读写副作用。固定 commit 后再执行已选入口，不执行检索结果中的任意命令。无索引时可定位已有文档/入口并核验契约，不根据文件名补造参数。\n\n## UModel 查询\n\n通过公共 Query Service 或宿主已连接的 UModel MCP 查询；REST 为 `POST /api/v1/query/{workspace}/execute`。模型的输入目录键与实际宿主绑定分开。默认工作区不正确时使用用户/宿主配置，不跨空间扫描。\n\n```spl\n.umodel with(domain='non_problem') | limit 100\n```\n\n类型方法发现不要求日志实例：\n\n```spl\n.entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills([], true)\n```\n\n可随 QueryRequest 传入表格形状的 `entity_data`，用于绑定过滤；类型在查询中指定。例如：\n\n```json\n{\"query\":\".entity_set with(domain='non_problem', name='non_problem.log_source') | entity-call list_skills()\",\"entity_data\":{\"header\":[\"source_kind\"],\"data\":[[\"ue\"]]}}\n```\n\n模型将 UE 查询绑定到 `source_kind='ue'`，基站查询绑定到 `base_station` 或兼容的 `base_station_excel`。没有上下文时目录可能返回多个候选，宿主仍须按日志侧和绑定角色核对，不能任意调用。`entity_data` 不会自动写入 EntityStore。旧模拟记录的 `access_method=excel_reader_planned` 只保留历史值，实际调用始终按本绑定文件解析，不能据此新建或执行读取器。\n\n读取分类/资源/脚本实例使用 `.entity`，已入图的明确关系使用 `.topo`。示例的 `SYN-` 实例和 `example.invalid` URL 只用于验证，不是业务资料。真实分析可以只使用类型目录和绑定文件，不写任何实例。\n\n`non_problem.analysis.methods` 包含主 Skill 的实际包；UE、基站查询目录仅声明能力角色，通过本绑定文件映射真实实现。修改外部绑定后不需要改内部目录键；若更改主 Skill 包内容，运行示例的 `build-pack.mjs` 并通过明确的迁移更新目录中的内嵌版本。\n",
+                    "name": "references/access.md"
+                  },
+                  {
+                    "content": "# UE 与基站日志关联\n\n关联分四层，不能用一层的成功替代另一层：\n\n1. **资料范围**：是否属于同一次执行/采集。目录相邻或文件名相似只用于发现候选；真实采集清单、执行标识及其来源用于核实。不同采集文件可属于同一次执行。\n2. **目标身份**：基站资料可能包含多个 UE；需要确认其中哪个上下文对应本次 UE。UE 与基站设备本身的设备号不应相等；需要比较的是同一被分析 UE 的身份。标识不同必须有工具或原始记录给出的显式映射。\n3. **时钟关系**：保留原始时间、时基、归一化单位和来源。偏移只能来自共同锚点或可信同步元信息，必须有适用区间、不确定度和两侧来源版本。UTC 格式或“时间很近”不证明已同步。\n4. **事件关系**：在已核实执行/目标范围内，用有作用域的关联键核对两侧事件。事务号/序列号可能复用，必须包含会话/过程等作用域；仅有消息名称不够。重复匹配保留歧义，不默认取最近时间戳。\n\n一次查询没有匹配只能报告“在本次读取范围未找到”；缺文件、解析失败、截断或观察窗口不足不能证明事件不存在。共同事件身份成立但无时钟对齐时，可报告关联，但不能给出跨源时延。\n\n## 规范化输入\n\n由宿主依据真实查询 Skill 返回值构造，保留原始字段映射。以下是本地辅助脚本契约，不是两个外部 Skill 的既有 API。\n\n```json\n{\n  \"sources\": [\n    {\n      \"source_id\": \"ue-source\",\n      \"source_kind\": \"ue\",\n      \"source_version\": \"actual-source-revision\",\n      \"identity\": {\n        \"execution\": {\"namespace\": \"actual-run-namespace\", \"value\": \"actual-run-id\", \"evidence_refs\": [\"actual-metadata-location\"]},\n        \"target\": {\"namespace\": \"actual-ue-mapping-namespace\", \"value\": \"actual-ue-id\", \"evidence_refs\": [\"actual-mapping-location\"]}\n      },\n      \"events\": []\n    },\n    {\n      \"source_id\": \"bs-source\",\n      \"source_kind\": \"base_station\",\n      \"source_version\": \"actual-source-revision\",\n      \"identity\": {},\n      \"events\": []\n    }\n  ],\n  \"target_mappings\": [],\n  \"clock_alignments\": []\n}\n```\n\n示意字符串必须替换为实际返回值；未知身份留缺口。`identity.collection` 可选，结构与 execution 相同。所有身份带命名空间，避免不同采集工具的同名编号碰撞。目标范围可由查询 Skill 先过滤到一个 UE；多 UE 文件须分别提交带定位的逻辑来源视图，而不是给整个文件指定一个 UE。\n\n当两侧目标标识不同，用 `target_mappings[]` 明确提供 `source_ids`、两侧 `source_versions`、完整的 `left_identity` / `right_identity`（namespace/value）及 `evidence_refs`。它只解决目标身份映射，不覆盖执行冲突；用户选中了两个文件只确定选择范围，不构成这种映射。\n\n`events[]` 每项包含唯一 `event_id`、`locator`、可选 `timestamp_ms`，以及可选 `match_key={namespace,scope,value}` 和 `key_evidence_refs`。这些关联键必须是查询结果或有依据的规范化结果，不由消息名称/时间猜造。辅助脚本仅对同一键在每侧恰有一项时生成事件配对，其他情况返回歧义或未匹配；观测的发送/接收角色及业务含义仍需宿主核对。\n\n`clock_alignments[]` 每项包含 `from_source`、`to_source`、对应 `source_versions`、`offset_ms`、`uncertainty_ms`、`valid_from_ms`、`valid_to_ms`、`evidence_refs`。约定 `目标时基时间 = 来源时基时间 + offset_ms`，只在来源时间适用区间计算 `目标事件时间 - 已换算来源事件时间` 的区间。该值是时间差，不自动称为网络时延或因果顺序。补入资料、修改版本或离开有效区间时重新核验。\n\n执行：`node scripts/correlate-logs.cjs <input.json>`。辅助脚本输出 `verified|candidate|conflicting` 的来源配对、逐层依据、事件匹配与时钟状态。`verified` 仅指执行与目标身份已被输入证据支持，不确认任何根因，也不验证输入工具是否如实读取；宿主负责原始证据回读。\n\n所有关联结果放在本次会话/报告中，不把某次判断写成日志文件的全局属性，也不新增分析、采集批次或证据实体来强制承载它。可复用日志索引上的采集/执行字段只帮助找候选。\n",
+                    "name": "references/log-correlation.md"
+                  },
+                  {
+                    "content": "# 检验与报告\n\n## 会话结构\n\n- `request`：现象原文、预期、可选原单引用、用户约束；未知字段不补造。\n- `sources[]`：路径/来源标识、版本、读取器版本、实际查询条件、设备/执行/时间范围、状态和覆盖、原始定位。\n- `associations[]`：两侧来源与版本、执行/目标依据、时钟对齐、事件匹配、冲突或缺口。\n- `hypotheses[]`：会话内标识、解释目标/范围、机制描述、提出依据、知识引用、适用性、支持/反证、`assessment`、确认依据、因果角色与下一步。\n- `check_runs[]`：检查目标、真实入口及版本、输入来源/版本、参数、输出和定位、覆盖、执行状态、对各候选的解释。手工核验保留方法，不能伪装脚本调用。\n\n这些是临时对象或普通报告文件，不是 UModel EntitySet。按需保存到宿主任务产物目录，不要求另建分析编号，也不复制整包日志。\n\n## 判定规则\n\n分别记录适用性 `applicable|not_applicable|unknown`、执行状态 `ready|waiting_context|done|failed`、候选判断 `supported|refuted|undetermined`。因果确认 `unconfirmed|confirmed` 及其依据单独记录，并区分根因、触发和贡献因素。\n\n候选被反驳需要明确反驳判据、满足的适用条件、足够的数据覆盖和可回读观测。没有检查脚本、脚本异常退出、返回 false、搜索未命中或部分读取都不自动满足这些条件。支持某个机制也不等于它解释了本次失败；须核对因果链与解释目标。\n\n候选集可扩展，允许多因素并存。一项检查可以区分多个候选；按区分价值、可用输入、成本和副作用选下一步，不固定按目录顺序排除，也不编造概率。补入新资料后重新核验受影响结论，保留旧版本与判断依据。\n\n## 报告最少内容\n\n先回答已能确认什么，再列当前观察、候选及支持/反证、来源/事件关联状态、覆盖缺口与下一步。资料不足可以结束为“现象已观察、原因未定”。Wiki 知识保留 source/page/revision/section；代码保留仓库、实际 commit、入口及本地修改状态；日志保留实际消息/行/字段定位。\n\n不要因问题单关闭、相似案例命中或其他候选被排除而自动确认根因。经验沉淀仅准备有来源的待审建议，允许新增、更新、补链接或零页面，发布遵循目标 Wiki 已有流程。\n",
+                    "name": "references/analysis-contract.md"
+                  },
+                  {
+                    "content": "#!/usr/bin/env node\n'use strict';\nconst fs = require('node:fs');\nconst roles = ['ue_log_query', 'base_station_log_query', 'wiki_search', 'wiki_read', 'analysis_repository'];\nfunction resolveBindings(config) {\n  if (!config || config.version !== 1) throw new Error('Expected binding configuration version 1');\n  return roles.map(role => {\n    const binding = config[role];\n    const expectedKind = role.endsWith('_log_query') ? 'skill' : role.startsWith('wiki_') ? 'mcp' : 'repository';\n    const required = expectedKind === 'skill' ? ['name', 'contract_ref'] : expectedKind === 'mcp' ? ['server', 'tool', 'contract_ref'] : ['url', 'ref', 'index_path'];\n    const reasons = [];\n    if (!binding || binding.kind !== expectedKind) reasons.push('missing_or_wrong_kind');\n    if (binding?.status !== 'ready') reasons.push('binding_not_ready');\n    for (const field of required) if (typeof binding?.[field] !== 'string' || !binding[field].trim()) reasons.push('missing_' + field);\n    if (binding && required.some(f => /example\\.invalid|fixture:\\/\\//i.test(binding[f] || ''))) reasons.push('synthetic_reference');\n    if (role.startsWith('wiki_') && config.wiki_search?.status === 'ready' && config.wiki_read?.status === 'ready'\n      && config.wiki_search.server?.trim() !== config.wiki_read.server?.trim()) reasons.push('wiki_must_use_one_mcp_server');\n    if (expectedKind === 'repository' && binding?.index_path && (/^(?:[a-z]:|[\\\\/])/i.test(binding.index_path) || binding.index_path.split(/[\\\\/]/).includes('..'))) reasons.push('index_path_outside_repository');\n    return {role, status: reasons.length ? 'blocked' : 'configured', reasons, host_verification_required: true};\n  });\n}\nmodule.exports = {resolveBindings};\nif (require.main === module) {\n  try { console.log(JSON.stringify({bindings: resolveBindings(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), external_calls: 0}, null, 2)); }\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\n}\n",
+                    "name": "scripts/resolve-bindings.cjs"
+                  },
+                  {
+                    "content": "#!/usr/bin/env node\n'use strict';\nconst fs = require('node:fs');\nconst assert = require('node:assert/strict');\nconst nonempty = x => typeof x === 'string' && !!x.trim();\nconst refs = x => Array.isArray(x) && x.length > 0 && x.every(nonempty);\nconst identityKey = x => x && nonempty(x.namespace) && nonempty(x.value) ? JSON.stringify([x.namespace, x.value]) : null;\nconst evidencedIdentity = x => identityKey(x) && refs(x.evidence_refs);\nconst side = source => source.source_kind === 'ue' ? 'ue' : ['base_station', 'base_station_excel'].includes(source.source_kind) ? 'base_station' : null;\n\nfunction compareIdentity(a, b) {\n  if (!evidencedIdentity(a) || !evidencedIdentity(b)) return 'unknown';\n  if (a.namespace !== b.namespace) return 'unknown';\n  return a.value === b.value ? 'verified' : 'conflicting';\n}\nfunction versionsMatch(record, left, right) {\n  return nonempty(left.source_version) && nonempty(right.source_version)\n    && record.source_versions?.[left.source_id] === left.source_version\n    && record.source_versions?.[right.source_id] === right.source_version;\n}\nfunction mappedTarget(left, right, mappings) {\n  return mappings.some(m => Array.isArray(m.source_ids) && m.source_ids.length === 2\n    && m.source_ids[0] === left.source_id && m.source_ids[1] === right.source_id\n    && versionsMatch(m, left, right) && refs(m.evidence_refs)\n    && identityKey(m.left_identity) !== null && identityKey(m.right_identity) !== null\n    && identityKey(m.left_identity) === identityKey(left.identity?.target)\n    && identityKey(m.right_identity) === identityKey(right.identity?.target));\n}\nfunction eventKey(event) {\n  const key = event.match_key;\n  if (!key || ![key.namespace, key.scope, key.value].every(nonempty) || !refs(event.key_evidence_refs)) return null;\n  return JSON.stringify([key.namespace, key.scope, key.value]);\n}\nfunction validateSource(source) {\n  assert(nonempty(source.source_id), 'Each source needs source_id');\n  assert(side(source), 'Unsupported source_kind: ' + source.source_kind);\n  assert(source.events === undefined || Array.isArray(source.events), 'events must be an array');\n  const ids = new Set();\n  for (const e of source.events || []) {\n    assert(nonempty(e.event_id) && nonempty(e.locator), 'Events require event_id and locator');\n    assert(!ids.has(e.event_id), 'Duplicate event_id in source ' + source.source_id); ids.add(e.event_id);\n    assert(e.timestamp_ms === undefined || Number.isFinite(e.timestamp_ms), 'timestamp_ms must be a finite number');\n  }\n}\nfunction timeDifference(a, b, left, right, alignments) {\n  const candidates = alignments.filter(c => c.from_source === left.source_id && c.to_source === right.source_id\n    && versionsMatch(c, left, right) && refs(c.evidence_refs)\n    && [c.offset_ms, c.uncertainty_ms, c.valid_from_ms, c.valid_to_ms].every(Number.isFinite)\n    && c.uncertainty_ms >= 0 && c.valid_from_ms <= c.valid_to_ms\n    && Number.isFinite(a.timestamp_ms) && Number.isFinite(b.timestamp_ms)\n    && a.timestamp_ms >= c.valid_from_ms && a.timestamp_ms <= c.valid_to_ms);\n  if (candidates.length !== 1) return {status: candidates.length > 1 ? 'ambiguous_alignment' : 'unavailable'};\n  const c = candidates[0], delta = b.timestamp_ms - (a.timestamp_ms + c.offset_ms);\n  return {status: 'aligned', delta_ms: delta, interval_ms: [delta - c.uncertainty_ms, delta + c.uncertainty_ms], evidence_refs: c.evidence_refs};\n}\nfunction correlatePair(left, right, input) {\n  const collection = compareIdentity(left.identity?.collection, right.identity?.collection);\n  const execution = compareIdentity(left.identity?.execution, right.identity?.execution);\n  let target = compareIdentity(left.identity?.target, right.identity?.target);\n  const targetMapped = mappedTarget(left, right, input.target_mappings || []);\n  // An explicit mapping can bridge different namespaces, but must not conceal a conflict within one namespace.\n  if (target === 'unknown' && targetMapped) target = 'verified';\n  const status = execution === 'conflicting' || target === 'conflicting' ? 'conflicting'\n    : execution === 'verified' && target === 'verified' ? 'verified' : 'candidate';\n  const result = {source_ids: [left.source_id, right.source_id], source_versions: [left.source_version || null, right.source_version || null],\n    status, collection, execution, target, target_mapping_used: target === 'verified' && targetMapped,\n    event_pairs: [], unmatched_event_ids: [], ambiguous_keys: [], gaps: []};\n  if (execution !== 'verified') result.gaps.push('execution_not_verified');\n  if (target !== 'verified') result.gaps.push('target_not_verified');\n  if (collection === 'conflicting') result.gaps.push('different_collections');\n  if (!nonempty(left.source_version) || !nonempty(right.source_version)) result.gaps.push('source_version_missing');\n  if (status !== 'verified' || result.gaps.includes('source_version_missing')) return result;\n  const groups = [new Map(), new Map()];\n  [left, right].forEach((s, i) => {\n    for (const event of s.events || []) {\n      const key = eventKey(event);\n      if (!key) { result.unmatched_event_ids.push({source_id: s.source_id, event_id: event.event_id, reason: 'no_scoped_key'}); continue; }\n      if (!groups[i].has(key)) groups[i].set(key, []);\n      groups[i].get(key).push(event);\n    }\n  });\n  for (const key of new Set([...groups[0].keys(), ...groups[1].keys()])) {\n    const a = groups[0].get(key) || [], b = groups[1].get(key) || [];\n    if (a.length > 1 || b.length > 1) {\n      result.ambiguous_keys.push({match_key: JSON.parse(key), left_event_ids: a.map(e => e.event_id), right_event_ids: b.map(e => e.event_id)});\n    } else if (a.length === 1 && b.length === 1) {\n      result.event_pairs.push({left_event_id: a[0].event_id, right_event_id: b[0].event_id,\n        locators: [a[0].locator, b[0].locator], match_key: JSON.parse(key),\n        time: timeDifference(a[0], b[0], left, right, input.clock_alignments || [])});\n    } else {\n      for (const [events, source] of [[a, left], [b, right]]) for (const e of events)\n        result.unmatched_event_ids.push({source_id: source.source_id, event_id: e.event_id, reason: 'no_counterpart_in_supplied_results'});\n    }\n  }\n  return result;\n}\nfunction correlateLogs(input) {\n  assert(input && Array.isArray(input.sources), 'sources must be an array');\n  for (const key of ['target_mappings', 'clock_alignments']) assert(input[key] === undefined || Array.isArray(input[key]), key + ' must be an array');\n  input.sources.forEach(validateSource);\n  assert.equal(new Set(input.sources.map(s => s.source_id)).size, input.sources.length, 'Duplicate source_id');\n  const ue = input.sources.filter(s => side(s) === 'ue'), bs = input.sources.filter(s => side(s) === 'base_station');\n  assert(ue.length * bs.length <= 100, 'Narrow the selected sources before comparing more than 100 pairs');\n  return {pairs: ue.flatMap(a => bs.map(b => correlatePair(a, b, input))),\n    gaps: [...(!ue.length ? ['ue_source_missing'] : []), ...(!bs.length ? ['base_station_source_missing'] : [])],\n    external_calls: 0, graph_writes: 0, root_cause_confirmed: false};\n}\nmodule.exports = {correlateLogs, compareIdentity};\nif (require.main === module) {\n  try { console.log(JSON.stringify(correlateLogs(JSON.parse(fs.readFileSync(process.argv[2], 'utf8'))), null, 2)); }\n  catch (error) { console.error(String(error)); process.exitCode = 1; }\n}\n",
+                    "name": "scripts/correlate-logs.cjs"
+                  }
+                ],
+                "metadata": {
+                  "binding_ref": "skills/non-problem-analysis/references/access-bindings.json",
+                  "execution_enabled": "true",
+                  "execution_owner": "host",
+                  "external_bindings": "host_resolution_required",
+                  "graph_writes": "none",
+                  "implementation_status": "implemented",
+                  "package_version": "1.0.0"
+                },
+                "name": "non-problem-analysis"
+              }
+            ]
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q22",
+      "title": "脚本占位不执行",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.diagnostic_script') | where script_id = 'SYN-SCRIPT-001' | project implementation_status,entry_point"
+      },
+      "expected": {
+        "rows": [
+          {
+            "implementation_status": "placeholder",
+            "entry_point": ""
+          }
+        ]
+      },
+      "actual": [
+        {
+          "implementation_status": "placeholder",
+          "entry_point": ""
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q23",
+      "title": "无问题单查日志",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where collection_ref = 'synthetic-collection-02' | where availability = 'available' | project source_id"
+      },
+      "expected": {
+        "rows": [
+          {
+            "source_id": "SYN-L-UE-02"
+          },
+          {
+            "source_id": "SYN-L-BS-02"
+          }
+        ]
+      },
+      "actual": [
+        {
+          "source_id": "SYN-L-UE-02"
+        },
+        {
+          "source_id": "SYN-L-BS-02"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "Q24",
+      "title": "查询上下文仍未持久化",
+      "request": {
+        "query": ".entity with(domain='non_problem', name='non_problem.log_source') | where source_id = 'SYN-TRANSIENT-NOT-STORED'"
+      },
+      "expected": {
+        "rows": []
+      },
+      "actual": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

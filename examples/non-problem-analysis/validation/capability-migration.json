@@ -1,0 +1,594 @@
+{
+  "generated_at": "2026-11-27T15:25:47.500Z",
+  "workspace": "non-problem-analysis",
+  "address": "http://localhost:8080",
+  "apply": true,
+  "writes": [
+    {
+      "kind": "relations",
+      "method": "Delete",
+      "count": 8,
+      "result": {
+        "accepted": 8,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.case/ffffffffffffffffffffffffffff0014/关联根因项/non_problem/non_problem.root_cause/ffffffffffffffffffffffffffff0015",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.case/ffffffffffffffffffffffffffff0014/引用问题现象/non_problem/non_problem.phenomenon/ffffffffffffffffffffffffffff0017",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0018/包含/non_problem/non_problem.problem_type/ffffffffffffffffffffffffffff0016",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0018/适用根因项/non_problem/non_problem.root_cause/ffffffffffffffffffffffffffff0015",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001/引用日志/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff0009",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001/归类/non_problem/non_problem.problem_type/ffffffffffffffffffffffffffff0016",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0002/引用日志/non_problem/non_problem.log_source/ffffffffffffffffffffffffffff000f",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0003/沉淀为/non_problem/non_problem.case/ffffffffffffffffffffffffffff0014",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "entities",
+      "method": "Delete",
+      "count": 5,
+      "result": {
+        "accepted": 5,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.case/ffffffffffffffffffffffffffff0014",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0001",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0002",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/ffffffffffffffffffffffffffff0003",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.root_cause/ffffffffffffffffffffffffffff0015",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "model_delete",
+      "result": {
+        "accepted": 13,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.case/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue_log_source/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.issue_methods/runbook_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_01_issue_problem_type/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_02_issue_case/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_04_case_root_cause/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_05_case_phenomenon/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_07_fault_category_root_cause/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_08_fault_category_problem_type/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_09_problem_type_phenomenon/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.relation_10_root_cause_phenomenon/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.root_cause/entity_set",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "model_upsert",
+      "result": {
+        "accepted": 18,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.analysis.methods/runbook_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.fault_category/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.phenomenon/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.problem_type/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.knowledge_base/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.code_repository/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/entity_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.problem_type_fault_category/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.problem_type_phenomenon/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.script_fault_category/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.script_repository/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.script_knowledge/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.script_phenomenon/entity_set_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.ue_log_query.methods/runbook_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.base_station_log_query.methods/runbook_set",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.log_source_ue_query/runbook_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.log_source_base_station_query/runbook_link",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.script_analysis_methods/runbook_link",
+            "ok": true
+          }
+        ],
+        "warnings": [
+          {
+            "field": "elements[0].spec.skills",
+            "reason": "field is experimental and may change in future versions"
+          },
+          {
+            "field": "elements[0].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[1].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[1].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[2].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[2].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[3].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[3].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[4].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[4].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[5].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[5].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[6].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[6].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[7].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[7].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[8].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[8].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[9].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[9].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[10].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[10].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[11].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[11].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[12].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[12].spec.description",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[13].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[13].spec.skills",
+            "reason": "field is experimental and may change in future versions"
+          },
+          {
+            "field": "elements[14].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[14].spec.skills",
+            "reason": "field is experimental and may change in future versions"
+          },
+          {
+            "field": "elements[15].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[16].spec.display_name",
+            "reason": "field is not defined in schema"
+          },
+          {
+            "field": "elements[17].spec.display_name",
+            "reason": "field is not defined in schema"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "entities",
+      "method": "Update",
+      "count": 4,
+      "result": {
+        "accepted": 4,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.knowledge_base/ffffffffffffffffffffffffffff0020",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.code_repository/ffffffffffffffffffffffffffff0021",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/ffffffffffffffffffffffffffff0022",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0023",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "relations",
+      "method": "Update",
+      "count": 7,
+      "result": {
+        "accepted": 7,
+        "failed": 0,
+        "items": [
+          {
+            "id": "non_problem/non_problem.problem_type/ffffffffffffffffffffffffffff0016/映射到/non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0018",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.problem_type/ffffffffffffffffffffffffffff0016/关联现象/non_problem/non_problem.phenomenon/ffffffffffffffffffffffffffff0017",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/ffffffffffffffffffffffffffff0022/适用于/non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0018",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/ffffffffffffffffffffffffffff0022/适用于/non_problem/non_problem.fault_category/ffffffffffffffffffffffffffff0023",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/ffffffffffffffffffffffffffff0022/实现于/non_problem/non_problem.code_repository/ffffffffffffffffffffffffffff0021",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/ffffffffffffffffffffffffffff0022/参考知识/non_problem/non_problem.knowledge_base/ffffffffffffffffffffffffffff0020",
+            "ok": true
+          },
+          {
+            "id": "non_problem/non_problem.diagnostic_script/ffffffffffffffffffffffffffff0022/检验现象/non_problem/non_problem.phenomenon/ffffffffffffffffffffffffffff0017",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "workspace_metadata"
+    }
+  ],
+  "real_sources_connected": false,
+  "plan": {
+    "retire_models": 13,
+    "update_models": 18,
+    "retire_entities": 5,
+    "retire_relations": 8,
+    "add_entities": 4,
+    "add_relations": 7
+  },
+  "validation": {
+    "valid": true,
+    "warnings": [
+      {
+        "field": "elements[0].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[0].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[1].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[1].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[2].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[3].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[4].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[5].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[6].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[7].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[7].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[8].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[9].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[9].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[10].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[11].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[12].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[13].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[13].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[14].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[14].spec.description",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[15].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[15].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[16].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[16].spec.skills",
+        "reason": "field is experimental and may change in future versions"
+      },
+      {
+        "field": "elements[17].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[18].spec.display_name",
+        "reason": "field is not defined in schema"
+      },
+      {
+        "field": "elements[19].spec.display_name",
+        "reason": "field is not defined in schema"
+      }
+    ]
+  },
+  "snapshot": "capability-migration-2026-11-27T15-25-47-752Z-before.json",
+  "after_counts": {
+    "model": 20,
+    "entities": 14,
+    "relations": 7
+  },
+  "preservation_verified": true,
+  "replay_has_no_pending_changes": true,
+  "passed": true
+}

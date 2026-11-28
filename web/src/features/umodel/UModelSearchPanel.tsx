@@ -6,6 +6,7 @@ import { useI18n } from '../../i18n'
 import {
   colorForKind,
   countEntries,
+  domainDisplayName,
   diversifySearchEntries,
   escapeRegExp,
   kindActsAsGraphNode,
@@ -22,6 +23,7 @@ import { iconForKind } from './kindIcon'
 
 export function SearchPanel({
   index,
+  domainDisplayNames = {},
   query,
   currentView,
   entitySetLinkDisplay,
@@ -33,6 +35,7 @@ export function SearchPanel({
   onFocusElement,
 }: {
   index: SearchIndex
+  domainDisplayNames?: Record<string, unknown>
   query: string
   currentView: ViewMode
   entitySetLinkDisplay: EntitySetLinkDisplay
@@ -184,7 +187,7 @@ export function SearchPanel({
             <div className="ume-search-hints">
               {orderedDomains.map(([domain, count]) => (
                 <button className="ume-search-domain-chip" key={domain} onClick={() => { onApplyDomain(domain); onClose() }} type="button">
-                  {domain === 'unknown' ? t('umodelExplorer.misc.unknown') : domain}
+                  {domain === 'unknown' ? t('umodelExplorer.misc.unknown') : domainDisplayName(domain, domainDisplayNames)}
                   <strong>{count}</strong>
                 </button>
               ))}

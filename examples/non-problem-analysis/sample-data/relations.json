@@ -1,0 +1,32 @@
+[
+  {
+    "__relation_type__": "参考知识",
+    "__category__": "entity_link",
+    "__dest_domain__": "non_problem",
+    "__dest_entity_id__": "ffffffffffffffffffffffffffff0020",
+    "__dest_entity_type__": "non_problem.knowledge_base",
+    "__first_observed_time__": 1795737600,
+    "__keep_alive_seconds__": 3600,
+    "__last_observed_time__": 4102444800,
+    "__method__": "Update",
+    "__src_domain__": "non_problem",
+    "__src_entity_id__": "ffffffffffffffffffffffffffff0022",
+    "__src_entity_type__": "non_problem.diagnostic_script",
+    "data_origin": "synthetic"
+  },
+  {
+    "__relation_type__": "实现于",
+    "__category__": "entity_link",
+    "__dest_domain__": "non_problem",
+    "__dest_entity_id__": "ffffffffffffffffffffffffffff0021",
+    "__dest_entity_type__": "non_problem.code_repository",
+    "__first_observed_time__": 1795737600,
+    "__keep_alive_seconds__": 3600,
+    "__last_observed_time__": 4102444800,
+    "__method__": "Update",
+    "__src_domain__": "non_problem",
+    "__src_entity_id__": "ffffffffffffffffffffffffffff0022",
+    "__src_entity_type__": "non_problem.diagnostic_script",
+    "data_origin": "synthetic"
+  }
+]

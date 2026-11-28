@@ -43,12 +43,15 @@ Documentation root: [docs/README.md](../README.md)
 - [Multi-Domain Quickstart Example Pack](../../examples/quickstart-multidomain/README.md) - five domains connected in one workspace; the default `make quickstart` sample.
 - [Incident Investigation Demo](../../examples/incident-investigation/README.md) - scenario-driven, AI-agent-assisted root-cause analysis of a payment-gateway SLO breach across business, platform, and runtime domains, with a runbook-guided diagnosis path.
 - [Service Localization Demo](../../examples/service-localization/README.md) - AI-agent-assisted bottleneck localization down a four-layer request stack (product → service → data → infra), centered on fetching telemetry at each hop.
+- [Non-Problem Analysis Model Validation](../../examples/non-problem-analysis/README.md) - migrate the reusable knowledge/capability model, validate synthetic queries, and configure the host analysis Skill.
 
 ## Architecture
 
 - [Architecture Overview](architecture/overview.md) - system view, layers, public contracts, and guardrails.
 - [Runtime Flow](architecture/runtime-flow.md) - startup, import, write, query, agent, and persistence flows.
 - [Query And Agent Architecture](architecture/query-and-agent.md) - Query Service and AgentGateway boundaries.
+- [Test Knowledge Orchestrator Design](architecture/test-knowledge-orchestrator.md) - shared access collection, resource bindings, integrated repository access, and optional subagent execution; external configuration remains pending.
+- [Non-Problem Analysis Design](architecture/non-problem-analysis.md) - separate UE/base-station query Skills, four levels of log association, and evidence-based hypothesis checks without ticket entities.
 - [Extension Points](architecture/extension-points.md) - model packs, schemas, providers, query, API, SDK, and UI extensions.
 - [Web UI Architecture](ui-architecture.md)
 

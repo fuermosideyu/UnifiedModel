@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-11-27T13:33:53.769Z",
+  "url": "http://localhost:5173/workspaces/non-problem-analysis/umodel",
+  "browser_channel": "msedge",
+  "mocked": false,
+  "passed": true,
+  "domain_label": "非问题分析\n21",
+  "node_titles": [
+    "根因项",
+    "故障大类",
+    "历史案例",
+    "日志来源",
+    "问题单",
+    "问题类型",
+    "问题现象",
+    "证据片段",
+    "非问题分析指引"
+  ],
+  "sidebar_buttons": [
+    "",
+    "",
+    "EntitySet8",
+    "RunbookSet1",
+    "EntitySetLink10",
+    "RunbookLink2",
+    "非问题分析21"
+  ],
+  "guidance_matches": 3,
+  "domain_filter": "?\n域：\n非问题分析\n清空全部",
+  "search_domain": "非问题分析\n21"
+}
