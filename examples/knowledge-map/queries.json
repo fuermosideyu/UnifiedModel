@@ -12,7 +12,7 @@
   {
     "name": "查看集合级挂接",
     "query": ".umodel with(domain='知识地图', kind='runbook_link') | project domain,name,spec | limit 20",
-    "expected_rows": 1
+    "expected_rows": 2
   },
   {
     "name": "只发现手册检索声明，不执行占位 Skill",
@@ -28,7 +28,7 @@
   },
   {
     "name": "定位代码仓资料源与根目录相对路径",
-    "query": ".topo | graph-call cypher(`MATCH (kb:``知识地图@知识库`` {resource_id: 'kb:testcase-codedoc'})-[r:``存放于``]->(repo:``知识地图@原始资料源``) RETURN kb.resource_id AS 知识库标识, repo.resource_id AS 仓库标识, repo.repository_url AS 仓库地址, r.content_relative_path AS 文档目录 LIMIT 20`)",
+    "query": ".topo | graph-call cypher(`MATCH (kb:``知识地图@知识库`` {resource_id: 'kb:testcase-codedoc'})-[r:``存放于``]->(repo:``知识地图@知识来源``) RETURN kb.resource_id AS 知识库标识, repo.resource_id AS 仓库标识, repo.repository_url AS 仓库地址, r.content_relative_path AS 文档目录 LIMIT 20`)",
     "expected_rows": 1
   },
   {
@@ -40,5 +40,28 @@
     "name": "查看知识库覆盖的测试阶段主题",
     "query": ".topo | graph-call cypher(`MATCH (kb:``知识地图@知识库``)-[r:``覆盖主题``]->(topic:``知识地图@知识主题``) RETURN kb.display_name AS 知识库, topic.display_name AS 知识主题, r.assertion_status AS 归类状态 LIMIT 20`)",
     "expected_rows": 5
+  },
+  {
+    "name": "统一查看业务系统与代码仓来源",
+    "query": ".entity with(domain='知识地图', name='知识来源') | project __domain__,__entity_type__,resource_id,display_name,source_kind,access_bindings,access_binding_status | limit 20",
+    "expected_rows": 2
+  },
+  {
+    "name": "查看知识库到统一来源的溯源关系",
+    "query": ".topo | graph-call cypher(`MATCH (kb:``知识地图@知识库``)-[r:``来源于``]->(source:``知识地图@知识来源``) RETURN kb.display_name AS 知识库, source.display_name AS 知识来源, source.source_kind AS 来源类型 LIMIT 20`)",
+    "expected_rows": 2
+  },
+  {
+    "name": "直接读取工具查找安装指引及平台占位提示词",
+    "query": ".entity_set with(domain='知识地图', name='知识来源') | entity-call list_skills(['知识地图@runbook_set@知识访问指引@skills@workspace-tool-setup'], true)",
+    "entity_data": { "header": ["resource_id"], "data": [["system:bpcs"]] },
+    "entity_call": true,
+    "expected_rows": 1,
+    "expected_skill_name": "workspace-tool-setup"
+  },
+  {
+    "name": "查看BPCS原始问题单的独立MCP绑定",
+    "query": ".entity with(domain='知识地图', name='知识来源') | where resource_id = 'system:bpcs' | project resource_id,access_mode,access_bindings,access_binding_status | limit 20",
+    "expected_rows": 1
   }
 ]

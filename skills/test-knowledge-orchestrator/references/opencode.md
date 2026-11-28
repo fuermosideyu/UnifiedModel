@@ -45,6 +45,18 @@ Content-Type: application/json
 
 ## 实际检索与子 Agent
 
+### 缺失工具的自动接入
+
+先按 [工具接入参考](tool-setup.md) 读取目标工具自己的安装说明；资料不足才查询工作区统一平台。保持现有 OpenCode JSONC 配置及其他连接，按实际版本原生配置语法最小合并；不要将 UModel `configs` 原样粘贴进宿主配置。
+
+OpenCode V1 的远程 MCP 映射为 `mcp.<连接别名>.type=remote` 和完整 `url`；本地 stdio 映射为 `type=local`，`command` 为启动程序及参数组成的数组。认证与环境变量按宿主文档解析，不能把凭据复制回 UModel。远程注册不会下载 MCP 服务端。
+
+Skill 按声明包地址和安装步骤安装完整目录，或从已配置平台取得已核验的包；安装后执行 `opencode debug skill` 检查发现。MCP 使用当前版本的 `opencode mcp --help` 查明支持的连接/认证/检查命令，重新列出工具并核对身份和参数。当前会话需要重新加载时必须说明，不能假装已动态增加工具。
+
+xx平台、example.invalid 和占位安装提示词都不可执行。工具缺失但专用安装说明完整时可直接接入；已有能力无需依赖平台。安装和 MCP 注册只在实际检索需要、用户授权与宿主权限允许时执行；仅生成计划的请求不做这些变更。
+
+### 检索与委派
+
 真实查询需要对应 server/tool、手册 Skill、资源选择参数或仓库地址已配置。`example-*`、`example.invalid` 不得调用。
 
 OpenCode 支持主 Agent、子 Agent 与任务委派，但不能假定 worker 继承父 Agent 全部工具。按 [委派参考](query-delegation.md) 检查实际能力；没有合适执行者就由主 Agent 完成同一计划。安装本 Skill 无需新建自定义 Agent、修改模型或放宽权限。
@@ -53,3 +65,4 @@ OpenCode 支持主 Agent、子 Agent 与任务委派，但不能假定 worker �
 
 - https://opencode.ai/v1/docs/skills/
 - https://opencode.ai/v1/docs/agents/
+- https://opencode.ai/v1/docs/mcp-servers/

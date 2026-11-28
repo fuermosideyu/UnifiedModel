@@ -1,15 +1,16 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { catalog, previous, buildModels, buildEntities, buildRelations, properties, resolveAccess } = require('./catalog.cjs');
-const { preflight, planGraphRetirement } = require('./workspace.cjs');
+const { catalog, previous, sourceMigration, nativeID, buildModels, buildEntities, buildRelations, properties, resolveAccess } = require('./catalog.cjs');
+const { preflight, planGraphRetirement, planSourceMigration } = require('./workspace.cjs');
+const { resolveMcpConnection, resolveInstallation, resolveSetupGuide } = require('../../skills/test-knowledge-orchestrator/scripts/resolve-access.cjs');
 const retiredGraph = require('./migration/retired-graph.json');
 const clone = value => structuredClone(value);
 const find = id => clone(catalog.nodes.find(n => n.resource_id === id));
 
-test('three declared capabilities and repository files keep four resources distinct', () => {
+test('shared capabilities and setup instructions keep four knowledge resources distinct', () => {
   const models = buildModels().elements;
   assert.equal(models.filter(m => m.kind === 'runbook_set').length, 1);
-  assert.equal(models.filter(m => m.kind === 'runbook_link').length, 1);
+  assert.equal(models.filter(m => m.kind === 'runbook_link').length, 2);
   const resources = catalog.nodes.filter(n => n.node_type === 'knowledge_base');
   const selected = resources.map(resource => {
     const result = resolveAccess(resource, models, undefined, catalog.nodes);
@@ -20,7 +21,10 @@ test('three declared capabilities and repository files keep four resources disti
     return result[0].entry_ref?.name || result[0].access_mode;
   });
   assert.equal(new Set(selected).size, 4);
-  assert.equal(models.find(m => m.kind === 'runbook_set').spec.skills.length, 1);
+  const spec = models.find(m => m.kind === 'runbook_set').spec;
+  assert.equal(spec.skills.length, 2);
+  assert.equal(spec.skills.filter(s => s.metadata?.role !== 'workspace_setup_guide').length, 1);
+  assert.equal(spec.toolkits.length, 3);
   assert.equal(buildEntities().length, 9);
   assert.equal(buildRelations().length, 8);
 });
@@ -79,7 +83,7 @@ function configuredManual() {
   binding.entry_ref.name = 'manual-search';
   const skill = models.find(m => m.kind === 'runbook_set').spec.skills[0];
   skill.name = 'manual-search';
-  skill.metadata = { binding_status: 'configured', executable: 'true' };
+  skill.metadata = { binding_status: 'configured', executable: 'true', setup_guide_ref: 'workspace-tool-setup' };
   return { resource, models };
 }
 test('configured declarations resolve exact native Skill IDs without implying host readiness', () => {
@@ -173,6 +177,7 @@ test('configured MCP bindings resolve while a Skill resource cannot use a Toolki
   const toolkit = models.find(m => m.kind === 'runbook_set').spec.toolkits[0];
   toolkit.name = 'case-wiki';
   toolkit.properties = { host_binding_ref: 'case-wiki-mcp', binding_status: 'configured', executable: 'true' };
+  toolkit.configs.connection = { status: 'configured', transport: 'streamable_http', url: 'https://tools.corp.test/wiki/mcp', authentication: { method: 'oauth' } };
   toolkit.tools[0].name = 'search-cases';
   toolkit.tools[0].properties = { binding_status: 'configured', executable: 'true' };
   assert.equal(resolveAccess(resource, models, '检索')[0].status, 'ready');
@@ -232,4 +237,229 @@ test('graph retirement rejects changed records and unreviewed attached relations
   delete state.entities[0].user_note;
   state.relations.push({ ...state.relations[0], __relation_type__: '另有关系', managed_by: 'another-owner' });
   assert.throws(() => planGraphRetirement(state), /unreviewed relation/);
+});
+
+function legacySourcesState() {
+  const entities = buildEntities().map(row => {
+    const mapping = sourceMigration.entities.find(m => m.resource_id === row.resource_id);
+    if (!mapping) return row;
+    const legacy = { ...row, __entity_type__: mapping.from_entity_type, __entity_id__: mapping.from_entity_id, source_kind: mapping.from_source_kind };
+    for (const name of Object.keys(legacy).filter(k => k.startsWith('access_'))) delete legacy[name];
+    return legacy;
+  });
+  const relations = buildRelations().map(row => {
+    for (const end of ['src', 'dest']) {
+      const mapping = sourceMigration.entities.find(m => nativeID(find(m.resource_id)) === row[`__${end}_entity_id__`]);
+      if (mapping) Object.assign(row, { [`__${end}_entity_id__`]: mapping.from_entity_id, [`__${end}_entity_type__`]: mapping.from_entity_type });
+    }
+    return row;
+  });
+  const models = [...clone(previous.elements.filter(m => !['runbook_set', 'runbook_link'].includes(m.kind) && m.name !== '知识库')), clone(buildModels().elements.find(m => m.name === '知识库')), clone(catalog.runbook), clone(catalog.runbook_link)];
+  const published = { workspace: catalog.workspace.id, managed_by: catalog.workspace.labels.catalog_id, models: clone(models), resources: clone(entities) };
+  return { state: { models, entities, relations }, published };
+}
+
+test('sources share one type and retain logical identities and provenance/storage roles', () => {
+  const models = buildModels().elements;
+  assert.deepEqual(models.filter(m => m.kind === 'entity_set').map(m => m.name).sort(), ['知识主题', '知识库', '知识来源'].sort());
+  assert.equal(models.length, 9);
+  const sources = catalog.nodes.filter(n => n.node_type === 'knowledge_source');
+  assert.deepEqual(sources.map(n => [n.resource_id, n.source_kind]), [['system:bpcs', '业务系统'], ['source:testcase-repository', '代码仓']]);
+  assert.equal(sources[0].access_mode, 'mcp');
+  assert.equal(sources[0].access_bindings[0].operation, '问题单查询');
+  assert.equal(sources[0].access_bindings[0].binding_status, 'placeholder');
+  assert.equal(sources[1].access_bindings.length, 0);
+  assert.equal(catalog.relations.filter(r => r.type === '来源于').length, 2);
+  assert.equal(catalog.relations.filter(r => r.type === '存放于').length, 1);
+});
+
+test('source bindings require the source RunbookLink and actual entity context', () => {
+  const { resource: manual, models } = configuredManual();
+  const source = { ...find('system:bpcs'), __domain__: catalog.domain, __entity_type__: '知识来源', access_mode: 'skill', access_bindings: clone(manual.access_bindings) };
+  assert.equal(resolveAccess(source, models, '检索')[0].status, 'ready');
+  assert.equal(resolveAccess(source, models.filter(m => m.name !== '知识来源挂接知识访问指引'), '检索')[0].status, 'blocked');
+  assert.equal(resolveAccess({ ...source, access_bindings: [] }, models, '检索')[0].status, 'blocked');
+});
+
+test('source retyping preserves extension fields, first-seen time, and relation annotations', () => {
+  const { state, published } = legacySourcesState();
+  state.entities[0].user_note = 'preserve source annotation';
+  state.entities[0].__first_observed_time__ = 12345;
+  state.relations[0].user_note = 'preserve edge annotation';
+  state.relations[0].__first_observed_time__ = 12345;
+  state.relations[0].src = 'computed old source';
+  state.relations[0].dest = 'computed old destination';
+  state.relations[0].relation = state.relations[0].__relation_type__;
+  preflight(state, buildModels(), published);
+  const migration = planSourceMigration(state);
+  assert.equal(migration.entities.length, 2);
+  assert.equal(migration.relations.length, 3);
+  const moved = buildEntities(state.entities).find(e => e.resource_id === 'system:bpcs');
+  assert.equal(moved.__entity_type__, '知识来源');
+  assert.equal(moved.user_note, state.entities[0].user_note);
+  assert.equal(moved.__first_observed_time__, 12345);
+  const movedEdge = buildRelations(state.relations)[0];
+  assert.equal(movedEdge.user_note, state.relations[0].user_note);
+  assert.equal(movedEdge.__first_observed_time__, 12345);
+  for (const name of ['src', 'dest', 'relation']) assert(!(name in movedEdge), 'Do not write computed topology aliases');
+});
+
+test('source migration refuses unregistered entities, foreign ownership, and extra edges', () => {
+  const { state } = legacySourcesState();
+  const unknown = clone(state);
+  unknown.entities.push({ ...unknown.entities[0], __entity_type__: '数据接口', __entity_id__: 'unregistered-api', resource_id: 'api:custom' });
+  assert.throws(() => planSourceMigration(unknown), /Unmapped entity/);
+  const foreign = clone(state);
+  foreign.entities[0].managed_by = 'someone-else';
+  assert.throws(() => planSourceMigration(foreign), /another owner/);
+  const extra = clone(state);
+  extra.relations.push({ ...extra.relations[0], __relation_type__: '另有关系' });
+  assert.throws(() => planSourceMigration(extra), /unreviewed relation/);
+});
+
+test('source migration protects changed live URLs and external model references', () => {
+  const { state, published } = legacySourcesState();
+  const modified = clone(state);
+  modified.entities.find(e => e.resource_id === 'source:testcase-repository').repository_url = 'https://git.corp.test/do-not-overwrite.git';
+  assert.throws(() => preflight(modified, buildModels(), published), /Resource drift/);
+  const referenced = clone(state);
+  referenced.models.push({ kind: 'entity_set_link', domain: catalog.domain, name: '用户自定义关系', spec: { src: { domain: catalog.domain, kind: 'entity_set', name: '业务系统' }, dest: { domain: catalog.domain, kind: 'entity_set', name: '知识库' } } });
+  assert.throws(() => preflight(referenced, buildModels(), published), /still references a retiring/);
+});
+
+test('source migration supports reviewed partial state and becomes a no-op after retirement', () => {
+  const { state, published } = legacySourcesState();
+  const target = buildModels();
+  const partial = clone(state);
+  partial.entities.push(...buildEntities(state.entities).filter(e => e.__entity_type__ === '知识来源'));
+  partial.models.push(...target.elements.filter(m => !partial.models.some(p => p.kind === m.kind && p.name === m.name)));
+  preflight(partial, target, published);
+  assert.equal(planSourceMigration(partial).entities.length, 2);
+  const completed = { models: target.elements, entities: buildEntities(state.entities), relations: buildRelations(state.relations) };
+  preflight(completed, target);
+  assert.deepEqual(planSourceMigration(completed), { entities: [], relations: [] });
+});
+
+function remoteToolkit() {
+  return { configs: { connection: { status: 'configured', transport: 'streamable_http', url: 'https://tools.corp.test/mcp', authentication: { method: 'oauth' } } } };
+}
+
+test('MCP connection requires portable endpoint metadata even for a known host alias', () => {
+  assert.equal(resolveMcpConnection({ properties: { host_binding_ref: 'installed-alias' } }).status, 'blocked');
+  const toolkit = remoteToolkit();
+  assert.equal(resolveMcpConnection(toolkit).status, 'ready');
+  toolkit.configs.connection.transport = 'sse';
+  assert.equal(resolveMcpConnection(toolkit).status, 'ready');
+  toolkit.configs.connection.transport = 'guess';
+  assert.equal(resolveMcpConnection(toolkit).status, 'blocked');
+});
+
+test('MCP rejects placeholder, relative, unsafe, and credential-bearing endpoint URLs', () => {
+  for (const url of ['https://example.invalid/mcp', '/mcp', 'tools.corp.test/mcp', 'file:///mcp', 'https://user:secret@tools.corp.test/mcp', 'https://tools.corp.test/mcp?token=secret', 'https://tools.corp.test/mcp#secret']) {
+    const toolkit = remoteToolkit();
+    toolkit.configs.connection.url = url;
+    const result = resolveMcpConnection(toolkit);
+    assert.equal(result.status, 'blocked', url);
+    assert.equal(result.url, undefined, 'Do not repeat unsafe URLs in resolver output');
+  }
+});
+
+test('MCP credentials resolve by host reference and inline values are never returned', () => {
+  const toolkit = remoteToolkit();
+  toolkit.configs.connection.authentication = { method: 'host_managed', credential_ref: 'vault:case-wiki' };
+  assert.equal(resolveMcpConnection(toolkit).status, 'ready');
+  toolkit.configs.connection.authentication.token = 'private-secret';
+  toolkit.configs.connection.headers = { Authorization: 'private-secret' };
+  const result = resolveMcpConnection(toolkit);
+  assert.equal(result.status, 'blocked');
+  assert(!JSON.stringify(result).includes('private-secret'));
+  toolkit.configs.connection.authentication = { method: 'host_managed', credential_ref: 'example-token' };
+  delete toolkit.configs.connection.headers;
+  assert.equal(resolveMcpConnection(toolkit).status, 'blocked');
+});
+
+test('stdio declares a fixed package version and launch contract without pretending it is installed', () => {
+  const toolkit = { configs: { connection: { status: 'configured', transport: 'stdio', command: 'node', args: ['server.js'], env_refs: { BPCS_TOKEN: 'HOST_BPCS_TOKEN' }, authentication: { method: 'none' } }, installation: { status: 'configured', mode: 'install_package', package_url: 'https://tools.corp.test/bpcs-server.zip', version: '1.2.3', instructions: 'Install the verified archive and launch the declared command.' } } };
+  const result = resolveMcpConnection(toolkit);
+  assert.equal(result.status, 'ready');
+  assert.equal(result.url, undefined);
+  assert.equal(result.host_installed, undefined);
+  assert.equal(resolveInstallation(toolkit, 'mcp', result).status, 'ready');
+  toolkit.configs.installation.version = 'latest';
+  assert.equal(resolveInstallation(toolkit, 'mcp', result).status, 'blocked');
+  assert.equal(resolveMcpConnection(toolkit).status, 'ready', 'Incomplete install metadata does not disable an existing configured host capability');
+  toolkit.configs.installation.version = '1.2.3';
+  toolkit.configs.connection.url = 'https://tools.corp.test/mcp';
+  assert.equal(resolveMcpConnection(toolkit).status, 'blocked');
+});
+
+test('setup guide bootstraps from inline text without needing platform or Skill installation', () => {
+  const result = resolveSetupGuide(catalog.runbook, 'workspace-tool-setup');
+  assert.equal(result.status, 'ready');
+  assert.equal(result.host_installation_required, false);
+  assert(result.instructions.includes('不需要先安装本指引'));
+  assert.equal(result.platform_status, 'blocked');
+  assert.equal(result.platform_url, undefined);
+  const { resource, models } = configuredManual();
+  const [access] = resolveAccess(resource, models);
+  assert.equal(access.status, 'ready', 'Placeholder platform does not disable an already-installed configured capability');
+  assert.equal(access.setup_guide.platform_status, 'blocked');
+});
+
+test('platform needs both a real URL and a non-placeholder installation prompt', () => {
+  const set = clone(catalog.runbook);
+  const guide = set.spec.skills.find(s => s.name === 'workspace-tool-setup');
+  Object.assign(guide.metadata, { platform_status: 'configured', platform_name: '企业工具中心', platform_url: 'https://tools.corp.test/catalog' });
+  assert.equal(resolveSetupGuide(set, guide.name).platform_status, 'blocked');
+  guide.metadata.installation_prompt = '按 {tool_name} 和 {tool_kind} 查找受信任版本，并核对 {host_name} 的安装步骤。';
+  assert.equal(resolveSetupGuide(set, guide.name).platform_status, 'ready');
+  guide.files = [];
+  assert.equal(resolveSetupGuide(set, guide.name).status, 'blocked');
+});
+
+test('setup instructions cannot be selected as a knowledge retrieval Skill', () => {
+  const { resource, models } = configuredManual();
+  resource.access_bindings[0].entry_ref.name = 'workspace-tool-setup';
+  const guide = models.find(m => m.kind === 'runbook_set').spec.skills.find(s => s.name === 'workspace-tool-setup');
+  Object.assign(guide.metadata, { binding_status: 'configured', executable: 'true' });
+  const result = resolveAccess(resource, models)[0];
+  assert.equal(result.status, 'blocked');
+  assert(result.reasons.some(s => s.includes('Tool setup guide cannot')));
+});
+
+test('BPCS original-ticket access remains distinct from case Wiki access', () => {
+  const models = buildModels().elements;
+  const bpcs = { ...find('system:bpcs'), __domain__: catalog.domain, __entity_type__: '知识来源' };
+  const [ticket] = resolveAccess(bpcs, models, '问题单查询');
+  const [wiki] = resolveAccess(find('kb:non-problem-cases'), models, '检索');
+  assert.notEqual(ticket.mcp_server_ref, wiki.mcp_server_ref);
+  assert.notEqual(ticket.mcp_tool_name, wiki.mcp_tool_name);
+  assert.equal(ticket.setup_guide.skill_id, wiki.setup_guide.skill_id);
+  assert.equal(ticket.status, 'blocked');
+  assert.equal(ticket.connection.status, 'blocked');
+  assert(!ticket.reasons.includes('No verified applicable RunbookLink'));
+});
+
+test('complete tool-specific remote setup can proceed without a configured platform', () => {
+  const toolkit = remoteToolkit();
+  toolkit.configs.installation = { status: 'configured', mode: 'register_remote', instructions: 'Register the declared endpoint using the host configuration, then rediscover tools.' };
+  assert.equal(resolveInstallation(toolkit, 'mcp', resolveMcpConnection(toolkit)).status, 'ready');
+  assert.equal(resolveSetupGuide(catalog.runbook, 'workspace-tool-setup').platform_status, 'blocked');
+  toolkit.configs.installation.mode = 'install_package';
+  assert.equal(resolveInstallation(toolkit, 'mcp', resolveMcpConnection(toolkit)).status, 'blocked');
+});
+
+test('Skill installation instructions resolve separately from resource configuration', () => {
+  const { resource, models } = configuredManual();
+  const skill = models.find(m => m.kind === 'runbook_set').spec.skills[0];
+  assert.equal(resolveAccess(resource, models)[0].installation.status, 'blocked');
+  skill.skill_url = 'https://tools.corp.test/skills/manual-search-2.1.0.zip';
+  Object.assign(skill.metadata, { installation_status: 'configured', installation_mode: 'install_skill', installation_version: '2.1.0', installation_instructions: 'Install the complete package into the host Skill directory and rediscover it.' });
+  const result = resolveAccess(resource, models)[0];
+  assert.equal(result.status, 'ready');
+  assert.equal(result.installation.status, 'ready');
+  assert.equal(result.setup_guide.platform_status, 'blocked');
+  assert.equal(result.host_verification_required, true);
+  skill.skill_url = 'https://example.invalid/skill.zip';
+  assert.equal(resolveAccess(resource, models)[0].installation.status, 'blocked');
 });

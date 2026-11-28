@@ -2,9 +2,9 @@
 
 中文：[测试知识检索编排设计](../../zh/architecture/test-knowledge-orchestrator.md)
 
-Date: 2026-11-27\
+Date: 2026-11-28\
 Target workspace: `knowledge-map`; domain: `知识地图`\
-Status: the shared access collection has been migrated into the local knowledge-map workspace. The retrieval Skill includes repository access and is implemented in this repository, not installed in a host or included in the published plugin. External connections remain placeholders; no real repository acquisition or external retrieval has run.
+Status: the shared access collection has been migrated into the local knowledge-map workspace. The retrieval Skill includes repository access and on-demand tool setup; source code and the OpenCode installation are verified separately. It is not included in the published plugin. External connections remain placeholders; no real repository acquisition or external retrieval has run.
 
 The workspace and four resource groups below belong to this knowledge-map design. They are not bundled quickstart data. Confirm that the target environment contains the relevant models and resources before use.
 
@@ -39,7 +39,7 @@ flowchart TD
   E --> F[调用 MCP 工具]
   E --> G[加载宿主 Skill]
   E --> H[定位代码仓副本]
-  E --> I[调用已配置的数据接口]
+  E --> I[调用来源的查询读取能力]
   H --> J{版本合适的副本是否存在}
   J -->|存在| K[读取 codedoc]
   J -->|不存在| L[按策略获取到宿主缓存]
@@ -82,9 +82,9 @@ This design resolves names in the host. A later general-runner extension could e
 
 `runbook_set` is a framework model kind. Named collections are model definitions; their Skill/Toolkit entries are configuration declarations, not runtime business entities.
 
-The legacy “非问题案例检索指引”, “测试设计图谱访问指引”, and “手册检索指引” definitions and their three RunbookLinks have been replaced with “知识访问指引” and one set-level RunbookLink. Cases, graph, and manual knowledge bases reference concrete entries through `access_bindings`; repository knowledge uses a repository-file binding. The separate local-manual source is now removed, and topics are test design, test development, and test execution; repository identity and the `codedoc/` storage relation remain.
+The three legacy access-guidance sets have been consolidated into one “知识访问指引” RunbookSet. Knowledge bases and knowledge sources each attach through their own RunbookLink. Case, graph, and manual bindings select concrete entries; repository knowledge uses repository files. The local-manual source was removed, and topics remain test design, test development, and test execution. BPCS and the repository now share the knowledge-source type, retaining logical resource IDs and the `codedoc/` storage relation.
 
-The set contains two MCP Toolkits and one Skill declaration for cases, graph access, and manual retrieval. The host starts `test-knowledge-orchestrator` directly, including its repository-file workflow. Neither the orchestrator nor its repository branch is declared as a Skill in this set.
+The set contains three MCP Toolkits for case Wiki, test-design graph, and original BPCS tickets. Its two Skill entries are the manual-retrieval declaration and inline “工具查找安装指引”; the latter is workspace guidance, not a knowledge-retrieval target. The host starts `test-knowledge-orchestrator` directly, including its repository-file workflow. Neither the orchestrator nor its repository branch is declared as a Skill in this set.
 
 RunbookLink still filters whole sets. Binding resolution and host execution select individual entries; native `list_skills` can return detail for explicit IDs. Capability declarations are reusable, and the set count need not match the knowledge-base count.
 
@@ -120,13 +120,16 @@ Declaring only the generic orchestrator in the set and storing all dedicated cap
 |---|---|
 | “知识库” EntitySet | Retain the existing type and four knowledge-base entities |
 | RunbookSet | One, named “知识访问指引”, containing actual access declarations in `skills` and `toolkits` |
-| RunbookLink | One set-level binding from “知识库” to “知识访问指引”; enables collection discovery without replacing per-resource entry selection |
-| Concrete access bindings | Each knowledge base owns `access_bindings`; MCP/Skill bindings reference set entries, repository files identify their mode and location, and both retain operations, selectors, and status |
+| “知识来源” EntitySet | Specific business systems, document platforms, and repositories, distinguished by source kind without duplicating objects |
+| RunbookLink | Two set-level bindings: knowledge bases and knowledge sources attach to the same “知识访问指引”; neither replaces per-resource selection |
+| Concrete access bindings | Knowledge bases and sources own `access_bindings`; MCP/Skill references set entries, repository files identify mode/location, and source bindings may be empty without inventing capabilities |
 | Retrieval orchestration | The host directly discovers `test-knowledge-orchestrator` for resource selection, planning, dispatch, and evidence synthesis; this set does not declare it as a resource-access entry |
 | Repository knowledge binding | Use `access_mode=repository_files` with the separate repository entity and relative `codedoc/` path; orchestration directly uses host Git/file tools without another Skill |
 | Host-private configuration | Local paths, connection-alias resolution, cache root, credentials, and actual available tools |
+| Tool connection and installation information | Toolkit `configs.connection` stores complete non-secret connection metadata; `configs.installation` stores dedicated setup instructions; Skill declarations store package URLs, versions, and instructions; credentials remain host references |
+| Workspace tool discovery/setup guide | `workspace-tool-setup` in the same RunbookSet, read directly; provides a shared platform and prompt when dedicated setup information is insufficient |
 
-`access_bindings` is a declared JSON-array business field on the “知识库” EntitySet, not a new entity category or built-in UModel routing feature. MCP/Skill bindings identify operations, RunbookSet entries, tool names where needed, resource selectors, and status. Repository-file bindings use `access_mode=repository_files` without set/entry references; they contain operations, repository references, relative paths, and status. Maintain external declarations in the set and repository handling within the retrieval Skill. Construct actual arguments from the host tool schema and keep credentials in the host.
+`access_bindings` is a declared JSON-array business field on the “知识库” and “知识来源” EntitySets, not a new entity category or built-in UModel routing feature. MCP/Skill bindings identify operations, RunbookSet entries, tool names where needed, resource selectors, and status. Repository-file bindings use `access_mode=repository_files` without set/entry references; they contain operations, repository references, relative paths, and status. Maintain external declarations in the set and repository handling within the retrieval Skill. Construct actual arguments from the host tool schema and keep credentials in the host.
 
 | Knowledge base | Access entry | Resource-specific binding |
 |---|---|---|
@@ -141,9 +144,60 @@ Execution: the host loads `test-knowledge-orchestrator` → queries and selects 
 
 This design preserves concrete capability declaration and discovery in UModel while keeping cross-source orchestration in the host. It still requires reference validation and host selection by resource; RunbookLink does not automatically filter individual entries. If entity context alone must make Query Service return only applicable entries, extend the native entry-selection contract or split sets by applicability. Do not claim that the current set-level link already provides that behavior.
 
-Declarations, resource bindings, and review examples are generated from one catalog. After the shared-set migration, repository-access rules were integrated into retrieval orchestration and the separate repository Skill and declaration were removed. There are still 11 model elements, 9 resource entities, and 8 relations. Initial topic coverage is graph → test design, repository knowledge → test development, cases → test execution, and NV / AT / MML → both development and execution; new classifications are marked proposed. Actual MCP/manual/repository access and host installation remain unverified; discoverable declarations do not establish working external retrieval.
+Declarations, resource bindings, and review examples are generated from one catalog. There are 3 EntitySets, 3 EntitySetLinks, 1 RunbookSet, and 2 RunbookLinks: 9 model definitions, 9 entities, and 8 relations. The graph covers design, repository knowledge covers development, cases cover execution, and NV / AT / MML covers development and execution; initial new classifications remain proposed. Host installation is verified separately; actual MCP/manual/repository access is still unconnected.
+
+### 3.5 Knowledge sources and access operations
+
+“知识来源” represents a source role; business systems, document platforms, and repositories are source kinds. BPCS retains `resource_id=system:bpcs`, and the repository retains `resource_id=source:testcase-repository`. Do not duplicate an object under two source categories. Native entity addresses migrate with the type, and connected edges are redirected.
+
+“来源于” denotes provenance; “存放于” denotes content location. A repository can play both roles. Individual tickets, document passages, and source files remain retrieval evidence references rather than being bulk-imported into the map.
+
+The empty “数据接口” entity type is removed. Sources use `access_bindings` to reference real MCP/Skill search, read, and download operations. BPCS is confirmed to use MCP and has a separate placeholder “问题单查询” binding; its actual endpoint, tool, and parameters remain unspecified. The repository source has no direct query binding. Case-Wiki MCP retrieval must not impersonate current BPCS-ticket queries. Future document platforms follow the same pattern.
+
+Reconsider an interface entity only when independent version, ownership, status, or caller-dependency management is needed. Real contracts and host permissions remain mandatory.
 
 Add further RunbookSets when independent workflows such as knowledge quality checks or publishing arise. Adding a knowledge base or changing its retrieval backend alone does not require a new set.
+
+### 3.6 Tool installation information and automatic setup
+
+For “query the current status of a BPCS ticket,” the host selects `system:bpcs` and resolves its ticket-query binding. If the tool is installed and its identity, permissions, and contract match, query directly. Otherwise, first use that Toolkit's complete connection information and dedicated instructions to register MCP. If those details are insufficient, read the workspace setup guide and find verified information on its configured platform. After setup, rediscover the required tool and schema, then resume the original query.
+
+| Layer | Information and location | Responsibility |
+|---|---|---|
+| MCP service connection | Toolkit `configs.connection`: status, transport, complete endpoint URL or local launch contract, authentication references | Multiple tools share one server configuration; do not duplicate it per method |
+| MCP service setup instructions | Toolkit `configs.installation`: status, mode, instructions, documentation URL; local packages also require package URL and fixed version | Remote mode `register_remote`; local mode `install_package` |
+| Skill installation instructions | Native `skill_url`; `metadata.installation_status/mode/version/documentation_url/instructions` | Install the complete external package; record compatibility/dependencies in `compatibility`; resource Skill implementation need not be embedded |
+| Workspace guide | `workspace-tool-setup` in the same RunbookSet, role `workspace_setup_guide` | Read inline SKILL.md directly; supplies platform, prompt, and common setup rules, and cannot be a resource access target |
+| Orchestration and host | `test-knowledge-orchestrator` and host tools | Detect missing capabilities, install/register, rediscover and verify, then resume retrieval |
+
+A remote MCP address must be the complete service endpoint, not only an alias or a documentation page. Connecting to a remote service does not require installing its server software. Local stdio MCP needs a package, dependencies, and launch command/arguments. Share public installation metadata, but keep tokens, passwords, actual headers, and environment values in the host; the map stores authentication references only.
+
+The following non-executable placeholder uses knowledge-map conventions inside the native Toolkit's open `configs` container:
+
+```json
+{
+  "connection": {
+    "status": "placeholder",
+    "transport": "streamable_http",
+    "url": "https://example.invalid/mcp/bpcs-tickets",
+    "authentication": { "method": "host_managed", "credential_ref": "example-bpcs-credential" }
+  },
+  "installation": {
+    "status": "placeholder",
+    "mode": "register_remote",
+    "documentation_url": "https://example.invalid/tool-platform/mcp/bpcs-tickets",
+    "instructions": "按真实接入文档注册完整端点，解析宿主认证引用，连接后重新发现问题单查询工具与参数。"
+  }
+}
+```
+
+`workspace-tool-setup.metadata` centrally stores `platform_name`, `platform_url`, `platform_status`, and `installation_prompt`. These currently contain xx平台, a placeholder URL, and a placeholder prompt. Prefer dedicated tool information, falling back to the platform only when needed. An unconfigured platform does not disable an installed capability or complete dedicated setup instructions. If neither source is sufficient, return blocked without inventing package names, commands, or addresses.
+
+Plan-only mode does not install, register, authenticate, or visit the installation platform. During execution, the host automatically performs setup within the task's authorization and host permissions; existing authorization need not be requested again, and instructions cannot grant new permissions. Preserve existing configuration and same-name connections pointing elsewhere. Report specific blockers when login, installation permission, or session reload is unavailable. The main Agent manages shared setup to avoid duplicate worker installations.
+
+Separate resource configuration `ready|blocked`, dedicated installation information `installation.status`, and actual host capability `available|missing|blocked`. Missing installation details do not disable an installed tool. Rediscover, load, and verify identity and current schemas after installation; successful file copying or configuration writes prove neither callability nor retrieval success. Limit each missing target to one lookup, one setup action, and one rediscovery, with at most one transient retry, all within the plan's budget.
+
+The deterministic script validates and returns connection metadata, installation information, and guidance; UModel does not run installation steps. A capable host Agent follows the [tool setup reference](../../../skills/test-knowledge-orchestrator/references/tool-setup.md). No cross-host automatic installer service is implemented.
 
 ## 4. Resource routing
 
@@ -154,11 +208,17 @@ Add further RunbookSets when independent workflows such as knowledge quality che
 | 用例代码仓知识 | Test flow, structure, implementation meaning | Resolve/acquire repository and read `codedoc/` | Repository identity, actual commit, relative path, lines or section |
 | NV / AT / MML 知识库 | Commands, parameters, values, manual constraints | Host Skill loaded by its actual name | Manual, version, section/page or source fragment |
 
-A business-system node is not itself an executable endpoint. Current business facts require a registered “数据接口” operation and actual access contract. The initial catalog has no business API instances; do not infer endpoints from the BPCS name.
+A business system is registered as a knowledge source. Current ticket facts require resolvable operations on that source, a real access contract, and host permission; no separate “数据接口” entity is required. BPCS has a separate placeholder MCP binding. Do not infer endpoints from its name or substitute historical cases for current ticket records.
 
 Apply hard product, version, language, and access constraints before ranking relevance and availability. Report an unavailable preferred source as a gap; a fallback must not impersonate that source.
 
-### 4.1 Placeholder access names
+### 4.1 How intent selects resources
+
+Descriptions are the main evidence, together with `content_summary`, knowledge categories, topic relations, source roles, and registered product/version/time/coverage boundaries. The host Agent currently makes this semantic judgment; no separate intent classifier or vector routing index is implemented. Resource selection and tool setup are separate: `access_bindings` determines how to access a resource, not its relevance. Missing tools must not turn historical cases into current business facts.
+
+“Experience with similar symptoms” maps to case Wiki; “the current status of a BPCS ticket” maps to the business source; “a test case's initialization flow” maps to codedoc; “constraints on an AT parameter” maps to manuals. Plans retain the matching description/topic and selection rationale. Broad descriptions or unknown scope require bounded clarification/discovery, without fabricated scores or querying every resource.
+
+### 4.2 Placeholder access names
 
 Maintain fictional values in [catalog.json](../../../examples/knowledge-map/catalog.json) and generate [access-bindings.example.json](../../../skills/test-knowledge-orchestrator/references/access-bindings.example.json) for review. The generated file is not a native import payload or active host configuration and should not be edited manually.
 
@@ -166,10 +226,11 @@ Maintain fictional values in [catalog.json](../../../examples/knowledge-map/cata
 |---|---|
 | 非问题案例库 | MCP server: `example-non-problem-wiki`; tool: `example-search-non-problem-cases` |
 | 测试设计领域知识图谱 | MCP server: `example-test-design-graph`; tool: `example-query-test-design-graph` |
+| BPCS问题确认单系统 | MCP server: `example-bpcs-tickets`; tool: `example-query-bpcs-tickets`; complete endpoint in Toolkit `configs.connection` |
 | NV / AT / MML 知识库 | Skill: `example-search-nv-at-mml-manuals` |
 | 用例代码仓 | URL: `https://example.invalid/testcase-repository.git`; knowledge path: `codedoc/` |
 
-The file also provides collection placeholders. The `collection_id` / `graph_id` parameter names must be checked against actual tool schemas; they do not establish a backend contract. All four resource bindings have `binding_status=placeholder` and `executable=false`; all set declarations are also placeholders, and repository files have no separate Skill declaration. After verifying actual entries, parameters, and host capabilities, update the corresponding declarations and bindings, then build, validate, and apply.
+The file also provides collection placeholders. The `collection_id` / `graph_id` parameter names must be checked against actual tool schemas; they do not establish a backend contract. The four knowledge-base bindings and BPCS binding have `binding_status=placeholder` and `executable=false`; capability, connection, and installation details remain unverified. The shared setup instructions are readable, but their platform is a placeholder. Repository files have no separate Skill declaration. After verifying entries, parameters, and setup information, update the declarations and bindings, then build, validate, and apply.
 
 Explicitly marked placeholder declarations are imported into the shared set to verify discovery and entry selection. The resolver and retrieval Skill block placeholder calls and repository acquisition; these flags are catalog/host conventions, not a built-in UModel execution-disable switch.
 
@@ -312,7 +373,8 @@ repositories:
 | [UModel discovery reference](../../../skills/test-knowledge-orchestrator/references/umodel-discovery.md) | Resource/Runbook queries, entity context, host name resolution |
 | [Repository access reference](../../../skills/test-knowledge-orchestrator/references/repository-access.md) | Branch within the retrieval Skill: checkout reuse/acquisition, versions, cache, knowledge paths |
 | [Query delegation reference](../../../skills/test-knowledge-orchestrator/references/query-delegation.md) | Direct calls versus subagent dispatch, task scope, evidence collection, and dependency checks |
-| [Placeholder access example](../../../skills/test-knowledge-orchestrator/references/access-bindings.example.json) | Generated declarations and four resource bindings; explicitly non-executable |
+| [Placeholder access example](../../../skills/test-knowledge-orchestrator/references/access-bindings.example.json) | Generated capability/installation declarations, four knowledge-base bindings, and two sources; BPCS has a placeholder MCP binding, the repository source has no direct binding |
+| [Tool setup reference](../../../skills/test-knowledge-orchestrator/references/tool-setup.md) | Prefer dedicated setup instructions, use the shared platform as fallback, and verify after automatic setup |
 | [Binding resolver](../../../skills/test-knowledge-orchestrator/scripts/resolve-access.cjs) | Set/entry references, configuration states, and resource parameters |
 | [Workspace registration package](../../../examples/knowledge-map/README.md) | Authoritative catalog, build, migration, and live read-back commands |
 
@@ -336,7 +398,7 @@ Initially the host can call existing Git and file tools directly from these inst
 | Documentation source version differs | Report the mismatch rather than inferring synchronization from location |
 | One source unavailable | Continue independent steps and report partial coverage |
 
-The current delivery includes the registration package, one retrieval Skill with repository access, a deterministic resolver, and tests, supporting local migration, exact Skill-ID queries, and idempotent read-back. See the [review guide](../guides/test-knowledge-orchestrator-review.md) for separate OpenCode installation and trials. No plugin publication, placeholder repository clone, or RAG rebuild ran. External integration still requires actual repository/MCP/manual references, resource selectors, and host capability verification.
+The current delivery includes the registration package, a retrieval Skill with repository access and on-demand setup, a deterministic resolver, and tests, supporting exact Skill/setup-guide discovery and idempotent read-back. See the [review guide](../guides/test-knowledge-orchestrator-review.md) for OpenCode installation and trials. No plugin publication, placeholder repository clone, or RAG rebuild ran. External integration still requires a real repository URL, three MCP endpoints and server/tool identities, the manual Skill package/version, dedicated installation instructions and shared platform details, selectors, and host verification.
 
 Acceptance has three layers: Skill structure and local references; discovery queries against a real UModel connection; external retrieval against real repository/MCP/manual access. Passing earlier layers does not prove the last. Maintain the repository draft with both language versions; earlier user-directory artifacts remain historical snapshots.
 

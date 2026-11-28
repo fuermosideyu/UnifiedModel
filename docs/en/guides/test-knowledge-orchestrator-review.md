@@ -28,7 +28,7 @@ These are project review criteria, not a ranking of Skills. Official examples in
 - Resolver and catalog regressions: `node --test examples/knowledge-map/access.test.cjs`.
 - Live directory queries: `node examples/knowledge-map/workspace.cjs verify`, using the existing local UModel without restarting the memory service.
 - Host installation: compare every file hash and confirm name/location with `opencode debug skill`.
-- Model behavior: [skill-evals.json](../../../examples/knowledge-map/skill-evals.json) contains 9 scenarios. Fix the model, fixtures, and versions; run isolated sessions and retain tool traces. Currently marked not run.
+- Model behavior: [skill-evals.json](../../../examples/knowledge-map/skill-evals.json) contains 14 scenarios covering dedicated setup instructions, platform fallback, failed session reload, and content relevance. Fix the model, fixtures, and versions; run isolated sessions and retain tool traces. Currently marked not run.
 - Real upstream integration: case MCP, graph MCP, manual Skill, and repository remain placeholders. Do not report successful Wiki/RAG/code retrieval.
 
 Static and deterministic checks do not establish activation accuracy, end-to-end success rate, or latency gains. Run scenarios with the actual OpenCode model and improve from observed failures rather than only adding rules.
@@ -38,6 +38,10 @@ Validation on 2026-11-27 passed: 22 Node tests, 8 live directory queries, Skill 
 Model behavior evaluation and real upstream retrieval were not run. `make guard` / `make test-service` were not run because public APIs, service boundaries, Query Service, the MCP server, and Web UI were unchanged. Existing unrelated dirty files were preserved; `git diff --check` passed.
 
 ## Installation and first trial
+
+2026-11-28 update: tool declarations contain complete MCP connection metadata and dedicated installation instructions; the same RunbookSet includes a directly readable setup guide. Orchestration prefers tool-specific information, falls back to the shared platform, and rediscovers/verifies capabilities after setup. Plan-only mode does not install. Descriptions, topics, and scope drive resource selection; transport and installation status do not establish relevance.
+
+This update passed 38 Node tests, 12 live catalog queries (including inline guide text and metadata read-back), Skill validation, 153 native example validations, and paired code-block checks. The second workspace apply produced zero writes. OpenCode 1.19.5 discovered the updated Skill; all 9 installed files match source hashes and the configuration hash is unchanged. Backups and verification records are in `.run/knowledge-map/tool-setup-20261128/`. Real MCP/Skill installation, upstream retrieval, and model behavior evaluation were not run: endpoints, packages, and platform details remain placeholders. Core API, service, query, and MCP implementations were unchanged, so service-level guard/tests were not run.
 
 The installed OpenCode version was measured as 1.19.5; use V1 discovery rules. The global target is `~/.config/opencode/skills/test-knowledge-orchestrator/`. Copy the full directory without changing providers, models, permissions, or MCP configuration.
 

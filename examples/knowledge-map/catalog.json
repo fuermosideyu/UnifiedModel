@@ -20,7 +20,20 @@
   "nodes": [
     {
       "resource_id": "system:bpcs",
-      "node_type": "business_system",
+      "node_type": "knowledge_source",
+      "source_kind": "业务系统",
+      "access_mode": "mcp",
+      "access_bindings": [
+        {
+          "operation": "问题单查询",
+          "runbook_ref": { "domain": "知识地图", "kind": "runbook_set", "name": "知识访问指引" },
+          "entry_ref": { "section": "toolkits", "name": "example-bpcs-tickets", "tool_name": "example-query-bpcs-tickets" },
+          "selection_parameters": {},
+          "binding_status": "placeholder",
+          "executable": false,
+          "pending_items": ["真实 BPCS MCP 完整端点地址及传输方式", "真实 server/tool 名称、认证引用和问题单查询参数契约"]
+        }
+      ],
       "display_name": "BPCS问题确认单系统",
       "description": "问题确认单的业务系统，是非问题案例库的原始业务资料来源。",
       "lifecycle_status": "active",
@@ -32,8 +45,8 @@
       "documentation_ref": "",
       "verification_status": "unverified",
       "pending_items": [
-        "系统访问地址",
-        "数据 API 契约（如需接入）"
+        "真实 BPCS MCP 完整端点地址及传输方式",
+        "真实 server/tool 名称、认证引用和问题单查询参数契约"
       ]
     },
     {
@@ -136,12 +149,14 @@
     },
     {
       "resource_id": "source:testcase-repository",
-      "node_type": "source_collection",
+      "node_type": "knowledge_source",
+      "access_mode": "",
+      "access_bindings": [],
       "display_name": "用例代码仓",
       "description": "用例代码知识的源代码仓，同时保存根目录 codedoc 下的逆向知识文档。仓库地址尚未提供有效值。",
       "lifecycle_status": "active",
       "registration_status": "needs_details",
-      "source_kind": "code_repository",
+      "source_kind": "代码仓",
       "repository_url": "https://example.invalid/testcase-repository.git",
       "repository_url_hint": "http\\:///xxxx",
       "repository_url_status": "placeholder",
@@ -352,7 +367,7 @@
       "assertion_scope": "resource_purpose_classification"
     }
   ],
-  "model_revision": "shared-access-v4-integrated-repository",
+  "model_revision": "shared-access-v6-tool-setup",
   "runbook": {
     "kind": "runbook_set",
     "domain": "知识地图",
@@ -367,6 +382,20 @@
             "en_us": "案例知识访问"
           },
           "toolkit_type": "mcp",
+          "configs": {
+            "connection": {
+              "status": "placeholder",
+              "transport": "streamable_http",
+              "url": "https://example.invalid/mcp/non-problem-wiki",
+              "authentication": { "method": "host_managed", "credential_ref": "example-wiki-credential" }
+            },
+            "installation": {
+              "status": "placeholder",
+              "mode": "register_remote",
+              "documentation_url": "https://example.invalid/tool-platform/mcp/non-problem-wiki",
+              "instructions": "核对完整端点与传输方式，按宿主当前版本新增或复用同一端点的 MCP 配置；从宿主解析认证引用，连接后列出工具并确认案例检索工具及参数。禁止覆盖指向其他端点的同名连接。"
+            }
+          },
           "description": {
             "zh_cn": "占位声明：真实宿主名称与参数尚未核验，不可执行。",
             "en_us": "占位声明：真实宿主名称与参数尚未核验，不可执行。"
@@ -374,7 +403,8 @@
           "properties": {
             "binding_status": "placeholder",
             "executable": "false",
-            "host_binding_ref": "example-non-problem-wiki"
+            "host_binding_ref": "example-non-problem-wiki",
+            "setup_guide_ref": "workspace-tool-setup"
           },
           "tools": [
             {
@@ -397,6 +427,20 @@
             "en_us": "测试设计图谱访问"
           },
           "toolkit_type": "mcp",
+          "configs": {
+            "connection": {
+              "status": "placeholder",
+              "transport": "streamable_http",
+              "url": "https://example.invalid/mcp/test-design-graph",
+              "authentication": { "method": "host_managed", "credential_ref": "example-graph-credential" }
+            },
+            "installation": {
+              "status": "placeholder",
+              "mode": "register_remote",
+              "documentation_url": "https://example.invalid/tool-platform/mcp/test-design-graph",
+              "instructions": "核对完整端点与传输方式，按宿主当前版本注册图谱 MCP 并完成宿主认证；重新发现图查询工具与参数，确认图谱选择参数仍限定到目标资源。"
+            }
+          },
           "description": {
             "zh_cn": "占位声明：真实宿主名称与参数尚未核验，不可执行。",
             "en_us": "占位声明：真实宿主名称与参数尚未核验，不可执行。"
@@ -404,7 +448,8 @@
           "properties": {
             "binding_status": "placeholder",
             "executable": "false",
-            "host_binding_ref": "example-test-design-graph"
+            "host_binding_ref": "example-test-design-graph",
+            "setup_guide_ref": "workspace-tool-setup"
           },
           "tools": [
             {
@@ -417,6 +462,34 @@
                 "binding_status": "placeholder",
                 "executable": "false"
               }
+            }
+          ]
+        },
+        {
+          "name": "example-bpcs-tickets",
+          "display_name": { "zh_cn": "BPCS问题单查询", "en_us": "BPCS问题单查询" },
+          "toolkit_type": "mcp",
+          "description": { "zh_cn": "BPCS 原始问题单查询已确认通过 MCP；端点、工具与参数为待补占位，不与案例 Wiki 混用。", "en_us": "BPCS 原始问题单查询已确认通过 MCP；端点、工具与参数为待补占位，不与案例 Wiki 混用。" },
+          "configs": {
+            "connection": {
+              "status": "placeholder",
+              "transport": "streamable_http",
+              "url": "https://example.invalid/mcp/bpcs-tickets",
+              "authentication": { "method": "host_managed", "credential_ref": "example-bpcs-credential" }
+            },
+            "installation": {
+              "status": "placeholder",
+              "mode": "register_remote",
+              "documentation_url": "https://example.invalid/tool-platform/mcp/bpcs-tickets",
+              "instructions": "按 BPCS MCP 的真实接入文档，在宿主注册 connection.url 并解析认证引用；连接后重新发现问题单查询工具与即时 schema，确认目标是原始 BPCS 系统而非案例 Wiki。"
+            }
+          },
+          "properties": { "binding_status": "placeholder", "executable": "false", "host_binding_ref": "example-bpcs-tickets", "setup_guide_ref": "workspace-tool-setup" },
+          "tools": [
+            {
+              "name": "example-query-bpcs-tickets",
+              "display_name": { "zh_cn": "查询BPCS问题单", "en_us": "查询BPCS问题单" },
+              "properties": { "binding_status": "placeholder", "executable": "false" }
             }
           ]
         }
@@ -435,10 +508,45 @@
           "metadata": {
             "binding_status": "placeholder",
             "executable": "false",
-            "host_resolution": "name"
+            "host_resolution": "name",
+            "setup_guide_ref": "workspace-tool-setup",
+            "installation_status": "placeholder",
+            "installation_mode": "install_skill",
+            "installation_documentation_url": "https://example.invalid/tool-platform/skills/nv-at-mml",
+            "installation_version": "待填写",
+            "installation_instructions": "【占位：补充真实包地址、固定版本、宿主兼容性和依赖步骤】将完整 Skill 包安装到宿主支持的目录，保留 scripts 与 references，重新发现并加载确认名称及所需工具。"
           }
+        },
+        {
+          "name": "workspace-tool-setup",
+          "display_name": { "zh_cn": "工具查找安装指引", "en_us": "工具查找安装指引" },
+          "description": { "zh_cn": "工作区统一的工具发现、安装与 MCP 注册连接指引。以模型中的内嵌说明直接读取，不需要先安装本指引，不作为知识库检索入口。", "en_us": "工作区统一的工具发现、安装与 MCP 注册连接指引。以模型中的内嵌说明直接读取，不需要先安装本指引，不作为知识库检索入口。" },
+          "metadata": {
+            "role": "workspace_setup_guide",
+            "delivery": "inline_instructions",
+            "platform_name": "xx平台",
+            "platform_url": "https://example.invalid/tool-platform",
+            "platform_status": "placeholder",
+            "installation_prompt": "【占位：替换为 xx 平台真实查找安装提示词】在 {platform_url} 查找名称为 {tool_name}、类型为 {tool_kind} 的工具，核对发布者、版本和宿主 {host_name} 兼容性，获取官方安装或连接步骤；遵循宿主权限，保留现有配置，完成后重新发现并核对所需能力。"
+          },
+          "files": [
+            {
+              "name": "SKILL.md",
+              "content": "---\nname: workspace-tool-setup\ndescription: 当知识地图选定的 MCP 或 Skill 在宿主中缺失时，查找可信安装来源、注册连接并验证可用性。\n---\n# 工具查找安装指引\n\n这是同一 RunbookSet 中可直接读取的工作区指引，不需要先安装本指引。平台和安装提示词取本条目的 metadata。\n\n1. 先记录已选资源、精确 Skill 名称或 MCP server/tool、所需操作和宿主版本；检查实际注册表，不能把模型声明当作已安装。\n2. 只生成计划时列出缺失能力，不安装、不注册、不认证、不查询外部资源。入口、端点或选择参数为占位时停止执行，列出待补项。\n3. 优先读取工具自己的安装说明：MCP Toolkit 使用 configs.installation，资源 Skill 使用 skill_url 与 metadata.installation_*。完整说明且宿主允许时自动接入；说明不足才按统一平台查找。配置完整、安装资料完整和宿主可用分别判断，已有能力不依赖安装资料完整。\n4. 远程 MCP 使用所选 Toolkit configs.connection 的完整 url、transport 和认证引用，由宿主注册/连接；文档地址不是 MCP 端点，连接远程服务不等于安装服务端。宿主已经有同名连接时核对实际端点，不覆盖不同目标。\n5. Skill 缺失时，按真实 skill_url 或本条目 metadata 的统一平台与安装提示词查找；本地 stdio MCP 还需可信包地址、版本、启动命令和依赖。xx平台、example.invalid、占位提示词不得触发下载或安装，不从名称猜包名或命令。\n6. 在宿主允许的范围内按可信来源的实际步骤操作，保留现有配置。凭据在宿主解析或交互认证，只保存引用，不写入共享地图。没有写配置、安装或认证能力时报告具体限制。\n7. 对每个缺失目标最多一次发现、一次安装/注册和一次重新发现；临时错误最多重试一次，禁止递归安装本指引或编排 Skill。安装失败只阻断依赖该工具的步骤。\n8. 完成后重新加载/发现 Skill 或 MCP，确认真实名称、连接身份、所需工具及即时参数 schema，再恢复原检索计划。仅复制文件或写配置不能证明可用；必须区分配置完整、宿主已发现、真实检索成功。\n"
+            }
+          ]
         }
       ]
+    }
+  },
+  "source_runbook_link": {
+    "kind": "runbook_link",
+    "domain": "知识地图",
+    "name": "知识来源挂接知识访问指引",
+    "version": "v1.0.0",
+    "spec": {
+      "src": { "domain": "知识地图", "kind": "entity_set", "name": "知识来源" },
+      "dest": { "domain": "知识地图", "kind": "runbook_set", "name": "知识访问指引" }
     }
   },
   "runbook_link": {

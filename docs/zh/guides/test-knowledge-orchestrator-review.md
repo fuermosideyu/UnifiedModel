@@ -28,7 +28,7 @@
 - 解析器与目录回归：`node --test examples/knowledge-map/access.test.cjs`。
 - 实际目录查询：`node examples/knowledge-map/workspace.cjs verify`，走现有本地 UModel；不重启内存服务。
 - 宿主安装：对比全部文件哈希，并用 `opencode debug skill` 确认名称与位置。
-- 模型行为：[skill-evals.json](../../../examples/knowledge-map/skill-evals.json) 提供 9 个场景。固定模型、工具夹具与版本，独立会话运行并保存工具轨迹；目前标记为未运行。
+- 模型行为：[skill-evals.json](../../../examples/knowledge-map/skill-evals.json) 提供 14 个场景，覆盖专用说明接入、平台补充安装、会话重载失败与内容相关性。固定模型、工具夹具与版本，独立会话运行并保存工具轨迹；目前标记为未运行。
 - 真实外部接入：案例 MCP、图谱 MCP、手册 Skill 与仓库仍为占位，不能报告 Wiki/RAG/代码检索成功。
 
 静态和确定性测试不等于触发准确率、端到端成功率或耗时改善。使用实际 OpenCode 模型跑场景后，再依据错误轨迹迭代，避免只增加规则。
@@ -38,6 +38,10 @@
 没有运行模型行为评测或真实上游检索。未运行 `make guard` / `make test-service`：本次未改公共 API、服务边界、Query Service、MCP 服务或 Web UI。已有无关脏文件保持原状；`git diff --check` 通过。
 
 ## 安装与首轮试用
+
+2026-11-28 更新：工具声明补完整 MCP 连接信息与专用安装说明；同一 RunbookSet 增加可直接读取的工具查找安装指引。编排优先工具专用信息，缺失再查统一平台，接入后重新发现与验证；计划模式不安装。内容描述、主题和范围作为资源选择依据，访问方式与安装状态不代替相关性。
+
+本次通过 38 项 Node 测试、12 条在线目录查询（含内嵌指引正文和 metadata 回读）、Skill 结构校验、153 项示例原生校验及中英文代码块一致性检查。工作区第二次 apply 为 0 次写入。OpenCode 1.19.5 发现更新后的同名 Skill，9 个安装文件与源文件哈希一致，配置文件哈希未变；备份和验证记录保存在 `.run/knowledge-map/tool-setup-20261128/`。未运行真实 MCP/Skill 安装、上游检索或模型行为评测，实际地址、包与平台仍占位。未改核心 API、服务、查询和 MCP 实现，未运行服务级 guard/test。
 
 本机 OpenCode 实测为 1.19.5，采用 V1 发现规则。全局安装目标为 `~/.config/opencode/skills/test-knowledge-orchestrator/`；复制完整目录，不修改 provider、模型、权限或 MCP 配置。
 

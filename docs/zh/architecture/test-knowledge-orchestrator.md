@@ -2,9 +2,9 @@
 
 English: [Test Knowledge Orchestrator Design](../../en/architecture/test-knowledge-orchestrator.md)
 
-日期：2026-11-27\
+日期：2026-11-28\
 适用工作区：`knowledge-map`；域：`知识地图`\
-状态：共享访问集合已迁移到本地知识地图工作区；检索编排 Skill 内含代码仓访问分支，已在当前仓库实现，尚未安装到宿主或加入发布插件。外部连接仍为占位，未执行真实仓库下载或外部知识检索。
+状态：共享访问集合已迁移到本地知识地图工作区；检索编排 Skill 内含代码仓访问和按需工具接入分支，源代码与 OpenCode 安装分别核验，未加入发布插件。外部连接仍为占位，未执行真实仓库下载或外部知识检索。
 
 `knowledge-map` 和下面四类资源来自本次业务工作区设计，不是仓库默认 quickstart 自带的数据；使用前须确认实际环境已登记相应模型与资源。
 
@@ -39,7 +39,7 @@ flowchart TD
   E --> F[调用 MCP 工具]
   E --> G[加载宿主 Skill]
   E --> H[定位代码仓副本]
-  E --> I[调用已配置的数据接口]
+  E --> I[调用来源的查询读取能力]
   H --> J{版本合适的副本是否存在}
   J -->|存在| K[读取 codedoc]
   J -->|不存在| L[按策略获取到宿主缓存]
@@ -82,9 +82,9 @@ flowchart TD
 
 `runbook_set` 是一个框架模型类别，具名集合是模型定义，集合内 Skill/Toolkit 是配置声明，不是运行时业务实体。
 
-旧版“非问题案例检索指引”“测试设计图谱访问指引”“手册检索指引”及其三条 RunbookLink 已由“知识访问指引”和一条集合级 RunbookLink 替代。案例、图谱和手册知识库通过 `access_bindings` 引用集合里的实际条目，代码仓知识使用仓库文件绑定。当前已移除独立本地手册资料源，主题按测试设计、测试开发、测试执行划分；代码仓身份和 `codedoc/` 存放关系保留。
+旧版三套访问指引已合并为一个“知识访问指引”RunbookSet。“知识库”和“知识来源”各有一条 RunbookLink 挂接该集合；案例、图谱和手册通过资源绑定选择条目，代码仓知识使用仓库文件绑定。独立本地手册来源已移除，主题为测试设计、测试开发、测试执行；BPCS 与代码仓统一归入知识来源，原始资源标识和 `codedoc/` 存放关系保留。
 
-当前集合有两个 MCP Toolkit、一个 Skill 声明，分别用于案例访问、图谱访问和手册检索。跨库编排 Skill `test-knowledge-orchestrator` 由宿主直接启动，内含仓库文件处理流程；编排入口和仓库分支均不在集合中另作 Skill 声明。
+当前集合有三个 MCP Toolkit，分别用于案例 Wiki、测试图谱和 BPCS 原始问题单；两个 Skill 条目分别为手册检索声明、内嵌“工具查找安装指引”。后者是工作区说明，不是知识检索入口。跨库编排 Skill `test-knowledge-orchestrator` 由宿主直接启动，内含仓库文件处理流程；编排入口和仓库分支均不在集合中另作 Skill 声明。
 
 RunbookLink 仍只筛选整个集合。具体条目选择由绑定解析器和宿主执行；原生 `list_skills` 支持按明确 ID 返回 Skill 详情。能力声明可以复用，集合数量无需与知识库数量相等。
 
@@ -120,13 +120,16 @@ RunbookLink 仍只筛选整个集合。具体条目选择由绑定解析器和�
 |---|---|
 | “知识库”EntitySet | 保留现有类型和四个知识库实体 |
 | RunbookSet | 一个，名称“知识访问指引”；在 `skills`、`toolkits` 中登记实际访问能力声明 |
-| RunbookLink | 一个集合级绑定：“知识库” → “知识访问指引”；表示可发现集合，不替代逐资源的条目选择 |
-| 具体访问绑定 | 每个知识库维护自己的 `access_bindings`；MCP/Skill 保存集合及条目引用，仓库文件保存方式与位置；均保留操作、资源参数和状态 |
+| “知识来源” EntitySet | 统一容纳具体业务系统、文档平台和代码仓；以来源类型区分，不重复创建同一对象 |
+| RunbookLink | 两个集合级绑定：知识库、知识来源分别挂接同一个“知识访问指引”；不替代逐资源条目选择 |
+| 具体访问绑定 | 知识库和知识来源各自维护 `access_bindings`；MCP/Skill 引用集合条目，仓库文件保存方式与位置；来源可为空绑定，不据此虚构能力 |
 | 检索编排 | `test-knowledge-orchestrator` 由宿主直接发现，负责资源选择、计划、访问分派和证据归并；本集合不再把它作为资源访问条目 |
 | 代码仓知识绑定 | `access_mode=repository_files`，引用独立仓库实体和 `codedoc/` 相对路径；检索编排直接使用宿主 Git/文件工具，不绑定额外 Skill |
 | 宿主私有配置 | 本地路径、连接别名解析、缓存目录、凭据和实际可用工具 |
+| 工具接入与安装信息 | Toolkit `configs.connection` 保存完整非敏感连接信息，`configs.installation` 保存专用接入步骤；Skill 声明保存包地址、版本与安装说明；凭据仅引用宿主配置 |
+| 工作区工具查找安装指引 | 同一 RunbookSet 内的 `workspace-tool-setup`，直接读取正文；提供统一平台及提示词，供专用安装信息不足时查找 |
 
-`access_bindings` 是在“知识库”EntitySet 声明的 JSON 数组业务字段，不是新增实体类别，也不是 UModel 内置自动路由功能。MCP/Skill 绑定包括操作、RunbookSet 引用、条目定位、必要的工具名称、资源参数和状态。仓库文件绑定使用 `access_mode=repository_files`，不含集合或条目引用，仅记录操作、仓库引用、相对路径和状态。外部能力声明在集合中维护一次；仓库处理规则在检索 Skill 内维护。真实工具参数按宿主 schema 构造，凭据值留在宿主。
+`access_bindings` 是在“知识库”和“知识来源”EntitySet 声明的 JSON 数组业务字段，不是新增实体类别，也不是 UModel 内置自动路由功能。MCP/Skill 绑定包括操作、RunbookSet 引用、条目定位、必要的工具名称、资源参数和状态。仓库文件绑定使用 `access_mode=repository_files`，不含集合或条目引用，仅记录操作、仓库引用、相对路径和状态。外部能力声明在集合中维护一次；仓库处理规则在检索 Skill 内维护。真实工具参数按宿主 schema 构造，凭据值留在宿主。
 
 | 知识库 | 访问入口 | 知识库特有的绑定内容 |
 |---|---|---|
@@ -141,9 +144,60 @@ RunbookLink 仍只筛选整个集合。具体条目选择由绑定解析器和�
 
 这项设计保留了 UModel 对具体能力的声明与发现，同时将跨库编排留在宿主。代价是仍需实现条目引用校验和宿主按资源选择；RunbookLink 不会自动执行逐条目过滤。若以后要求查询服务仅凭实体上下文自动返回适用条目，应扩展原生条目筛选契约，或按适用范围拆分 RunbookSet，不能声称现有集合级绑定已经实现这一行为。
 
-声明、资源绑定及审阅样例从同一登记源生成。共享集合迁移后，代码仓访问规则已合并回检索编排，独立仓库 Skill 及其声明已移除。模型仍为 11 项，资源实体为 9 个，关系为 8 条。主题初始关联为：图谱覆盖测试设计；代码仓知识覆盖测试开发；非问题案例覆盖测试执行；NV / AT / MML 同时覆盖测试开发和测试执行，新增归类标记为 proposed。真实 MCP、手册 Skill、仓库地址与宿主安装尚未验证，声明可发现不代表外部读取已接通。
+声明、资源绑定及审阅样例从同一登记源生成。当前有 3 个 EntitySet、3 个 EntitySetLink、1 个 RunbookSet、2 个 RunbookLink，共 9 项模型定义、9 个资源实体、8 条关系。图谱覆盖测试设计；代码仓知识覆盖测试开发；案例覆盖测试执行；NV / AT / MML 覆盖测试开发和测试执行，初始新增归类仍标记 proposed。宿主安装单独核验；真实 MCP、手册 Skill 与仓库访问仍未接通。
+
+### 3.5 知识来源与访问操作
+
+“知识来源”表示来源角色，“业务系统”“文档平台”“代码仓”是其来源类型。BPCS 的 `resource_id=system:bpcs` 与代码仓的 `resource_id=source:testcase-repository` 保持不变，不为同一对象复制两个节点。原生实体地址随类型变更迁移，关联边同步改指。
+
+“来源于”表示知识依据，“存放于”表示知识内容位置；代码仓可同时承担两种角色。具体问题单、文档章节和源码文件仍作为检索证据引用，不因为统一来源而全量导入地图。
+
+移除空的“数据接口”实体类型。查询、读取、下载操作由来源的 `access_bindings` 引用真实 MCP/Skill 声明。BPCS 已确认使用 MCP，登记独立“问题单查询”占位绑定，实际端点、工具和参数仍待补充；仓库来源没有直接查询绑定。非问题案例库的 Wiki MCP 不能当成 BPCS 当前问题单查询接口。文档平台未来按同样方式登记。
+
+只有需要独立管理接口版本、负责人、状态或调用依赖时，才重新考虑接口实体；真实契约和宿主权限始终必需。
 
 以后出现独立的知识质量核验、更新发布等流程时，再按其流程和适用范围增加 RunbookSet；新增知识库或换一种检索后端本身不触发增加集合。
+
+### 3.6 工具安装信息与自动接入
+
+以“查询 BPCS 单当前状态”为例：宿主先选 `system:bpcs`，解析其问题单查询绑定。工具已安装且身份、权限与契约匹配时直接查询；缺少工具时，优先按该 Toolkit 的完整连接信息和专用说明注册 MCP。专用资料不足时，读取工作区的工具查找安装指引，到配置的统一平台查找并核验。接入后重新发现所需 tool 和 schema，继续原来的查询任务。
+
+| 层次 | 内容与存放位置 | 责任 |
+|---|---|---|
+| 单个 MCP 服务的连接 | Toolkit `configs.connection`：状态、传输方式、完整端点 URL 或本地启动配置、认证引用 | 多个 tool 共用一个服务配置，不按方法重复登记 |
+| 单个 MCP 服务的接入说明 | Toolkit `configs.installation`：状态、模式、说明、文档地址；本地包另含包地址和固定版本 | 远程 `register_remote`；本地 `install_package` |
+| 单个 Skill 的安装说明 | 原生 `skill_url`；`metadata.installation_status/mode/version/documentation_url/instructions` | 安装完整外部包，适用性和依赖可记录在 `compatibility`；无需内嵌资源 Skill 实现 |
+| 工作区通用指引 | 同一 RunbookSet 的 `workspace-tool-setup`，角色 `workspace_setup_guide` | 直接读取内嵌 SKILL.md，提供平台入口、提示词和通用接入规则；不是资源访问绑定目标 |
+| 编排与宿主 | `test-knowledge-orchestrator` 和宿主工具 | 判断是否缺能力、按说明安装或注册、重新发现验证、恢复检索计划 |
+
+远程 MCP 的地址必须是完整的服务端点，不能只登记别名，也不能把说明网页当端点。远程连接不要求安装服务端程序；本地 stdio MCP 才需要安装包、依赖、启动命令与参数。MCP 的公开安装信息可以共享，Token、密码、实际请求头和环境变量值留在宿主；地图只保存认证引用。
+
+下面为不可执行的连接与安装占位结构，字段是本知识地图的消费约定，原生 Toolkit 仅提供 `configs` 容器：
+
+```json
+{
+  "connection": {
+    "status": "placeholder",
+    "transport": "streamable_http",
+    "url": "https://example.invalid/mcp/bpcs-tickets",
+    "authentication": { "method": "host_managed", "credential_ref": "example-bpcs-credential" }
+  },
+  "installation": {
+    "status": "placeholder",
+    "mode": "register_remote",
+    "documentation_url": "https://example.invalid/tool-platform/mcp/bpcs-tickets",
+    "instructions": "按真实接入文档注册完整端点，解析宿主认证引用，连接后重新发现问题单查询工具与参数。"
+  }
+}
+```
+
+`workspace-tool-setup.metadata` 集中维护 `platform_name`、`platform_url`、`platform_status` 和 `installation_prompt`。当前为 xx平台、占位地址和占位提示词。先看工具专用信息，缺失才查平台；平台未配置不影响已安装能力，也不影响具有完整专用说明的接入。两处都不足则 blocked，不猜包名、安装命令或真实地址。
+
+只看计划时不安装、注册、认证或访问安装平台。实际执行时，宿主在当前任务授权与权限范围内自动接入；已有授权不重复确认，指引不授予新权限。保留已有配置，不覆盖指向不同端点的同名连接。需要用户登录、缺安装权限、会话不能重新加载时，明确报告具体阻塞项。共享能力由主 Agent 接入，避免多个 worker 重复安装。
+
+区分三种状态：资源配置 `ready|blocked`；专用安装资料 `installation.status`；宿主实际能力 `available|missing|blocked`。工具已安装时不因缺安装资料而禁用。安装成功后必须重新发现、加载、核对身份和即时 schema；复制文件或写配置成功不能证明可调用，更不能证明检索成功。每个缺失目标最多一次查找、一次接入和一次重新发现，临时失败最多一次重试，均计入计划预算。
+
+确定性脚本仅验证和返回连接、安装资料与指引；UModel 不会自动运行安装步骤。具体动作由有相应能力的宿主 Agent 按 [工具接入参考](../../../skills/test-knowledge-orchestrator/references/tool-setup.md) 执行。当前没有跨宿主自动安装服务。
 
 ## 4. 四类资源的路由
 
@@ -154,11 +208,17 @@ RunbookLink 仍只筛选整个集合。具体条目选择由绑定解析器和�
 | 用例代码仓知识 | 查用例流程、代码结构、实现含义 | 仓库定位与获取后读取 `codedoc/` | 仓库身份、实际 commit、相对文件路径、行号或章节 |
 | NV / AT / MML 知识库 | 查命令、参数、取值和手册约束 | 宿主按名称加载的真实检索 Skill | 手册名、版本、章节/页码或片段引用 |
 
-业务系统节点本身不是调用入口。只有已登记的“数据接口”及其真实访问契约，才能支持查询当前问题单等业务事实。当前没有业务 API 实例，不能从“BPCS”这个名称猜测接口。
+业务系统作为知识来源登记。查询当前问题单等业务事实，需要来源上可解析的操作绑定、真实访问契约和宿主权限，不要求独立“数据接口”实体。BPCS 使用独立 MCP 占位绑定，不能从名称猜测接口，也不能用历史案例代替当前问题单记录。
 
 资源选择先满足明确的产品、版本、语言和权限范围，再考虑主题相关性与可用性。不可用的首选资源要报告缺口；替代资源只能补充回答，不能冒充首选资源的结果。
 
-### 4.1 接入名称占位
+### 4.1 意图如何命中资源
+
+内容描述是主要依据，还要结合 `content_summary`、知识类别、“覆盖主题”关系、来源角色，以及已登记的产品、版本、时间与覆盖边界。当前由宿主 Agent 根据这些元数据做语义判断，没有另建意图分类器或向量路由索引。资源选择与工具接入分开：`access_bindings` 决定怎么访问，不能证明资源与问题相关；工具缺失也不应让历史案例冒充当前业务事实。
+
+例如，“类似现象的处理经验”匹配非问题案例库；“某 BPCS 单现在什么状态”匹配业务来源；“某用例初始化流程”匹配 codedoc；“某 AT 参数的约束”匹配手册库。计划要保留命中的具体描述/主题及选择理由。描述过泛或范围未知时，标记待核实并有限澄清/发现，不捏造匹配分数或盲查全部资源。
+
+### 4.2 接入名称占位
 
 虚构名称在 [catalog.json](../../../examples/knowledge-map/catalog.json) 统一维护，再生成 [access-bindings.example.json](../../../skills/test-knowledge-orchestrator/references/access-bindings.example.json) 用于审阅。后者不是原生导入载荷或已生效的宿主连接配置，不应手工修改。
 
@@ -166,10 +226,11 @@ RunbookLink 仍只筛选整个集合。具体条目选择由绑定解析器和�
 |---|---|
 | 非问题案例库 | MCP server：`example-non-problem-wiki`；tool：`example-search-non-problem-cases` |
 | 测试设计领域知识图谱 | MCP server：`example-test-design-graph`；tool：`example-query-test-design-graph` |
+| BPCS问题确认单系统 | MCP server：`example-bpcs-tickets`；tool：`example-query-bpcs-tickets`；完整端点见 Toolkit `configs.connection` |
 | NV / AT / MML 知识库 | Skill：`example-search-nv-at-mml-manuals` |
 | 用例代码仓 | URL：`https://example.invalid/testcase-repository.git`；知识目录：`codedoc/` |
 
-文件还提供集合标识占位。`collection_id` / `graph_id` 的参数名也需按真实工具 schema 核对，不能据此假定后端契约。四个资源绑定均为 `binding_status=placeholder`、`executable=false`；集合内声明也均为 `placeholder`，代码仓没有独立 Skill 声明。真实入口、参数与宿主能力核验完成后，在登记源中更新相应声明和资源绑定，再 build、validate、apply。
+文件还提供集合标识占位。`collection_id` / `graph_id` 的参数名也需按真实工具 schema 核对，不能据此假定后端契约。四个知识库及 BPCS 的访问绑定均为 `binding_status=placeholder`、`executable=false`；对应资源能力、MCP 接入与工具安装资料尚未核验。统一安装指引正文可读，但平台仍占位。代码仓没有独立 Skill 声明。真实入口、参数与接入信息核验后，在登记源中更新相应声明和绑定，再 build、validate、apply。
 
 占位名称已作为明确标记的声明导入共享集合，便于验证发现和条目定位。绑定解析器与检索 Skill 阻止占位调用及占位仓库获取；占位状态是目录与宿主消费规则，不是 UModel 自带的执行禁用开关。
 
@@ -314,7 +375,8 @@ repositories:
 | [UModel 发现参考](../../../skills/test-knowledge-orchestrator/references/umodel-discovery.md) | 查询资源和 Runbook 声明、实体上下文过滤、宿主按名解析 |
 | [仓库访问参考](../../../skills/test-knowledge-orchestrator/references/repository-access.md) | 同一检索 Skill 内的仓库分支：复用/获取仓库、版本与缓存、codedoc 定位 |
 | [查询委派参考](../../../skills/test-knowledge-orchestrator/references/query-delegation.md) | 直接调用与子 Agent 分派条件、任务边界、证据回收及依赖验收 |
-| [接入占位样例](../../../skills/test-knowledge-orchestrator/references/access-bindings.example.json) | 从目录生成的声明和四项资源绑定；明确不可执行 |
+| [接入占位样例](../../../skills/test-knowledge-orchestrator/references/access-bindings.example.json) | 从目录生成的能力及安装声明、四项知识库绑定与两个来源；BPCS 含 MCP 占位，仓库来源无直接绑定 |
+| [工具接入参考](../../../skills/test-knowledge-orchestrator/references/tool-setup.md) | 优先工具专用安装说明，统一平台补充查找，自动接入后重新验证 |
 | [绑定解析器](../../../skills/test-knowledge-orchestrator/scripts/resolve-access.cjs) | 校验集合及条目引用、配置状态与资源参数 |
 | [工作区登记包](../../../examples/knowledge-map/README.zh-CN.md) | 权威目录、构建、迁移与在线回读命令 |
 
@@ -338,7 +400,7 @@ repositories:
 | 文档记录的源版本与所选代码版本不一致 | 说明不一致，不能仅凭路径存在声称同步 |
 | 某个库不可用、另一个可用 | 继续独立步骤，报告 partial 与覆盖缺口 |
 
-当前交付包含登记包、一个内含仓库访问流程的检索 Skill、确定性绑定解析器与测试，并支持本地工作区迁移、精确 Skill ID 查询和幂等回读。OpenCode 的独立安装和试用见[检视指南](../guides/test-knowledge-orchestrator-review.md)；未发布插件、下载占位仓库或重建 RAG。外部接入仍需真实仓库 URL、两个 MCP 的实际 server/tool 引用、手册 Skill 名称、资源参数及宿主能力核验。
+当前交付包含登记包、内含仓库访问与按需工具接入流程的检索 Skill、确定性解析器与测试，支持精确 Skill/安装指引发现和幂等回读。OpenCode 的安装和试用见[检视指南](../guides/test-knowledge-orchestrator-review.md)；未发布插件、下载占位仓库或重建 RAG。外部接入仍需真实仓库 URL、三个 MCP 的端点与 server/tool、手册 Skill 包及版本、工具安装说明和统一平台、资源参数及宿主能力核验。
 
 验收分为三层：Skill 结构与本地引用检查；使用真实 UModel 连接验证目录查询；使用真实仓库、MCP 与手册 Skill 验证外部检索。前两层通过不代表第三层已连通。仓库内草案应与中英文设计文档一起维护，用户目录中的早期产物仅保留为历史快照。
 

@@ -1,0 +1,27 @@
+{
+  "workspace": "knowledge-map",
+  "managed_by": "knowledge-map-2026-11-27",
+  "description": "将两个已登记来源迁入知识来源；resource_id 保持不变，原生实体地址随类型迁移。未登记的旧类型实体和附加关系必须先审阅。",
+  "retired_model_names": [
+    "业务系统",
+    "数据接口",
+    "原始资料源",
+    "知识库来源于业务系统",
+    "知识库来源于原始资料源",
+    "知识库存放于原始资料源"
+  ],
+  "entities": [
+    {
+      "resource_id": "system:bpcs",
+      "from_entity_type": "业务系统",
+      "from_entity_id": "67d5c6f7a0a3fa5c1d8c66828d010332",
+      "from_source_kind": null
+    },
+    {
+      "resource_id": "source:testcase-repository",
+      "from_entity_type": "原始资料源",
+      "from_entity_id": "d5fa1eb1dc9d63cb211c8fb27fb0150b",
+      "from_source_kind": "code_repository"
+    }
+  ]
+}
